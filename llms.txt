@@ -82,6 +82,16 @@ ChronoWorks is one place where a freelancer runs the business side of their work
 
 ## Projects
 
+### VocaFlow
+
+Multi-tenant platform for building and deploying AI voice agents across phone, chat, and WhatsApp. (voice AI · SaaS)
+
+- Designed a multi-tenant platform where users build and deploy AI voice agents across phone, chat, and WhatsApp.
+- Built real-time voice agents with knowledge retrieval, data collection, and human handoff at sub-second latency.
+- Enabled businesses to offer 24/7 customer engagement without added headcount, handling inquiries, bookings, and support.
+- Stack: React, FastAPI, Supabase, OpenAI Realtime API, Twilio, Stripe, Redis, Docker, Azure
+- Details: https://firasridene.tech/#vocaflow
+
 ### Samewave
 
 Match with everyone who listens like you, from your Wrapped top 5. Identities stay hidden until both say yes. (consumer app · music)
@@ -94,16 +104,6 @@ Match with everyone who listens like you, from your Wrapped top 5. Identities st
 - Live: https://getsamewave.pages.dev
 - Source: https://github.com/RideneFiras/SameWave
 - Demo: https://www.instagram.com/p/DgeNLMfMmSd/
-
-### VocaFlow
-
-Multi-tenant platform for building and deploying AI voice agents across phone, chat, and WhatsApp. (voice AI · SaaS)
-
-- Designed a multi-tenant platform where users build and deploy AI voice agents across phone, chat, and WhatsApp.
-- Built real-time voice agents with knowledge retrieval, data collection, and human handoff at sub-second latency.
-- Enabled businesses to offer 24/7 customer engagement without added headcount, handling inquiries, bookings, and support.
-- Stack: React, FastAPI, Supabase, OpenAI Realtime API, Twilio, Stripe, Redis, Docker, Azure
-- Details: https://firasridene.tech/#vocaflow
 
 ### 8-Agent Dev Team
 
