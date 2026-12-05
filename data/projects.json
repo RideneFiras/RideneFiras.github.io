@@ -1,5 +1,23 @@
 [
   {
+    "title": "Samewave",
+    "domain": "consumer app · music",
+    "tags": [
+      "product"
+    ],
+    "oneliner": "Match with everyone who listens like you, from your Wrapped top 5. Identities stay hidden until both say yes.",
+    "bullets": [
+      "Built a music-taste matching app: add your top artists, songs, and genres, get matched with everyone close, and see a score plus exactly what you share.",
+      "Designed for privacy: screenshots are read on-device with self-hosted OCR, every table has row-level security, and identities are revealed only on mutual, revocable consent.",
+      "Implemented rank-weighted SQL matching, web push alerts, and shareable story cards, tested with unit, database, and Playwright suites on desktop and phone."
+    ],
+    "stack": "React, TypeScript, Vite, Supabase, PostgreSQL, Tesseract.js, Web Push, Cloudflare Pages, Playwright",
+    "live": "https://getsamewave.pages.dev",
+    "github": "https://github.com/RideneFiras/SameWave",
+    "demo": "https://www.instagram.com/p/DgeNLMfMmSd/",
+    "id": "samewave"
+  },
+  {
     "id": "vocaflow",
     "title": "VocaFlow",
     "domain": "voice AI · SaaS",
@@ -276,23 +294,5 @@
     "github": "https://github.com/RideneFiras/ChronoWorks",
     "demo": "",
     "id": "chronoworks"
-  },
-  {
-    "title": "Samewave",
-    "domain": "consumer app · music",
-    "tags": [
-      "product"
-    ],
-    "oneliner": "Find everyone who listens like you: add your Wrapped top 5, get matched with listeners whose taste is close, and reveal who you are only when both say yes.",
-    "bullets": [
-      "Built a music-taste matching app where listeners add their top artists, songs, and genres and are matched with everyone whose taste is close, with a score and the exact overlap shown.",
-      "Designed privacy in from the start: Wrapped screenshots are read on the phone with self-hosted OCR, every table has row-level security, and identities are revealed only after both people accept, revocable at any time.",
-      "Implemented rank-weighted matching in SQL mirrored in TypeScript, web push alerts for new matches, and shareable story cards, covered by unit, database, and Playwright tests on desktop and phone."
-    ],
-    "stack": "React, TypeScript, Vite, Supabase, PostgreSQL, Tesseract.js, Web Push, Cloudflare Pages, Playwright",
-    "live": "https://getsamewave.pages.dev",
-    "github": "https://github.com/RideneFiras/SameWave",
-    "demo": "https://www.instagram.com/p/DgeNLMfMmSd/",
-    "id": "samewave"
   }
 ]
