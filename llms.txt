@@ -107,12 +107,12 @@ Match with everyone who listens like you, from your Wrapped top 5. Identities st
 
 ### Multi-Site Operations SaaS
 
-Multi-tenant management system for a multi-site food business, rebuilt from the client's spreadsheet pilot, with AI document reading and a staff assistant on WhatsApp and Telegram. (SaaS · AI · client project)
+Multi-tenant management system for a multi-site food business, with AI document reading and a WhatsApp and Telegram assistant. (SaaS · AI · client project)
 
-- Rebuilt a client's spreadsheet-and-scripts pilot into a multi-tenant SaaS: orders and payments, purchasing, stock, recipes and costing, production planning and shop orders, with Postgres row-level security and French, Arabic (RTL) and English.
-- Built AI reading of supplier invoices and recipe cards (photo or PDF) into reviewable structured data, replacing manual entry line by line, and a staff assistant on WhatsApp and Telegram that understands text and voice notes and applies a change only after the person confirms.
-- Metered every AI call with prepaid credits reserved before the provider is called (50 concurrent requests on 10 credits give exactly 10 calls), and cut the production plan on a year of data from 3.8 s to 0.45 s.
-- Went from first commit to client testing in 14 days with a 13-agent Claude Code team: 848 commits, 157 merged PRs and about 6,300 automated tests.
+- Rebuilt a client's spreadsheet pilot into a multi-tenant SaaS (orders, stock, purchasing, recipes, production) with row-level security and FR/AR/EN.
+- Built AI reading of invoices and recipe cards, and a WhatsApp and Telegram assistant for text and voice notes that acts only after confirmation.
+- Added prepaid AI credits that hold under concurrency, and cut production planning on a year of data from 3.8 s to 0.45 s.
+- Reached client testing in 14 days with a 13-agent Claude Code team: 848 commits, 157 PRs, ~6,300 tests.
 - Stack: FastAPI, PostgreSQL (RLS), SQLAlchemy, React, TypeScript, TanStack, Tailwind CSS, PWA, OpenAI, WhatsApp Cloud API, Telegram Bot API, Docker
 - Details: https://firasridene.tech/#operations-saas
 
