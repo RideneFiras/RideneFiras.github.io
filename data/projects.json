@@ -37,20 +37,40 @@
     "id": "samewave"
   },
   {
+    "id": "operations-saas",
+    "title": "Multi-Site Operations SaaS",
+    "domain": "SaaS · AI · client project",
+    "tags": [
+      "product",
+      "voice",
+      "automation"
+    ],
+    "oneliner": "Multi-tenant management system for a multi-site food business, rebuilt from the client's spreadsheet pilot, with AI document reading and a staff assistant on WhatsApp and Telegram.",
+    "bullets": [
+      "Rebuilt a client's spreadsheet-and-scripts pilot into a multi-tenant SaaS: orders and payments, purchasing, stock, recipes and costing, production planning and shop orders, with Postgres row-level security and French, Arabic (RTL) and English.",
+      "Built AI reading of supplier invoices and recipe cards (photo or PDF) into reviewable structured data, replacing manual entry line by line, and a staff assistant on WhatsApp and Telegram that understands text and voice notes and applies a change only after the person confirms.",
+      "Metered every AI call with prepaid credits reserved before the provider is called (50 concurrent requests on 10 credits give exactly 10 calls), and cut the production plan on a year of data from 3.8 s to 0.45 s.",
+      "Went from first commit to client testing in 14 days with a 13-agent Claude Code team: 848 commits, 157 merged PRs and about 6,300 automated tests."
+    ],
+    "stack": "FastAPI, PostgreSQL (RLS), SQLAlchemy, React, TypeScript, TanStack, Tailwind CSS, PWA, OpenAI, WhatsApp Cloud API, Telegram Bot API, Docker",
+    "github": "",
+    "demo": ""
+  },
+  {
     "id": "claude-code-team",
-    "title": "8-Agent Dev Team",
+    "title": "13-Agent Dev Team",
     "domain": "AI-assisted development",
     "tags": [
       "agents",
       "automation"
     ],
-    "oneliner": "A full software team staffed by Claude Code agents, running complete sprint workflows solo.",
+    "oneliner": "A Claude Code team run by a coordinator session that took a client SaaS from first commit to client testing in 14 days.",
     "bullets": [
-      "Built a team of 8 specialized Claude Code agents (PM, Frontend, Backend, AI, DevOps, QA, Test, Docs) coordinated through Notion and GitHub.",
-      "Ran full sprint workflows solo, from backlog planning to PR review and merge.",
-      "Shipped 170+ GitHub issues and 726 automated tests across a ~40,000 line codebase in about 4 weeks."
+      "Rebuilt my 8-agent setup into 13 agents in three groups (analysis, build, quality), with the main session as coordinator and Codex CLI taking well-specified tasks.",
+      "Isolated every builder in its own Git worktree, database and ports, with written briefs (allowed files, output contract, done criteria) and independent QA and security reviews before merge.",
+      "Shipped 848 commits, 157 merged PRs, about 6,300 automated tests and 51 database migrations in 16 days, with every improvement logged before and after with evidence."
     ],
-    "stack": "Claude Code, Notion MCP, GitHub CLI, Playwright MCP",
+    "stack": "Claude Code, Codex CLI, Git worktrees, GitHub CLI, Playwright",
     "github": "https://github.com/RideneFiras/ClaudeCodeTeam",
     "demo": ""
   },
