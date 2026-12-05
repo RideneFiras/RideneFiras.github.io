@@ -68,7 +68,7 @@
     "bullets": [
       "Rebuilt my 8-agent setup into 13 agents in three groups (analysis, build, quality), with the main session as coordinator and Codex CLI taking well-specified tasks.",
       "Isolated every builder in its own Git worktree, database and ports, with written briefs (allowed files, output contract, done criteria) and independent QA and security reviews before merge.",
-      "Shipped 848 commits, 157 merged PRs, about 6,300 automated tests and 51 database migrations in 16 days, with every improvement logged before and after with evidence."
+      "Shipped a ~266,000-line codebase in 16 days: 848 commits, 157 merged PRs, ~6,300 automated tests and 51 database migrations, every improvement logged before and after with evidence."
     ],
     "stack": "Claude Code, Codex CLI, Git worktrees, GitHub CLI, Playwright",
     "github": "https://github.com/RideneFiras/ClaudeCodeTeam",
