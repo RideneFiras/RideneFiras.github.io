@@ -276,5 +276,23 @@
     "github": "https://github.com/RideneFiras/ChronoWorks",
     "demo": "",
     "id": "chronoworks"
+  },
+  {
+    "title": "Samewave",
+    "domain": "consumer app · music",
+    "tags": [
+      "product"
+    ],
+    "oneliner": "Find everyone who listens like you: add your Wrapped top 5, get matched with listeners whose taste is close, and reveal who you are only when both say yes.",
+    "bullets": [
+      "Built a music-taste matching app where listeners add their top artists, songs, and genres and are matched with everyone whose taste is close, with a score and the exact overlap shown.",
+      "Designed privacy in from the start: Wrapped screenshots are read on the phone with self-hosted OCR, every table has row-level security, and identities are revealed only after both people accept, revocable at any time.",
+      "Implemented rank-weighted matching in SQL mirrored in TypeScript, web push alerts for new matches, and shareable story cards, covered by unit, database, and Playwright tests on desktop and phone."
+    ],
+    "stack": "React, TypeScript, Vite, Supabase, PostgreSQL, Tesseract.js, Web Push, Cloudflare Pages, Playwright",
+    "live": "https://getsamewave.pages.dev",
+    "github": "https://github.com/RideneFiras/SameWave",
+    "demo": "https://www.instagram.com/p/DgeNLMfMmSd/",
+    "id": "samewave"
   }
 ]

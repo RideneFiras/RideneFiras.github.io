@@ -125,6 +125,7 @@ function jsonLd(lastmod) {
           genre: p.domain,
           keywords: splitList(p.stack).join(", "),
           creator: { "@id": PERSON },
+          ...(p.live ? { sameAs: p.live } : {}),
           ...(p.github ? { codeRepository: p.github } : {}),
           ...(p.demo ? { subjectOf: { "@type": "VideoObject", url: p.demo, name: `${p.title} demo` } } : {}),
         },
@@ -193,6 +194,7 @@ function llmsTxt(lastmod) {
     L.push(...p.bullets.map((b) => `- ${b}`));
     L.push(`- Stack: ${splitList(p.stack).join(", ")}`);
     L.push(`- ${caseIds.includes(p.id) ? "Case study" : "Details"}: ${projectUrl(p)}`);
+    if (p.live) L.push(`- Live: ${p.live}`);
     if (p.github) L.push(`- Source: ${p.github}`);
     if (p.demo) L.push(`- Demo: ${p.demo}`);
     L.push("");

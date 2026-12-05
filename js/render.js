@@ -68,9 +68,10 @@
       <ul class="points">${p.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>
       ${chips(p.stack)}
       ${
-        hasCase || p.github || p.demo
+        hasCase || p.live || p.github || p.demo
           ? `<div class="links">
               ${hasCase ? `<a href="/work/${esc(p.id)}/">case study →</a>` : ""}
+              ${p.live ? `<a href="${esc(p.live)}" ${EXT}>live ↗</a>` : ""}
               ${p.github ? `<a href="${esc(p.github)}" ${EXT}>source ↗</a>` : ""}
               ${p.demo ? `<a href="${esc(p.demo)}" ${EXT}>demo ↗</a>` : ""}
             </div>`

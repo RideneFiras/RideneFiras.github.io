@@ -18,8 +18,8 @@ I build agent systems that do real work. Voice agents that answer phones. An age
 - Availability: Open to opportunities
 - Languages: Arabic (native), English (fluent), French (fluent)
 - Education: Engineering Degree in Computer Science, Esprit: School of Engineering (2023 – Oct 2026); Mathematics & Physics, Integrated Preparatory Cycle, Esprit (2020 – 2023)
-- Shipped projects: 16 · Certifications: 22
-- Last updated: 2026-10-20
+- Shipped projects: 17 · Certifications: 22
+- Last updated: 2026-12-05
 
 ## Contact
 
@@ -249,6 +249,19 @@ Unified platform for freelancers to manage clients, projects, time, tasks, leave
 - Stack: Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS, dnd-kit, Vercel
 - Case study: https://firasridene.tech/work/chronoworks/
 - Source: https://github.com/RideneFiras/ChronoWorks
+
+### Samewave
+
+Find everyone who listens like you: add your Wrapped top 5, get matched with listeners whose taste is close, and reveal who you are only when both say yes. (consumer app · music)
+
+- Built a music-taste matching app where listeners add their top artists, songs, and genres and are matched with everyone whose taste is close, with a score and the exact overlap shown.
+- Designed privacy in from the start: Wrapped screenshots are read on the phone with self-hosted OCR, every table has row-level security, and identities are revealed only after both people accept, revocable at any time.
+- Implemented rank-weighted matching in SQL mirrored in TypeScript, web push alerts for new matches, and shareable story cards, covered by unit, database, and Playwright tests on desktop and phone.
+- Stack: React, TypeScript, Vite, Supabase, PostgreSQL, Tesseract.js, Web Push, Cloudflare Pages, Playwright
+- Details: https://firasridene.tech/#samewave
+- Live: https://getsamewave.pages.dev
+- Source: https://github.com/RideneFiras/SameWave
+- Demo: https://www.instagram.com/p/DgeNLMfMmSd/
 
 ## Skills
 
