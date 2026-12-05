@@ -18,7 +18,7 @@ I build agent systems that do real work. Voice agents that answer phones. An age
 - Availability: Open to opportunities
 - Languages: Arabic (native), English (fluent), French (fluent)
 - Education: Engineering Degree in Computer Science, Esprit: School of Engineering (2023 – Oct 2026); Mathematics & Physics, Integrated Preparatory Cycle, Esprit (2020 – 2023)
-- Shipped projects: 18 · Certifications: 22
+- Shipped projects: 19 · Certifications: 22
 - Last updated: 2026-12-05
 
 ## Contact
@@ -273,6 +273,17 @@ Unified platform for freelancers to manage clients, projects, time, tasks, leave
 - Stack: Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS, dnd-kit, Vercel
 - Case study: https://firasridene.tech/work/chronoworks/
 - Source: https://github.com/RideneFiras/ChronoWorks
+
+### HubSpot Two-Way Sync
+
+Multi-tenant integration that keeps an app's contacts and companies in step with HubSpot, in both directions, in near real time. (CRM integration)
+
+- Built per-tenant HubSpot OAuth with encrypted, auto-refreshing tokens, and signature-verified webhooks that pull changes within seconds.
+- Designed two-way sync with last-write-wins conflict resolution, an echo guard against sync loops, and duplicate detection by email and domain.
+- Added a review-before-push mode that shows a field-by-field diff against live HubSpot data, with conflict warnings, before anything is sent.
+- Stack: FastAPI, Python, Supabase, PostgreSQL, HubSpot API, OAuth 2.0, Webhooks, Server-Sent Events
+- Details: https://firasridene.tech/#hubspot-two-way-sync
+- Source: https://github.com/RideneFiras/hubspot-two-way-sync
 
 ## Skills
 

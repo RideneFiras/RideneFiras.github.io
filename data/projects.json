@@ -314,5 +314,23 @@
     "github": "https://github.com/RideneFiras/ChronoWorks",
     "demo": "",
     "id": "chronoworks"
+  },
+  {
+    "title": "HubSpot Two-Way Sync",
+    "domain": "CRM integration",
+    "tags": [
+      "automation",
+      "product"
+    ],
+    "oneliner": "Multi-tenant integration that keeps an app's contacts and companies in step with HubSpot, in both directions, in near real time.",
+    "bullets": [
+      "Built per-tenant HubSpot OAuth with encrypted, auto-refreshing tokens, and signature-verified webhooks that pull changes within seconds.",
+      "Designed two-way sync with last-write-wins conflict resolution, an echo guard against sync loops, and duplicate detection by email and domain.",
+      "Added a review-before-push mode that shows a field-by-field diff against live HubSpot data, with conflict warnings, before anything is sent."
+    ],
+    "stack": "FastAPI, Python, Supabase, PostgreSQL, HubSpot API, OAuth 2.0, Webhooks, Server-Sent Events",
+    "github": "https://github.com/RideneFiras/hubspot-two-way-sync",
+    "demo": "",
+    "id": "hubspot-two-way-sync"
   }
 ]
