@@ -59,7 +59,7 @@ function jsonLd(lastmod) {
       url: `${SITE_URL}/`,
       name: `${site.name} · ${site.role}`,
       isPartOf: { "@id": `${SITE_URL}/#website` },
-      mainEntity: { "@id": PERSON },
+      mainEntity: { "@type": "Person", "@id": PERSON, name: site.name },
       about: { "@id": PERSON },
       dateModified: lastmod,
     },
@@ -111,8 +111,7 @@ function jsonLd(lastmod) {
       "@type": "ItemList",
       "@id": `${SITE_URL}/#work`,
       name: `Projects by ${site.name}`,
-      /* hasPart on the ProfilePage would need a CreativeWork; an ItemList links back this way */
-      mainEntityOfPage: { "@id": `${SITE_URL}/#profilepage` },
+      /* No mainEntityOfPage here: it reads as "this list is the profile's mainEntity", and Google only accepts a Person or Organization */
       numberOfItems: projects.length,
       itemListElement: projects.map((p, i) => ({
         "@type": "ListItem",
