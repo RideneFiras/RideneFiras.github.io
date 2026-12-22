@@ -5,7 +5,7 @@
   "location": "Tunis, Tunisia",
   "timezone": "Africa/Tunis",
   "status": {
-    "availability": "Open to opportunities"
+    "availability": "Open to AI roles & client work"
   },
   "links": {
     "github": "https://github.com/RideneFiras",
@@ -16,5 +16,9 @@
     "email": "firas.ridene@outlook.com"
   },
   "resume": "assets/Firas-Ridene-Resume.pdf",
-  "languages": ["Arabic (native)", "English (fluent)", "French (fluent)"]
+  "languages": [
+    "Arabic (native)",
+    "English (fluent)",
+    "French (fluent)"
+  ]
 }

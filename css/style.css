@@ -424,6 +424,32 @@ h2 .sec-label { display: block; margin-bottom: 0.7rem; }
    ================================================================ */
 .hidden { display: none !important; }
 
+.featured { display: grid; gap: 1.4rem; margin-bottom: 4rem; }
+.feat {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.feat:nth-child(even) .feat-media { order: 2; }
+.feat-media { background: #0b1020; display: grid; align-items: center; min-width: 0; }
+.feat-media img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.feat-body { padding: 1.9rem; min-width: 0; }
+.feat h3 { font-family: var(--display); font-stretch: 112%; font-size: 1.6rem; font-weight: 740; line-height: 1.15; margin: 0.5rem 0; }
+.feat .desc { text-wrap: pretty; }
+.feat .points { margin: 0.9rem 0 0.4rem 1.05rem; font-size: 0.92rem; color: var(--muted); }
+.feat .points li { margin-bottom: 0.35rem; text-wrap: pretty; }
+.feat .points li::marker { color: var(--accent); }
+.feat .links { margin-top: 1.1rem; display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; }
+.feat .links a { font-family: var(--mono); font-size: 0.82rem; }
+.feat-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 2.2rem 1.6rem; padding: 2.2rem; }
+.feat-stats div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 0.4rem; }
+.feat-stats dd { font-family: var(--display); font-stretch: 112%; font-weight: 780; font-size: clamp(1.35rem, 2.2vw, 1.95rem); line-height: 1.1; color: #f5f4ef; }
+.feat-stats dt { font-family: var(--mono); font-size: 0.74rem; line-height: 1.5; color: #aebbe6; }
+.more-title { font-family: var(--display); font-stretch: 112%; font-size: 1.5rem; font-weight: 740; margin-bottom: 1.2rem; }
+
 .work-head {
   display: flex;
   align-items: center;
@@ -864,6 +890,8 @@ footer {
    Responsive
    ================================================================ */
 @media (max-width: 1000px) {
+  .feat { grid-template-columns: 1fr; }
+  .feat:nth-child(even) .feat-media { order: 0; }
   .work-grid { grid-template-columns: repeat(2, 1fr); }
   .case, .case.wide { grid-column: span 1; }
 }

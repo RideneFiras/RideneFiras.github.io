@@ -226,6 +226,7 @@ const staticRegions = {
   aboutText: Render.aboutTextHTML(profile, site, education),
   certs: Render.certsHTML(certs),
   filters: Render.filtersHTML(projects),
+  featured: Render.featuredHTML(projects, caseIds),
   workGrid: Render.workGridHTML(projects, caseIds),
   expList: Render.expListHTML(experience),
   skills: Render.skillsHTML(skills),
@@ -401,7 +402,7 @@ ${pages.map(url).join("\n")}
 /* ---------- build ---------- */
 
 const today = new Date().toISOString().slice(0, 10);
-const readIfExists = (p) => (fs.existsSync(path.join(ROOT, p)) ? readText(p) : "");
+const readIfExists = (p) => (fs.existsSync(path.join(ROOT, p)) ? readText(p).replace(/\r\n/g, "\n") : "");
 const writeFile = (p, content) => {
   fs.mkdirSync(path.dirname(path.join(ROOT, p)), { recursive: true });
   fs.writeFileSync(path.join(ROOT, p), content);
@@ -426,7 +427,7 @@ function stableBuild(loc, render, files) {
   return lastmod;
 }
 
-const oldIndex = readText("index.html");
+const oldIndex = readIfExists("index.html");
 const homeLastmod = stableBuild(`${SITE_URL}/`, (d) => [buildIndex(oldIndex, d), llmsTxt(d)], ["index.html", "llms.txt"]);
 
 const pages = [

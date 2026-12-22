@@ -16,25 +16,16 @@
     ],
     "stack": "React, FastAPI, Supabase, OpenAI Realtime API, Twilio, Stripe, Redis, Docker, Azure",
     "github": "",
-    "demo": ""
-  },
-  {
-    "title": "Samewave",
-    "domain": "consumer app · music",
-    "tags": [
-      "product"
-    ],
-    "oneliner": "Match with everyone who listens like you, from your Wrapped top 5. Identities stay hidden until both say yes.",
-    "bullets": [
-      "Built a music-taste matching app: add your top artists, songs, and genres, get matched with everyone close, and see a score plus exactly what you share.",
-      "Designed for privacy: screenshots are read on-device with self-hosted OCR, every table has row-level security, and identities are revealed only on mutual, revocable consent.",
-      "Implemented rank-weighted SQL matching, web push alerts, and shareable story cards, tested with unit, database, and Playwright suites on desktop and phone."
-    ],
-    "stack": "React, TypeScript, Vite, Supabase, PostgreSQL, Tesseract.js, Web Push, Cloudflare Pages, Playwright",
-    "live": "https://getsamewave.pages.dev",
-    "github": "https://github.com/RideneFiras/SameWave",
-    "demo": "https://www.instagram.com/p/DgeNLMfMmSd/",
-    "id": "samewave"
+    "demo": "https://youtu.be/Lwy4TEMAQvE",
+    "featured": true,
+    "teaser": "https://youtu.be/RfaY07loIew",
+    "image": {
+      "src": "/assets/work/vocaflow.webp",
+      "alt": "VocaFlow logo with a voice waveform and the line: a voice that never sleeps",
+      "w": 900,
+      "h": 506,
+      "bg": "#080d13"
+    }
   },
   {
     "id": "operations-saas",
@@ -54,7 +45,91 @@
     ],
     "stack": "FastAPI, PostgreSQL (RLS), SQLAlchemy, React, TypeScript, TanStack, Tailwind CSS, PWA, OpenAI, WhatsApp Cloud API, Telegram Bot API, Docker",
     "github": "",
-    "demo": ""
+    "demo": "",
+    "featured": true,
+    "stats": [
+      [
+        "14 days",
+        "first commit to client testing"
+      ],
+      [
+        "~6,300",
+        "automated tests"
+      ],
+      [
+        "157",
+        "pull requests merged"
+      ],
+      [
+        "0.45 s",
+        "production planning on a year of data, down from 3.8 s"
+      ]
+    ]
+  },
+  {
+    "title": "Store Support Agent",
+    "domain": "AI Automation",
+    "tags": [
+      "agents",
+      "automation",
+      "product"
+    ],
+    "oneliner": "AI customer support agent for e-commerce that checks real inventory before promising availability, and resists prompt-injection attempts to override its own rules.",
+    "bullets": [
+      "Built a multi-agent support system where an orchestrator dispatches to RAG, inventory, and order-capture subagents, syncing live across Notion and Google Sheets.",
+      "Handled the overselling edge case deterministically, refusing to confirm stock that's already pending on another order.",
+      "Defended against prompt injection with no discount/price tools in the system, a pre-filter guard, and a structured-output schema as a final backstop, tested against a set of adversarial prompts."
+    ],
+    "stack": "n8n, Notion, Google Sheets, Supabase, pgvector, OpenAI, Next.js, Vercel",
+    "github": "https://github.com/RideneFiras/MultiAppHackathon",
+    "demo": "https://youtu.be/t3_HilAUTEQ",
+    "id": "store-support-agent",
+    "featured": true,
+    "live": "https://loomhaus-agent.vercel.app",
+    "stats": [
+      [
+        "10 / 10",
+        "prompt-injection attacks blocked"
+      ],
+      [
+        "21 / 21",
+        "stock race-condition checks passed"
+      ],
+      [
+        "3",
+        "subagents behind one orchestrator"
+      ],
+      [
+        "~5 h",
+        "hackathon build time"
+      ]
+    ]
+  },
+  {
+    "title": "Samewave",
+    "domain": "consumer app · music",
+    "tags": [
+      "product"
+    ],
+    "oneliner": "Match with everyone who listens like you, from your Wrapped top 5. Identities stay hidden until both say yes.",
+    "bullets": [
+      "Built a music-taste matching app: add your top artists, songs, and genres, get matched with everyone close, and see a score plus exactly what you share.",
+      "Designed for privacy: screenshots are read on-device with self-hosted OCR, every table has row-level security, and identities are revealed only on mutual, revocable consent.",
+      "Implemented rank-weighted SQL matching, web push alerts, and shareable story cards, tested with unit, database, and Playwright suites on desktop and phone."
+    ],
+    "stack": "React, TypeScript, Vite, Supabase, PostgreSQL, Tesseract.js, Web Push, Cloudflare Pages, Playwright",
+    "live": "https://getsamewave.pages.dev",
+    "github": "https://github.com/RideneFiras/SameWave",
+    "demo": "https://www.instagram.com/p/DgeNLMfMmSd/",
+    "id": "samewave",
+    "featured": true,
+    "image": {
+      "src": "/assets/work/samewave.webp",
+      "alt": "Samewave banner: Different lives. Same soundtrack.",
+      "w": 1100,
+      "h": 578,
+      "bg": "#111111"
+    }
   },
   {
     "id": "claude-code-team",
@@ -75,6 +150,61 @@
     "demo": ""
   },
   {
+    "id": "live-ai-workshop",
+    "title": "Live AI Workshop Platform",
+    "domain": "realtime · multi-agent · event tech",
+    "tags": [
+      "agents",
+      "voice",
+      "product"
+    ],
+    "oneliner": "A live design-thinking workshop for a room of about 200: people answer on their phones, AI hosts speak on the big screen.",
+    "bullets": [
+      "Built AI hosts with their own voices and 3D characters that respond to what the room says, with moderation before anything is shown.",
+      "Synced phones, big screen and facilitator console over WebSocket, with answers grouped by theme as they arrive.",
+      "Turned the session into a written deliverable, with timeouts and fallback models so an AI failure never reaches the big screen."
+    ],
+    "stack": "FastAPI, Python, React, TypeScript, WebSocket, three.js, GSAP, SQLite",
+    "github": "",
+    "demo": ""
+  },
+  {
+    "title": "HubSpot Two-Way Sync",
+    "domain": "CRM integration",
+    "tags": [
+      "automation",
+      "product"
+    ],
+    "oneliner": "Multi-tenant integration that keeps an app's contacts and companies in step with HubSpot, in both directions, in near real time.",
+    "bullets": [
+      "Built per-tenant HubSpot OAuth with encrypted, auto-refreshing tokens, and signature-verified webhooks that pull changes within seconds.",
+      "Designed two-way sync with last-write-wins conflict resolution, an echo guard against sync loops, and duplicate detection by email and domain.",
+      "Added a review-before-push mode that shows a field-by-field diff against live HubSpot data, with conflict warnings, before anything is sent."
+    ],
+    "stack": "FastAPI, Python, Supabase, PostgreSQL, HubSpot API, OAuth 2.0, Webhooks, Server-Sent Events",
+    "github": "https://github.com/RideneFiras/hubspot-two-way-sync",
+    "demo": "",
+    "id": "hubspot-two-way-sync"
+  },
+  {
+    "title": "ChronoWorks",
+    "domain": "SaaS · freelance ops",
+    "tags": [
+      "product",
+      "automation"
+    ],
+    "oneliner": "Unified platform for freelancers to manage clients, projects, time, tasks, leave, and invoices in one linked system.",
+    "bullets": [
+      "Designed a linked data model where logging time on a task feeds project status, leave-adjusted totals, and client invoices automatically.",
+      "Built a locked invoicing system with gapless numbering and immutable issued invoices, enforced with Postgres triggers and row-level security.",
+      "Implemented tax-profile logic for Tunisia and France, covering VAT, matricule fiscal, stamp duty, and reverse charge."
+    ],
+    "stack": "Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS, dnd-kit, Vercel",
+    "github": "https://github.com/RideneFiras/ChronoWorks",
+    "demo": "",
+    "id": "chronoworks"
+  },
+  {
     "id": "prospecting-system",
     "title": "Multi-Agent Prospecting System",
     "domain": "multi-agent automation",
@@ -89,24 +219,6 @@
       "Reduced manual prospecting time by ~80% and automated report delivery and CRM integration."
     ],
     "stack": "CrewAI, LangChain, FastAPI, Latenode",
-    "github": "",
-    "demo": ""
-  },
-  {
-    "id": "content-automation",
-    "title": "Content Creation Automation",
-    "domain": "agent orchestration",
-    "tags": [
-      "agents",
-      "automation"
-    ],
-    "oneliner": "Automated research, generation, and publication of Facebook content, with a human checkpoint before anything ships.",
-    "bullets": [
-      "Built a platform automating research, generation, and publication of Facebook content across objectives.",
-      "Orchestrated specialized agents per source (news, websites, documents) with email validation before publishing.",
-      "Implemented automated comment moderation and intelligent responses based on a knowledge base."
-    ],
-    "stack": "Python, n8n, MCP, Meta Developer, Tavily, ChromaDB",
     "github": "",
     "demo": ""
   },
@@ -128,20 +240,21 @@
     "demo": ""
   },
   {
-    "id": "airline-assistant",
-    "title": "Airline Customer Service Assistant",
-    "domain": "conversational AI",
+    "id": "content-automation",
+    "title": "Content Creation Automation",
+    "domain": "agent orchestration",
     "tags": [
-      "voice"
+      "agents",
+      "automation"
     ],
-    "oneliner": "GenAI capstone (Kaggle × Google): structured-dialogue assistant with RAG over a dedicated knowledge base.",
+    "oneliner": "Automated research, generation, and publication of Facebook content, with a human checkpoint before anything ships.",
     "bullets": [
-      "Designed a conversational assistant that collects customer information through structured dialogue.",
-      "Reduced repetitive customer support tasks by automating the handling of frequent inquiries.",
-      "Integrated an intelligent search engine to provide contextualized responses from a dedicated knowledge base."
+      "Built a platform automating research, generation, and publication of Facebook content across objectives.",
+      "Orchestrated specialized agents per source (news, websites, documents) with email validation before publishing.",
+      "Implemented automated comment moderation and intelligent responses based on a knowledge base."
     ],
-    "stack": "Python, LangChain, ChromaDB, RAG, Gradio, Gemini",
-    "github": "https://github.com/RideneFiras/KagglexGoogle",
+    "stack": "Python, n8n, MCP, Meta Developer, Tavily, ChromaDB",
+    "github": "",
     "demo": ""
   },
   {
@@ -168,14 +281,31 @@
     "tags": [
       "voice"
     ],
-    "oneliner": "Multilingual voice + text chatbot for Tunisie Telecom. 3rd place at the AI for CSR Hackathon.",
+    "oneliner": "Multilingual voice and text chatbot built on a Tunisie Telecom challenge. 3rd place at the AI for CSR Hackathon.",
     "bullets": [
-      "Built an inclusive multilingual chatbot for Tunisie Telecom supporting Arabic, French, English, and Tunisian dialect.",
+      "Built an inclusive multilingual chatbot for a Tunisie Telecom hackathon challenge, supporting Arabic, French, English, and Tunisian dialect.",
       "Enabled both voice and text interaction using Whisper for speech and GPT-4o for responses.",
       "Won 3rd place at the AI for CSR Hackathon."
     ],
     "stack": "GPT-4o, Whisper, LangChain, FastAPI, n8n, Telegram",
     "github": "https://github.com/RideneFiras/ChatbotTT",
+    "demo": ""
+  },
+  {
+    "id": "airline-assistant",
+    "title": "Airline Customer Service Assistant",
+    "domain": "conversational AI",
+    "tags": [
+      "voice"
+    ],
+    "oneliner": "GenAI capstone (Kaggle × Google): structured-dialogue assistant with RAG over a dedicated knowledge base.",
+    "bullets": [
+      "Designed a conversational assistant that collects customer information through structured dialogue.",
+      "Reduced repetitive customer support tasks by automating the handling of frequent inquiries.",
+      "Integrated an intelligent search engine to provide contextualized responses from a dedicated knowledge base."
+    ],
+    "stack": "Python, LangChain, ChromaDB, RAG, Gradio, Gemini",
+    "github": "https://github.com/RideneFiras/KagglexGoogle",
     "demo": ""
   },
   {
@@ -206,7 +336,7 @@
     "bullets": [
       "Built a CNN autoencoder trained only on defect-free images to flag visual defects through reconstruction error.",
       "Delivered real-time inspection with confidence scoring for production line use.",
-      "Reduced manual inspection time by 70%."
+      "Reached 99% accuracy on the screw images used for evaluation."
     ],
     "stack": "TensorFlow, FastAPI, OpenCV, TailwindCSS",
     "github": "https://github.com/RideneFiras/Anomaly_detection",
@@ -277,60 +407,5 @@
     "github": "",
     "demo": "",
     "id": "churn-prediction-billing-analysis-telecom-subscriber-data"
-  },
-  {
-    "title": "Store Support Agent",
-    "domain": "AI Automation",
-    "tags": [
-      "agents",
-      "automation",
-      "product"
-    ],
-    "oneliner": "AI customer support agent for e-commerce that checks real inventory before promising availability, and resists prompt-injection attempts to override its own rules.",
-    "bullets": [
-      "Built a multi-agent support system where an orchestrator dispatches to RAG, inventory, and order-capture subagents, syncing live across Notion and Google Sheets.",
-      "Handled the overselling edge case deterministically, refusing to confirm stock that's already pending on another order.",
-      "Defended against prompt injection with no discount/price tools in the system, a pre-filter guard, and a structured-output schema as a final backstop, tested against a set of adversarial prompts."
-    ],
-    "stack": "n8n, Notion, Google Sheets, Supabase, pgvector, Claude, Next.js, Vercel",
-    "github": "https://github.com/RideneFiras/MultiAppHackathon",
-    "demo": "https://youtu.be/t3_HilAUTEQ",
-    "id": "store-support-agent"
-  },
-  {
-    "title": "ChronoWorks",
-    "domain": "SaaS · freelance ops",
-    "tags": [
-      "product",
-      "automation"
-    ],
-    "oneliner": "Unified platform for freelancers to manage clients, projects, time, tasks, leave, and invoices in one linked system.",
-    "bullets": [
-      "Designed a linked data model where logging time on a task feeds project status, leave-adjusted totals, and client invoices automatically.",
-      "Built a locked invoicing system with gapless numbering and immutable issued invoices, enforced with Postgres triggers and row-level security.",
-      "Implemented tax-profile logic for Tunisia and France, covering VAT, matricule fiscal, stamp duty, and reverse charge."
-    ],
-    "stack": "Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS, dnd-kit, Vercel",
-    "github": "https://github.com/RideneFiras/ChronoWorks",
-    "demo": "",
-    "id": "chronoworks"
-  },
-  {
-    "title": "HubSpot Two-Way Sync",
-    "domain": "CRM integration",
-    "tags": [
-      "automation",
-      "product"
-    ],
-    "oneliner": "Multi-tenant integration that keeps an app's contacts and companies in step with HubSpot, in both directions, in near real time.",
-    "bullets": [
-      "Built per-tenant HubSpot OAuth with encrypted, auto-refreshing tokens, and signature-verified webhooks that pull changes within seconds.",
-      "Designed two-way sync with last-write-wins conflict resolution, an echo guard against sync loops, and duplicate detection by email and domain.",
-      "Added a review-before-push mode that shows a field-by-field diff against live HubSpot data, with conflict warnings, before anything is sent."
-    ],
-    "stack": "FastAPI, Python, Supabase, PostgreSQL, HubSpot API, OAuth 2.0, Webhooks, Server-Sent Events",
-    "github": "https://github.com/RideneFiras/hubspot-two-way-sync",
-    "demo": "",
-    "id": "hubspot-two-way-sync"
   }
 ]

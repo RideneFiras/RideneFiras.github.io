@@ -8,17 +8,17 @@ My work covers SaaS platforms for deploying AI voice agents that talk to custome
 
 I explain every trade-off in plain terms to whoever has to approve it, technical or not.
 
-I build agent systems that do real work. Voice agents that answer phones. An agent team that ships code. Pipelines that cut manual prospecting by 80%. I design multi-agent systems end-to-end and pick the stack per problem, not per habit.
+I build agent systems that do real work. I design, build and ship AI products for businesses: voice agents that answer phones, assistants that work inside a company's real tools, and automations that take repetitive work off teams. In industry since 2024.
 
 ## Key facts
 
 - Name: Firas Ridene
 - Role: AI Engineer (Generative AI & Multi-Agent Systems)
 - Location: Tunis, Tunisia
-- Availability: Open to opportunities
+- Availability: Open to AI roles & client work
 - Languages: Arabic (native), English (fluent), French (fluent)
-- Education: Engineering Degree in Computer Science, Esprit: School of Engineering (2023 – Oct 2026); Mathematics & Physics, Integrated Preparatory Cycle, Esprit (2020 – 2023)
-- Shipped projects: 19 · Certifications: 22
+- Education: Engineering Degree in Computer Science, Esprit: School of Engineering (graduated 2026); Mathematics & Physics, Integrated Preparatory Cycle, Esprit (2020 – 2023)
+- Shipped projects: 20 · Certifications: 22
 - Last updated: 2026-12-22
 
 ## Contact
@@ -36,26 +36,26 @@ I build agent systems that do real work. Voice agents that answer phones. An age
 
 ### AI & Software Engineer · Freelance / Self-Employed (May 2026 – Present)
 
-- Delivered AI automation and fullstack solutions for clients across marketing, sales, finance, and insurance sectors.
+- Delivered AI automation and full-stack solutions for clients across marketing, sales, finance, and insurance sectors.
 - Translated business needs into technical solutions, working directly with non-technical stakeholders and explaining AI systems in plain terms.
 - Owned projects end-to-end in full autonomy, from specification through development and deployment.
 - Stack: Python, React, FastAPI, Supabase, Docker, Azure, CrewAI, Latenode, n8n, Vercel
 
-### AI Engineer (end-of-studies internship) · Agile4UX (Feb – Jul 2026)
+### AI Engineer · Agile4UX · end-of-studies internship (Feb – Jul 2026)
 
 - Designed a multi-tenant platform where users build and deploy AI voice agents across phone, chat, and WhatsApp.
 - Built real-time voice agents with knowledge retrieval, data collection, and human handoff at sub-second latency.
 - Enabled businesses to offer 24/7 customer engagement without added headcount, handling inquiries, bookings, and support.
 - Stack: React, FastAPI, Supabase, OpenAI Realtime API, Twilio, Stripe, Redis, Docker, Azure
 
-### AI Automation Engineer (internship) · Agile4ux (2025)
+### AI Automation Engineer · Agile4UX · internship (2025)
 
 - Analyzed marketing and sales processes to find repetitive tasks worth automating.
 - Designed a multi-agent system to research, qualify, and analyze prospects, generating strategic reports.
 - Cut manual prospecting time by ~80%; automated report delivery and CRM integration.
 - Stack: Python, FastAPI, OpenAI, CrewAI, Latenode, Presenton
 
-### Data Platform Engineer (internship) · Designet (2024)
+### Data Platform Engineer · Designet · internship (2024)
 
 - Built a platform generating leads from Google Maps with filterable criteria and CSV export.
 - Reduced research time and improved prospect quality through automated extraction and filtering.
@@ -80,6 +80,13 @@ ChronoWorks is one place where a freelancer runs the business side of their work
 - Status: Open-source MVP, self-hosted
 - Source code on GitHub: https://github.com/RideneFiras/ChronoWorks
 
+### [13-Agent Dev Team: One engineer and 13 AI agents, from first commit to client testing in 14 days](https://firasridene.tech/work/claude-code-team/)
+
+A multi-site food business ran its operations on a pilot built with spreadsheets and scripts. I rebuilt it as a multi-tenant SaaS, alone, with a team of 13 specialised agents, two AI coding tools and a written process that keeps them out of each other's way.
+
+- Status: Used on a client project, not named here
+- The setup document, v1 and v2, on GitHub: https://github.com/RideneFiras/ClaudeCodeTeam
+
 ## Projects
 
 ### VocaFlow
@@ -91,6 +98,31 @@ Multi-tenant platform for building and deploying AI voice agents across phone, c
 - Enabled businesses to offer 24/7 customer engagement without added headcount, handling inquiries, bookings, and support.
 - Stack: React, FastAPI, Supabase, OpenAI Realtime API, Twilio, Stripe, Redis, Docker, Azure
 - Details: https://firasridene.tech/#vocaflow
+- Demo: https://youtu.be/Lwy4TEMAQvE
+
+### Multi-Site Operations SaaS
+
+Multi-tenant management system for a multi-site food business, with AI document reading and a WhatsApp and Telegram assistant. (SaaS · AI · client project)
+
+- Rebuilt a client's spreadsheet pilot into a multi-tenant SaaS (orders, stock, purchasing, recipes, production) with row-level security and FR/AR/EN.
+- Built AI reading of invoices and recipe cards, and a WhatsApp and Telegram assistant for text and voice notes that acts only after confirmation.
+- Added prepaid AI credits that hold under concurrency, and cut production planning on a year of data from 3.8 s to 0.45 s.
+- Reached client testing in 14 days with a 13-agent Claude Code team: 848 commits, 157 PRs, ~6,300 tests.
+- Stack: FastAPI, PostgreSQL (RLS), SQLAlchemy, React, TypeScript, TanStack, Tailwind CSS, PWA, OpenAI, WhatsApp Cloud API, Telegram Bot API, Docker
+- Details: https://firasridene.tech/#operations-saas
+
+### Store Support Agent
+
+AI customer support agent for e-commerce that checks real inventory before promising availability, and resists prompt-injection attempts to override its own rules. (AI Automation)
+
+- Built a multi-agent support system where an orchestrator dispatches to RAG, inventory, and order-capture subagents, syncing live across Notion and Google Sheets.
+- Handled the overselling edge case deterministically, refusing to confirm stock that's already pending on another order.
+- Defended against prompt injection with no discount/price tools in the system, a pre-filter guard, and a structured-output schema as a final backstop, tested against a set of adversarial prompts.
+- Stack: n8n, Notion, Google Sheets, Supabase, pgvector, OpenAI, Next.js, Vercel
+- Case study: https://firasridene.tech/work/store-support-agent/
+- Live: https://loomhaus-agent.vercel.app
+- Source: https://github.com/RideneFiras/MultiAppHackathon
+- Demo: https://youtu.be/t3_HilAUTEQ
 
 ### Samewave
 
@@ -105,17 +137,6 @@ Match with everyone who listens like you, from your Wrapped top 5. Identities st
 - Source: https://github.com/RideneFiras/SameWave
 - Demo: https://www.instagram.com/p/DgeNLMfMmSd/
 
-### Multi-Site Operations SaaS
-
-Multi-tenant management system for a multi-site food business, with AI document reading and a WhatsApp and Telegram assistant. (SaaS · AI · client project)
-
-- Rebuilt a client's spreadsheet pilot into a multi-tenant SaaS (orders, stock, purchasing, recipes, production) with row-level security and FR/AR/EN.
-- Built AI reading of invoices and recipe cards, and a WhatsApp and Telegram assistant for text and voice notes that acts only after confirmation.
-- Added prepaid AI credits that hold under concurrency, and cut production planning on a year of data from 3.8 s to 0.45 s.
-- Reached client testing in 14 days with a 13-agent Claude Code team: 848 commits, 157 PRs, ~6,300 tests.
-- Stack: FastAPI, PostgreSQL (RLS), SQLAlchemy, React, TypeScript, TanStack, Tailwind CSS, PWA, OpenAI, WhatsApp Cloud API, Telegram Bot API, Docker
-- Details: https://firasridene.tech/#operations-saas
-
 ### 13-Agent Dev Team
 
 A Claude Code team run by a coordinator session that took a client SaaS from first commit to client testing in 14 days. (AI-assisted development)
@@ -124,8 +145,40 @@ A Claude Code team run by a coordinator session that took a client SaaS from fir
 - Isolated every builder in its own Git worktree, database and ports, with written briefs (allowed files, output contract, done criteria) and independent QA and security reviews before merge.
 - Shipped a ~266,000-line codebase in 16 days: 848 commits, 157 merged PRs, ~6,300 automated tests and 51 database migrations, every improvement logged before and after with evidence.
 - Stack: Claude Code, Codex CLI, Git worktrees, GitHub CLI, Playwright
-- Details: https://firasridene.tech/#claude-code-team
+- Case study: https://firasridene.tech/work/claude-code-team/
 - Source: https://github.com/RideneFiras/ClaudeCodeTeam
+
+### Live AI Workshop Platform
+
+A live design-thinking workshop for a room of about 200: people answer on their phones, AI hosts speak on the big screen. (realtime · multi-agent · event tech)
+
+- Built AI hosts with their own voices and 3D characters that respond to what the room says, with moderation before anything is shown.
+- Synced phones, big screen and facilitator console over WebSocket, with answers grouped by theme as they arrive.
+- Turned the session into a written deliverable, with timeouts and fallback models so an AI failure never reaches the big screen.
+- Stack: FastAPI, Python, React, TypeScript, WebSocket, three.js, GSAP, SQLite
+- Details: https://firasridene.tech/#live-ai-workshop
+
+### HubSpot Two-Way Sync
+
+Multi-tenant integration that keeps an app's contacts and companies in step with HubSpot, in both directions, in near real time. (CRM integration)
+
+- Built per-tenant HubSpot OAuth with encrypted, auto-refreshing tokens, and signature-verified webhooks that pull changes within seconds.
+- Designed two-way sync with last-write-wins conflict resolution, an echo guard against sync loops, and duplicate detection by email and domain.
+- Added a review-before-push mode that shows a field-by-field diff against live HubSpot data, with conflict warnings, before anything is sent.
+- Stack: FastAPI, Python, Supabase, PostgreSQL, HubSpot API, OAuth 2.0, Webhooks, Server-Sent Events
+- Details: https://firasridene.tech/#hubspot-two-way-sync
+- Source: https://github.com/RideneFiras/hubspot-two-way-sync
+
+### ChronoWorks
+
+Unified platform for freelancers to manage clients, projects, time, tasks, leave, and invoices in one linked system. (SaaS · freelance ops)
+
+- Designed a linked data model where logging time on a task feeds project status, leave-adjusted totals, and client invoices automatically.
+- Built a locked invoicing system with gapless numbering and immutable issued invoices, enforced with Postgres triggers and row-level security.
+- Implemented tax-profile logic for Tunisia and France, covering VAT, matricule fiscal, stamp duty, and reverse charge.
+- Stack: Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS, dnd-kit, Vercel
+- Case study: https://firasridene.tech/work/chronoworks/
+- Source: https://github.com/RideneFiras/ChronoWorks
 
 ### Multi-Agent Prospecting System
 
@@ -137,16 +190,6 @@ Agents that research, qualify, and analyze prospects, then write the outreach an
 - Stack: CrewAI, LangChain, FastAPI, Latenode
 - Details: https://firasridene.tech/#prospecting-system
 
-### Content Creation Automation
-
-Automated research, generation, and publication of Facebook content, with a human checkpoint before anything ships. (agent orchestration)
-
-- Built a platform automating research, generation, and publication of Facebook content across objectives.
-- Orchestrated specialized agents per source (news, websites, documents) with email validation before publishing.
-- Implemented automated comment moderation and intelligent responses based on a knowledge base.
-- Stack: Python, n8n, MCP, Meta Developer, Tavily, ChromaDB
-- Details: https://firasridene.tech/#content-automation
-
 ### Recruitment Automation System
 
 Four interconnected pipelines covering candidate intake, AI scoring, ATS sync, and lead generation. (automation)
@@ -157,16 +200,15 @@ Four interconnected pipelines covering candidate intake, AI scoring, ATS sync, a
 - Stack: n8n, Make, REST APIs, Webhooks, Telegram, Notion
 - Details: https://firasridene.tech/#recruitment-automation
 
-### Airline Customer Service Assistant
+### Content Creation Automation
 
-GenAI capstone (Kaggle × Google): structured-dialogue assistant with RAG over a dedicated knowledge base. (conversational AI)
+Automated research, generation, and publication of Facebook content, with a human checkpoint before anything ships. (agent orchestration)
 
-- Designed a conversational assistant that collects customer information through structured dialogue.
-- Reduced repetitive customer support tasks by automating the handling of frequent inquiries.
-- Integrated an intelligent search engine to provide contextualized responses from a dedicated knowledge base.
-- Stack: Python, LangChain, ChromaDB, RAG, Gradio, Gemini
-- Details: https://firasridene.tech/#airline-assistant
-- Source: https://github.com/RideneFiras/KagglexGoogle
+- Built a platform automating research, generation, and publication of Facebook content across objectives.
+- Orchestrated specialized agents per source (news, websites, documents) with email validation before publishing.
+- Implemented automated comment moderation and intelligent responses based on a knowledge base.
+- Stack: Python, n8n, MCP, Meta Developer, Tavily, ChromaDB
+- Details: https://firasridene.tech/#content-automation
 
 ### Pedagog'IA
 
@@ -181,14 +223,25 @@ Social platform for Tunisian teachers with AI generation of fiches, quizzes, and
 
 ### TT Assistant
 
-Multilingual voice + text chatbot for Tunisie Telecom. 3rd place at the AI for CSR Hackathon. (conversational AI)
+Multilingual voice and text chatbot built on a Tunisie Telecom challenge. 3rd place at the AI for CSR Hackathon. (conversational AI)
 
-- Built an inclusive multilingual chatbot for Tunisie Telecom supporting Arabic, French, English, and Tunisian dialect.
+- Built an inclusive multilingual chatbot for a Tunisie Telecom hackathon challenge, supporting Arabic, French, English, and Tunisian dialect.
 - Enabled both voice and text interaction using Whisper for speech and GPT-4o for responses.
 - Won 3rd place at the AI for CSR Hackathon.
 - Stack: GPT-4o, Whisper, LangChain, FastAPI, n8n, Telegram
 - Details: https://firasridene.tech/#tt-assistant
 - Source: https://github.com/RideneFiras/ChatbotTT
+
+### Airline Customer Service Assistant
+
+GenAI capstone (Kaggle × Google): structured-dialogue assistant with RAG over a dedicated knowledge base. (conversational AI)
+
+- Designed a conversational assistant that collects customer information through structured dialogue.
+- Reduced repetitive customer support tasks by automating the handling of frequent inquiries.
+- Integrated an intelligent search engine to provide contextualized responses from a dedicated knowledge base.
+- Stack: Python, LangChain, ChromaDB, RAG, Gradio, Gemini
+- Details: https://firasridene.tech/#airline-assistant
+- Source: https://github.com/RideneFiras/KagglexGoogle
 
 ### 5G Throughput Prediction
 
@@ -207,7 +260,7 @@ CNN autoencoder trained only on defect-free screws flags visual defects by recon
 
 - Built a CNN autoencoder trained only on defect-free images to flag visual defects through reconstruction error.
 - Delivered real-time inspection with confidence scoring for production line use.
-- Reduced manual inspection time by 70%.
+- Reached 99% accuracy on the screw images used for evaluation.
 - Stack: TensorFlow, FastAPI, OpenCV, TailwindCSS
 - Details: https://firasridene.tech/#anomaly-detection
 - Source: https://github.com/RideneFiras/Anomaly_detection
@@ -250,40 +303,6 @@ A predictive analytics project uncovering key churn drivers and revenue patterns
 - Linked billing patterns to retention behavior and proposed a churn prediction framework to prioritize retention actions.
 - Stack: Python, Pandas, NumPy, Matplotlib
 - Details: https://firasridene.tech/#churn-prediction-billing-analysis-telecom-subscriber-data
-
-### Store Support Agent
-
-AI customer support agent for e-commerce that checks real inventory before promising availability, and resists prompt-injection attempts to override its own rules. (AI Automation)
-
-- Built a multi-agent support system where an orchestrator dispatches to RAG, inventory, and order-capture subagents, syncing live across Notion and Google Sheets.
-- Handled the overselling edge case deterministically, refusing to confirm stock that's already pending on another order.
-- Defended against prompt injection with no discount/price tools in the system, a pre-filter guard, and a structured-output schema as a final backstop, tested against a set of adversarial prompts.
-- Stack: n8n, Notion, Google Sheets, Supabase, pgvector, Claude, Next.js, Vercel
-- Case study: https://firasridene.tech/work/store-support-agent/
-- Source: https://github.com/RideneFiras/MultiAppHackathon
-- Demo: https://youtu.be/t3_HilAUTEQ
-
-### ChronoWorks
-
-Unified platform for freelancers to manage clients, projects, time, tasks, leave, and invoices in one linked system. (SaaS · freelance ops)
-
-- Designed a linked data model where logging time on a task feeds project status, leave-adjusted totals, and client invoices automatically.
-- Built a locked invoicing system with gapless numbering and immutable issued invoices, enforced with Postgres triggers and row-level security.
-- Implemented tax-profile logic for Tunisia and France, covering VAT, matricule fiscal, stamp duty, and reverse charge.
-- Stack: Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS, dnd-kit, Vercel
-- Case study: https://firasridene.tech/work/chronoworks/
-- Source: https://github.com/RideneFiras/ChronoWorks
-
-### HubSpot Two-Way Sync
-
-Multi-tenant integration that keeps an app's contacts and companies in step with HubSpot, in both directions, in near real time. (CRM integration)
-
-- Built per-tenant HubSpot OAuth with encrypted, auto-refreshing tokens, and signature-verified webhooks that pull changes within seconds.
-- Designed two-way sync with last-write-wins conflict resolution, an echo guard against sync loops, and duplicate detection by email and domain.
-- Added a review-before-push mode that shows a field-by-field diff against live HubSpot data, with conflict warnings, before anything is sent.
-- Stack: FastAPI, Python, Supabase, PostgreSQL, HubSpot API, OAuth 2.0, Webhooks, Server-Sent Events
-- Details: https://firasridene.tech/#hubspot-two-way-sync
-- Source: https://github.com/RideneFiras/hubspot-two-way-sync
 
 ## Skills
 

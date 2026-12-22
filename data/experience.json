@@ -4,17 +4,17 @@
     "org": "Freelance / Self-Employed",
     "dateRange": "May 2026 – Present",
     "bullets": [
-      "Delivered AI automation and fullstack solutions for clients across marketing, sales, finance, and insurance sectors.",
+      "Delivered AI automation and full-stack solutions for clients across marketing, sales, finance, and insurance sectors.",
       "Translated business needs into technical solutions, working directly with non-technical stakeholders and explaining AI systems in plain terms.",
       "Owned projects end-to-end in full autonomy, from specification through development and deployment."
     ],
-    "stack": "Python, React, FastAPI, Supabase, Docker, Azure, CrewAI, Latenode, n8n , Vercel",
+    "stack": "Python, React, FastAPI, Supabase, Docker, Azure, CrewAI, Latenode, n8n, Vercel",
     "id": "exp1"
   },
   {
     "id": "exp2",
-    "title": "AI Engineer (end-of-studies internship)",
-    "org": "Agile4UX",
+    "title": "AI Engineer",
+    "org": "Agile4UX · end-of-studies internship",
     "dateRange": "Feb – Jul 2026",
     "bullets": [
       "Designed a multi-tenant platform where users build and deploy AI voice agents across phone, chat, and WhatsApp.",
@@ -25,8 +25,8 @@
   },
   {
     "id": "exp3",
-    "title": "AI Automation Engineer (internship)",
-    "org": "Agile4ux",
+    "title": "AI Automation Engineer",
+    "org": "Agile4UX · internship",
     "dateRange": "2025",
     "bullets": [
       "Analyzed marketing and sales processes to find repetitive tasks worth automating.",
@@ -37,8 +37,8 @@
   },
   {
     "id": "exp4",
-    "title": "Data Platform Engineer (internship)",
-    "org": "Designet",
+    "title": "Data Platform Engineer",
+    "org": "Designet · internship",
     "dateRange": "2024",
     "bullets": [
       "Built a platform generating leads from Google Maps with filterable criteria and CSV export.",

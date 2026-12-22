@@ -3,7 +3,7 @@
    (shared with scripts/prerender.js); this file only wires them to the DOM. */
 
 const $ = (sel) => document.querySelector(sel);
-const { marqueeHTML, workGridHTML, filtersHTML, expListHTML, skillsHTML, aboutTextHTML, certsHTML, railStatusHTML, railLinksHTML } = Render;
+const { marqueeHTML, featuredHTML, workGridHTML, filtersHTML, expListHTML, skillsHTML, aboutTextHTML, certsHTML, railStatusHTML, railLinksHTML } = Render;
 
 const REDUCED = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -63,6 +63,7 @@ function renderMarquee() {
 /* ---------------- work: all projects + filters ---------------- */
 
 function renderWork(projects, caseStudies) {
+  $("#featured").innerHTML = featuredHTML(projects, caseStudies.map((c) => c.id));
   $("#workGrid").innerHTML = workGridHTML(projects, caseStudies.map((c) => c.id));
 
   const bar = $("#filters");
@@ -118,8 +119,9 @@ function renderWork(projects, caseStudies) {
     }
   });
 
-  let stored = "carousel";
-  try { stored = localStorage.getItem("workview") || "carousel"; } catch (e) { /* private mode */ }
+  const fallback = matchMedia("(max-width: 760px)").matches ? "carousel" : "grid"; /* 16 stacked cards is a long scroll on a phone */
+  let stored = fallback;
+  try { stored = localStorage.getItem("workview") || fallback; } catch (e) { /* private mode */ }
   setView(stored === "grid" ? "grid" : "carousel");
 
   /* spotlight follows the cursor inside each card */
