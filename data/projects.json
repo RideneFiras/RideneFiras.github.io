@@ -22,9 +22,8 @@
     "image": {
       "src": "/assets/work/vocaflow.webp",
       "alt": "VocaFlow logo with a voice waveform and the line: a voice that never sleeps",
-      "w": 900,
-      "h": 506,
-      "bg": "#080d13"
+      "w": 1200,
+      "h": 750
     }
   },
   {
@@ -47,24 +46,12 @@
     "github": "",
     "demo": "",
     "featured": true,
-    "stats": [
-      [
-        "14 days",
-        "first commit to client testing"
-      ],
-      [
-        "~6,300",
-        "automated tests"
-      ],
-      [
-        "157",
-        "pull requests merged"
-      ],
-      [
-        "0.45 s",
-        "production planning on a year of data, down from 3.8 s"
-      ]
-    ]
+    "image": {
+      "src": "/assets/work/operations.webp",
+      "alt": "Order list on a computer and a product page on a phone, with invented demo data",
+      "w": 1200,
+      "h": 750
+    }
   },
   {
     "title": "Store Support Agent",
@@ -85,25 +72,12 @@
     "demo": "https://youtu.be/t3_HilAUTEQ",
     "id": "store-support-agent",
     "featured": true,
-    "live": "https://loomhaus-agent.vercel.app",
-    "stats": [
-      [
-        "10 / 10",
-        "prompt-injection attacks blocked"
-      ],
-      [
-        "21 / 21",
-        "stock race-condition checks passed"
-      ],
-      [
-        "3",
-        "subagents behind one orchestrator"
-      ],
-      [
-        "~5 h",
-        "hackathon build time"
-      ]
-    ]
+    "image": {
+      "src": "/assets/work/store-support.webp",
+      "alt": "The n8n workflow behind the support agent",
+      "w": 1200,
+      "h": 750
+    }
   },
   {
     "title": "Samewave",
@@ -125,10 +99,9 @@
     "featured": true,
     "image": {
       "src": "/assets/work/samewave.webp",
-      "alt": "Samewave banner: Different lives. Same soundtrack.",
-      "w": 1100,
-      "h": 578,
-      "bg": "#111111"
+      "alt": "Three Samewave phone screens: a match score, the inbox and a shareable story",
+      "w": 1200,
+      "h": 750
     }
   },
   {

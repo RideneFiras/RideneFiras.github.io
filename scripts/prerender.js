@@ -214,20 +214,13 @@ function llmsTxt(lastmod) {
 
 /* ---------- build ---------- */
 
-/* static placeholder: js/main.js replaces this with the live clock on load,
-   so baking in the real time here would just make every build diff by a
-   few minutes and spam the auto-commit workflow with no real change */
 const staticRegions = {
-  railStatus: Render.railStatusHTML(site, "--:--"),
-  railLinks: Render.railLinksHTML(site),
-  heroEyebrow: Render.esc(profile.hero.eyebrow),
+  heroTitle: Render.esc(profile.hero.headline),
   heroSub: Render.esc(profile.hero.sub),
-  marquee: Render.marqueeHTML(),
   aboutText: Render.aboutTextHTML(profile, site, education),
   certs: Render.certsHTML(certs),
-  filters: Render.filtersHTML(projects),
   featured: Render.featuredHTML(projects, caseIds),
-  workGrid: Render.workGridHTML(projects, caseIds),
+  more: Render.moreHTML(projects, caseIds),
   expList: Render.expListHTML(experience),
   skills: Render.skillsHTML(skills),
 };
@@ -343,7 +336,7 @@ ${caseLd(c, lastmod)}
     <article class="cs-article">
       <nav aria-label="Breadcrumb"><a class="cs-back" href="/#work">&larr; all work</a></nav>
 
-      <h1 class="cs-title"><span class="sec-label">case study</span>${e(c.title)}</h1>
+      <h1 class="cs-title">${e(c.title)}</h1>
       <p class="cs-headline">${e(c.headline)}.</p>
       <p class="cs-status">${e(c.status)} · by <a href="/">${e(site.name)}</a></p>
 

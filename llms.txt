@@ -8,14 +8,14 @@ My work covers SaaS platforms for deploying AI voice agents that talk to custome
 
 I explain every trade-off in plain terms to whoever has to approve it, technical or not.
 
-I build agent systems that do real work. I design, build and ship AI products for businesses: voice agents that answer phones, assistants that work inside a company's real tools, and automations that take repetitive work off teams. In industry since 2024.
+Firas Ridene builds AI products that do real work. AI engineer in Tunis. Voice agents that answer phones, assistants that work inside a company's real tools, and automations that take repetitive work off teams.
 
 ## Key facts
 
 - Name: Firas Ridene
 - Role: AI Engineer (Generative AI & Multi-Agent Systems)
 - Location: Tunis, Tunisia
-- Availability: Open to AI roles & client work
+- Availability: Currently freelancing
 - Languages: Arabic (native), English (fluent), French (fluent)
 - Education: Engineering Degree in Computer Science, Esprit: School of Engineering (graduated 2026); Mathematics & Physics, Integrated Preparatory Cycle, Esprit (2020 – 2023)
 - Shipped projects: 20 · Certifications: 22
@@ -67,8 +67,7 @@ I build agent systems that do real work. I design, build and ship AI products fo
 
 Loomhaus is an AI customer-support agent for a small online store. An orchestrator agent in n8n dispatches to three subagents (inventory, order capture, knowledge base) wired to Google Sheets, Notion and Supabase. The stock decision is made by workflow logic, not by the model, and four independent layers defend against prompt injection. Built in about five hours for the Multi-App AI Agent Hackathon, and tested against the live systems.
 
-- Status: Hackathon build · live public demo
-- Try the live demo: https://loomhaus-agent.vercel.app
+- Status: Hackathon build
 - Watch the 2-minute demo: https://youtu.be/t3_HilAUTEQ
 - Source code on GitHub: https://github.com/RideneFiras/MultiAppHackathon
 - Raw prompt-injection results: https://github.com/RideneFiras/MultiAppHackathon/blob/main/tests/results/02_adversarial_eval.md
@@ -120,7 +119,6 @@ AI customer support agent for e-commerce that checks real inventory before promi
 - Defended against prompt injection with no discount/price tools in the system, a pre-filter guard, and a structured-output schema as a final backstop, tested against a set of adversarial prompts.
 - Stack: n8n, Notion, Google Sheets, Supabase, pgvector, OpenAI, Next.js, Vercel
 - Case study: https://firasridene.tech/work/store-support-agent/
-- Live: https://loomhaus-agent.vercel.app
 - Source: https://github.com/RideneFiras/MultiAppHackathon
 - Demo: https://youtu.be/t3_HilAUTEQ
 

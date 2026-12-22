@@ -6,7 +6,7 @@
     "titleTag": "Multi-agent store support agent with prompt-injection defence",
     "description": "How I built Loomhaus, a multi-agent n8n support agent that checks live stock, records orders in Notion and blocked 10/10 prompt-injection attacks in tests.",
     "published": "2026-10-11",
-    "status": "Hackathon build · live public demo",
+    "status": "Hackathon build",
     "summary": "Loomhaus is an AI customer-support agent for a small online store. An orchestrator agent in n8n dispatches to three subagents (inventory, order capture, knowledge base) wired to Google Sheets, Notion and Supabase. The stock decision is made by workflow logic, not by the model, and four independent layers defend against prompt injection. Built in about five hours for the Multi-App AI Agent Hackathon, and tested against the live systems.",
     "facts": [
       [
@@ -19,7 +19,7 @@
       ],
       [
         "Type",
-        "Working prototype with a public demo, not a production deployment"
+        "Working prototype, not a production deployment"
       ],
       [
         "Stack",
@@ -99,10 +99,6 @@
       }
     ],
     "links": [
-      {
-        "label": "Try the live demo",
-        "url": "https://loomhaus-agent.vercel.app"
-      },
       {
         "label": "Watch the 2-minute demo",
         "url": "https://youtu.be/t3_HilAUTEQ"
