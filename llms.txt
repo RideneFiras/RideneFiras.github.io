@@ -8,7 +8,7 @@ My work covers SaaS platforms for deploying AI voice agents that talk to custome
 
 I explain every trade-off in plain terms to whoever has to approve it, technical or not.
 
-Firas Ridene builds AI products that do real work. AI engineer in Tunis. Voice agents that answer phones, assistants that work inside a company's real tools, and automations that take repetitive work off teams.
+I build AI products that do real work. I design, build and ship AI products for businesses: voice agents that answer phones, assistants that work inside a company's real tools, and automations that take repetitive work off teams.
 
 ## Key facts
 
@@ -99,16 +99,18 @@ Multi-tenant platform for building and deploying AI voice agents across phone, c
 - Details: https://firasridene.tech/#vocaflow
 - Demo: https://youtu.be/Lwy4TEMAQvE
 
-### Multi-Site Operations SaaS
+### Samewave
 
-Multi-tenant management system for a multi-site food business, with AI document reading and a WhatsApp and Telegram assistant. (SaaS · AI · client project)
+Match with everyone who listens like you, from your Wrapped top 5. Identities stay hidden until both say yes. (consumer app · music)
 
-- Rebuilt a client's spreadsheet pilot into a multi-tenant SaaS (orders, stock, purchasing, recipes, production) with row-level security and FR/AR/EN.
-- Built AI reading of invoices and recipe cards, and a WhatsApp and Telegram assistant for text and voice notes that acts only after confirmation.
-- Added prepaid AI credits that hold under concurrency, and cut production planning on a year of data from 3.8 s to 0.45 s.
-- Reached client testing in 14 days with a 13-agent Claude Code team: 848 commits, 157 PRs, ~6,300 tests.
-- Stack: FastAPI, PostgreSQL (RLS), SQLAlchemy, React, TypeScript, TanStack, Tailwind CSS, PWA, OpenAI, WhatsApp Cloud API, Telegram Bot API, Docker
-- Details: https://firasridene.tech/#operations-saas
+- Built a music-taste matching app: add your top artists, songs, and genres, get matched with everyone close, and see a score plus exactly what you share.
+- Designed for privacy: screenshots are read on-device with self-hosted OCR, every table has row-level security, and identities are revealed only on mutual, revocable consent.
+- Implemented rank-weighted SQL matching, web push alerts, and shareable story cards, tested with unit, database, and Playwright suites on desktop and phone.
+- Stack: React, TypeScript, Vite, Supabase, PostgreSQL, Tesseract.js, Web Push, Cloudflare Pages, Playwright
+- Details: https://firasridene.tech/#samewave
+- Live: https://getsamewave.pages.dev
+- Source: https://github.com/RideneFiras/SameWave
+- Demo: https://www.instagram.com/p/DgeNLMfMmSd/
 
 ### Store Support Agent
 
@@ -122,18 +124,16 @@ AI customer support agent for e-commerce that checks real inventory before promi
 - Source: https://github.com/RideneFiras/MultiAppHackathon
 - Demo: https://youtu.be/t3_HilAUTEQ
 
-### Samewave
+### Multi-Site Operations SaaS
 
-Match with everyone who listens like you, from your Wrapped top 5. Identities stay hidden until both say yes. (consumer app · music)
+Multi-tenant management system for a multi-site food business, with AI document reading and a WhatsApp and Telegram assistant. (SaaS · AI · client project)
 
-- Built a music-taste matching app: add your top artists, songs, and genres, get matched with everyone close, and see a score plus exactly what you share.
-- Designed for privacy: screenshots are read on-device with self-hosted OCR, every table has row-level security, and identities are revealed only on mutual, revocable consent.
-- Implemented rank-weighted SQL matching, web push alerts, and shareable story cards, tested with unit, database, and Playwright suites on desktop and phone.
-- Stack: React, TypeScript, Vite, Supabase, PostgreSQL, Tesseract.js, Web Push, Cloudflare Pages, Playwright
-- Details: https://firasridene.tech/#samewave
-- Live: https://getsamewave.pages.dev
-- Source: https://github.com/RideneFiras/SameWave
-- Demo: https://www.instagram.com/p/DgeNLMfMmSd/
+- Rebuilt a client's spreadsheet pilot into a multi-tenant SaaS (orders, stock, purchasing, recipes, production) with row-level security and FR/AR/EN.
+- Built AI reading of invoices and recipe cards, and a WhatsApp and Telegram assistant for text and voice notes that acts only after confirmation.
+- Added prepaid AI credits that hold under concurrency, and cut production planning on a year of data from 3.8 s to 0.45 s.
+- Reached client testing in 14 days with a 13-agent Claude Code team: 848 commits, 157 PRs, ~6,300 tests.
+- Stack: FastAPI, PostgreSQL (RLS), SQLAlchemy, React, TypeScript, TanStack, Tailwind CSS, PWA, OpenAI, WhatsApp Cloud API, Telegram Bot API, Docker
+- Details: https://firasridene.tech/#operations-saas
 
 ### 13-Agent Dev Team
 
