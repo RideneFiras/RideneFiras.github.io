@@ -62,6 +62,7 @@
         <h2>Problem and target user</h2>
         <p>A freelancer working alone usually ends up with a spreadsheet for hours, a kanban tool for tasks, and a word processor for invoices. Nothing knows about anything else, so the same hour gets typed three times, and the invoice is assembled by hand at the end of the month, from memory.</p>
         <p>ChronoWorks makes those one system. A task has a log-time button, time becomes invoice lines, and issuing an invoice locks the time behind it.</p>
+        <figure class="cs-fig"><a href="/assets/work/cs/chrono-week.webp"><img src="/assets/work/cs/chrono-week.webp" alt="Week view with hours per project and a button to create an invoice" width="1360" height="600" loading="lazy" decoding="async"></a><figcaption>The week view, with sample clients</figcaption></figure>
 
         <h2>Constraints and requirements</h2>
         <ul>
@@ -82,6 +83,7 @@
           <li>Money is numeric in Postgres and a scaled bigint in code, never a float. Durations are whole minutes everywhere.</li>
           <li>Leave is drawn on the week grid and excluded from working-day counts.</li>
         </ul>
+        <figure class="cs-fig"><a href="/assets/work/cs/chrono-invoice.webp"><img src="/assets/work/cs/chrono-invoice.webp" alt="An issued invoice with its lines and a note that it can no longer be edited" width="1360" height="600" loading="lazy" decoding="async"></a><figcaption>An issued invoice can&#39;t be edited any more</figcaption></figure>
 
         <h2>My contribution</h2>
         <p>I designed and built it: the data model, the Postgres migration with its triggers and RLS policies, the Next.js app, the PDF invoices, and the verification and seed scripts. All commits in the public repository are mine.</p>
@@ -100,7 +102,7 @@
           <li>Out of scope for v1: dashboards and revenue charts, quotes, expenses, recurring projects, invoice reminders, sending email, accountant export, Arabic and RTL, and teams.</li>
         </ul>
 
-        <h2>Source and demo</h2>
+        <h2>Links</h2>
         <ul class="cs-links">
           <li><a href="https://github.com/RideneFiras/ChronoWorks" target="_blank" rel="noopener">Source code on GitHub ↗</a></li>
         </ul>

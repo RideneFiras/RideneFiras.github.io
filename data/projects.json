@@ -147,7 +147,13 @@
     "stack": "FastAPI, Python, Supabase, PostgreSQL, HubSpot API, OAuth 2.0, Webhooks, Server-Sent Events",
     "github": "https://github.com/RideneFiras/hubspot-two-way-sync",
     "demo": "",
-    "id": "hubspot-two-way-sync"
+    "id": "hubspot-two-way-sync",
+    "image": {
+      "src": "/assets/work/hubspot.webp",
+      "alt": "HubSpot Sync dashboard with contact counts and sync status",
+      "w": 1200,
+      "h": 750
+    }
   },
   {
     "title": "ChronoWorks",
@@ -165,7 +171,36 @@
     "stack": "Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS, dnd-kit, Vercel",
     "github": "https://github.com/RideneFiras/ChronoWorks",
     "demo": "",
-    "id": "chronoworks"
+    "id": "chronoworks",
+    "image": {
+      "src": "/assets/work/chronoworks.webp",
+      "alt": "ChronoWorks week view with hours logged per project",
+      "w": 960,
+      "h": 600
+    }
+  },
+  {
+    "id": "explain-my-policy",
+    "title": "Explain My Policy",
+    "domain": "GenAI · insurance",
+    "tags": [
+      "product"
+    ],
+    "oneliner": "Upload an insurance policy PDF and get a plain-English report of what's covered, what isn't, and what could cost you.",
+    "bullets": [
+      "Built a pay-per-report app that reads a policy PDF and ranks its risks by how much they could cost, with page references.",
+      "Checked every report in plain Python after the model runs, with a free retry and an automatic refund if it still fails.",
+      "Kept data to a minimum: no accounts, private links, and the PDF deleted once the report exists."
+    ],
+    "stack": "React, TypeScript, Tailwind CSS, FastAPI, Supabase, Stripe, Claude",
+    "github": "https://github.com/RideneFiras/ExplainMyPolicy",
+    "demo": "",
+    "image": {
+      "src": "/assets/work/explain-my-policy.webp",
+      "alt": "Explain My Policy landing page: your insurance policy, in plain English",
+      "w": 1107,
+      "h": 692
+    }
   },
   {
     "id": "prospecting-system",
@@ -235,7 +270,13 @@
     ],
     "stack": "Next.js, FastAPI, Supabase, pgvector, GitHub Models (gpt-4o-mini)",
     "github": "https://github.com/RideneFiras/PedagogIA",
-    "demo": ""
+    "demo": "",
+    "image": {
+      "src": "/assets/work/pedagogia.webp",
+      "alt": "Pedagog'IA feed with a shared lesson sheet on Pythagoras' theorem",
+      "w": 1200,
+      "h": 750
+    }
   },
   {
     "id": "tt-assistant",
@@ -246,13 +287,19 @@
     ],
     "oneliner": "Multilingual voice and text chatbot built on a Tunisie Telecom challenge. 3rd place at the AI for CSR Hackathon.",
     "bullets": [
-      "Built an inclusive multilingual chatbot for a Tunisie Telecom hackathon challenge, supporting Arabic, French, English, and Tunisian dialect.",
-      "Enabled both voice and text interaction using Whisper for speech and GPT-4o for responses.",
+      "Built a multilingual chatbot in a team of four for a Tunisie Telecom hackathon challenge, supporting Arabic, French, English, and Tunisian dialect.",
+      "Enabled both voice and text interaction using Whisper for speech and GPT-4o mini for responses.",
       "Won 3rd place at the AI for CSR Hackathon."
     ],
-    "stack": "GPT-4o, Whisper, LangChain, FastAPI, n8n, Telegram",
+    "stack": "n8n, GPT-4o mini, Whisper, FastAPI, Google Sheets, Telegram",
     "github": "https://github.com/RideneFiras/ChatbotTT",
-    "demo": ""
+    "demo": "",
+    "image": {
+      "src": "/assets/work/tt-assistant.webp",
+      "alt": "TT Assistant chat answering questions in Tunisian and English",
+      "w": 1200,
+      "h": 749
+    }
   },
   {
     "id": "airline-assistant",
@@ -267,9 +314,15 @@
       "Reduced repetitive customer support tasks by automating the handling of frequent inquiries.",
       "Integrated an intelligent search engine to provide contextualized responses from a dedicated knowledge base."
     ],
-    "stack": "Python, LangChain, ChromaDB, RAG, Gradio, Gemini",
+    "stack": "Python, Gemini, RAG, Gradio",
     "github": "https://github.com/RideneFiras/KagglexGoogle",
-    "demo": ""
+    "demo": "",
+    "image": {
+      "src": "/assets/work/airline.webp",
+      "alt": "Airline Assistant chat asking for a name and flight number",
+      "w": 1200,
+      "h": 750
+    }
   },
   {
     "id": "5g-throughput",
@@ -278,15 +331,21 @@
     "tags": [
       "ml"
     ],
-    "oneliner": "Full MLOps pipeline comparing 300+ models on Azure ML, explainable and monitored in production.",
+    "oneliner": "Team project at Esprit: a model that predicts 5G speed, explains each prediction, and tracks its own scores.",
     "bullets": [
-      "Built a full MLOps pipeline predicting 5G network throughput, comparing 300+ models via Azure ML.",
+      "Built the MLOps pipeline for a six-person project predicting 5G network throughput, comparing 300+ models via Azure ML.",
       "Added explainability with SHAP and GPT-4o to make model decisions interpretable for non-technical stakeholders.",
       "Deployed the pipeline in Docker with monitoring through Elasticsearch and Kibana."
     ],
     "stack": "Azure ML, FastAPI, Docker, Elasticsearch, Kibana, SHAP, MLflow, GitHub Actions",
     "github": "https://github.com/RideneFiras/QosMLOPS",
-    "demo": ""
+    "demo": "",
+    "image": {
+      "src": "/assets/work/5g.webp",
+      "alt": "SpeedSense home page about 5G network performance",
+      "w": 1200,
+      "h": 750
+    }
   },
   {
     "id": "anomaly-detection",
@@ -303,7 +362,13 @@
     ],
     "stack": "TensorFlow, FastAPI, OpenCV, TailwindCSS",
     "github": "https://github.com/RideneFiras/Anomaly_detection",
-    "demo": ""
+    "demo": "",
+    "image": {
+      "src": "/assets/work/anomaly.webp",
+      "alt": "Screw inspection page with a result of Good",
+      "w": 618,
+      "h": 386
+    }
   },
   {
     "id": "odoo-integrations",
@@ -336,7 +401,13 @@
     ],
     "stack": "Google Maps API, SerperAPI, FastAPI, Next.js, Docker",
     "github": "https://github.com/RideneFiras/LeadGenMAP",
-    "demo": ""
+    "demo": "",
+    "image": {
+      "src": "/assets/work/leadgenmap.webp",
+      "alt": "Lead search form with a map for choosing the area",
+      "w": 900,
+      "h": 562
+    }
   },
   {
     "id": "n8n-workflows",

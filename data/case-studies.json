@@ -1,5 +1,187 @@
 [
   {
+    "id": "vocaflow",
+    "title": "VocaFlow",
+    "titleTag": "VocaFlow: AI voice agents that speak Tunisian",
+    "headline": "A platform where a small business sets up its own AI phone agent",
+    "description": "How I built VocaFlow, a multi-tenant platform for AI voice agents on phone, web and WhatsApp, with a pipeline that understands and speaks Tunisian.",
+    "published": "2026-12-22",
+    "status": "End-of-studies project at Agile4UX, 2026",
+    "summary": "Small businesses miss calls: they close at night, or everyone is busy with a customer. VocaFlow lets the owner create an agent that picks up, answers from the business's own documents and books appointments. I designed and built it during my end-of-studies internship.",
+    "facts": [
+      [
+        "Role",
+        "Design and development, from specification to deployment"
+      ],
+      [
+        "Channels",
+        "Phone, WhatsApp, website widget, shared link, API"
+      ],
+      [
+        "Languages",
+        "English, French and Tunisian Arabic"
+      ],
+      [
+        "Stack",
+        "React, FastAPI, Supabase (Postgres, pgvector), OpenAI, Pipecat, Azure Speech, Twilio, Stripe, Redis, Docker, Azure"
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "Creating an agent",
+        "paragraphs": [
+          "Asking a restaurant owner to write a prompt was never going to work. They fill in a short form instead, or paste their website address. The platform reads the site, then drafts the agent's name, tone, greeting and knowledge for them to review.",
+          "The instructions behind the agent are assembled by code, in the same order every time. That way a rule that has to be there, like telling callers they're speaking to an AI, can't get lost in a rewrite."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/vocaflow-create.webp",
+            "alt": "VocaFlow create agent page with a field to import from a website",
+            "w": 1005,
+            "h": 625,
+            "caption": "Starting from a website address"
+          },
+          {
+            "src": "/assets/work/cs/vocaflow-knowledge.webp",
+            "alt": "VocaFlow knowledge base tab with a website import field and one processed document",
+            "w": 995,
+            "h": 734,
+            "caption": "The agent's knowledge base, here for a test agent about my school"
+          }
+        ]
+      },
+      {
+        "heading": "Why there are two voice engines",
+        "paragraphs": [
+          "I started with the OpenAI Realtime API, which listens, thinks and speaks in one connection. It starts answering in about half a second. It is also expensive per minute, and its Arabic is the formal kind that nobody in Tunis uses on the phone.",
+          "So I built a second engine from separate parts on Pipecat: speech detection, transcription, the language model, then the voice. It takes about two seconds to answer, costs several times less and speaks Tunisian. It's the default, and the owner can pick the faster one for each agent.",
+          "Both engines call the same agent code as the text chat. Using Pipecat's own reasoning step would have been quicker to build, but I'd have ended up maintaining two agents that slowly drift apart."
+        ]
+      },
+      {
+        "heading": "Getting Tunisian right",
+        "paragraphs": [
+          "Tunisian mixes Arabic with French words and changes the rhythm of a sentence. The model that decides whether a caller has finished kept treating complete questions as half-finished ones, so Tunisian got its own shorter wait.",
+          "For the voice I played the same sentence through several options and listened. The voices sold as Tunisian sounded like a news bulletin. The one that won was an OpenAI voice instructed to speak with a Tunis accent. Swapping it in didn't touch any other part."
+        ]
+      },
+      {
+        "heading": "What went wrong",
+        "bullets": [
+          "I spent time chasing slow replies on my laptop, and I was mostly measuring my own internet connection. On the deployed server the real cause showed up: the speech models didn't have enough CPU.",
+          "The first website import only read the home page, so an agent for a real school knew almost nothing. It now reads the key pages and the footer too.",
+          "The first billing version charged per session, which made long calls far too cheap. It now counts seconds."
+        ]
+      },
+      {
+        "heading": "How it's checked",
+        "paragraphs": [
+          "The backend has more than 1,500 automated tests that run before a change goes in. For credits, for keeping one business's data away from another's and for whole simulated calls, the tests came before the code. The voice itself I judged by ear, on real calls."
+        ]
+      },
+      {
+        "heading": "What's left",
+        "bullets": [
+          "Phone calls still use the faster, more expensive engine. Moving them to the second one would bring Tunisian to the phone.",
+          "An agent only knows what the business gives it. A thin website makes a thin agent.",
+          "The live version is offline now, so the videos below are the way to see it working."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Watch the demo",
+        "url": "https://youtu.be/Lwy4TEMAQvE"
+      },
+      {
+        "label": "Watch the teaser",
+        "url": "https://youtu.be/RfaY07loIew"
+      }
+    ]
+  },
+  {
+    "id": "samewave",
+    "title": "Samewave",
+    "titleTag": "Samewave: matching people by music taste",
+    "headline": "An app that finds the people who listen to what you listen to",
+    "description": "How I built Samewave: ranked matching in SQL, Wrapped screenshots read on the phone, and identities hidden until both people say yes.",
+    "published": "2026-12-22",
+    "status": "Live and free to use",
+    "summary": "When Wrapped came out in December 2026, it told each person that someone out there had almost the same year in music, without saying who. Many sites tried to pair those exact two people. I thought it was more useful to show you everyone who is close, so I built that.",
+    "facts": [
+      [
+        "Type",
+        "Personal project, live since December 2026"
+      ],
+      [
+        "Role",
+        "Everything: idea, design, code, launch"
+      ],
+      [
+        "Stack",
+        "React 19, TypeScript, Supabase (Postgres 17, Edge Functions), Tesseract.js, Web Push, Cloudflare Pages"
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "How it works",
+        "paragraphs": [
+          "You type your top artists, songs and genres, or drop in your Wrapped screenshots. When someone's list is close to yours, you both see a score and what you share, with no names. If you both agree to connect, you see the nickname or social account the other person chose to share."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/samewave-flow.webp",
+            "alt": "Three phone screens: a match score of 71, the inbox, and a story card to share",
+            "w": 1360,
+            "h": 850,
+            "caption": "Match, connect, share. The people shown are invented."
+          }
+        ]
+      },
+      {
+        "heading": "Scoring a match",
+        "paragraphs": [
+          "Rank matters. Having the same number one artist says more than both having someone in fifth place, so each position has its own weight. Artists count for 45% of the score, songs 40% and genres 15%.",
+          "My first version needed three artists or songs in common before showing anything. With few people signed up, that meant a lot of empty screens. Now one is enough, and weak matches are labelled as a small overlap so nobody is misled."
+        ]
+      },
+      {
+        "heading": "Reading screenshots without uploading them",
+        "paragraphs": [
+          "A Wrapped screenshot can say more than you meant to share, so the text recognition runs in the browser and the image never leaves the phone. A browser test fails if an import contacts any other server. You check every line before it's saved.",
+          "Recognition isn't perfect. It sometimes drops a space, so \"LilPeep\" and \"Lil Peep\" are treated as the same artist."
+        ]
+      },
+      {
+        "heading": "Keeping people anonymous",
+        "paragraphs": [
+          "The other person's id is never sent to your browser. The database only releases a name or a social account once both people have accepted, and either one can take it back later."
+        ]
+      },
+      {
+        "heading": "Limits",
+        "bullets": [
+          "\"The Beatles\" and \"Beatles\" don't match. I left out fuzzy matching because a false match felt worse than a missed one.",
+          "I tuned the score on made-up listeners. It needs another look once there are enough real ones."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Open Samewave",
+        "url": "https://getsamewave.pages.dev"
+      },
+      {
+        "label": "Source code on GitHub",
+        "url": "https://github.com/RideneFiras/SameWave"
+      },
+      {
+        "label": "Promo video on Instagram",
+        "url": "https://www.instagram.com/p/DgeNLMfMmSd/"
+      }
+    ]
+  },
+  {
     "id": "store-support-agent",
     "title": "Store Support Agent",
     "headline": "A support agent that checks real stock and won't be talked into a discount",
@@ -55,6 +237,15 @@
           "answer_from_kb runs a vector search over the store's policies in Supabase and answers only from what it finds.",
           "A fulfillment sync polls Notion every 30 seconds. When the team marks an order Fulfilled, stock and reservations update in the Sheet, and the same order is never applied twice.",
           "n8n mirrors every change to Supabase, and a Next.js dashboard on Vercel shows it live through Supabase Realtime. The dashboard only displays data. Every decision happens in n8n."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/store-system.webp",
+            "alt": "Diagram of the support agent: chat, injection filter, orchestrator, three subagents and the connected apps",
+            "w": 1360,
+            "h": 1479,
+            "caption": "How the pieces connect"
+          }
         ]
       },
       {
@@ -110,91 +301,6 @@
       {
         "label": "Raw prompt-injection results",
         "url": "https://github.com/RideneFiras/MultiAppHackathon/blob/main/tests/results/02_adversarial_eval.md"
-      }
-    ]
-  },
-  {
-    "id": "chronoworks",
-    "title": "ChronoWorks",
-    "headline": "Time, tasks and invoices for freelancers, where the database is the referee",
-    "titleTag": "ChronoWorks: freelancer time and invoicing on Supabase RLS",
-    "description": "ChronoWorks links a freelancer's time, tasks, leave and invoices. Postgres triggers and RLS enforce gapless numbering and frozen invoices.",
-    "published": "2026-10-11",
-    "status": "Open-source MVP, self-hosted",
-    "summary": "ChronoWorks is one place where a freelancer runs the business side of their work: clients, projects, time, tasks, leave and invoices, all linked. It is built for Tunisia and France first (TND and EUR, matricule fiscal and SIRET, stamp duty, withholding tax, EU reverse charge). Row-level security, constraints and triggers in Postgres enforce the rules, so a bug in the UI can't produce a wrong invoice or leak another user's data.",
-    "facts": [
-      [
-        "Type",
-        "Open-source MVP, deployable to your own Supabase and Vercel"
-      ],
-      [
-        "Markets",
-        "Tunisia and France, French and English interface"
-      ],
-      [
-        "Stack",
-        "Next.js 16 (App Router), TypeScript, Tailwind v4, Supabase (Postgres, Auth, Storage), dnd-kit, @react-pdf/renderer, next-intl"
-      ]
-    ],
-    "sections": [
-      {
-        "heading": "Problem and target user",
-        "paragraphs": [
-          "A freelancer working alone usually ends up with a spreadsheet for hours, a kanban tool for tasks, and a word processor for invoices. Nothing knows about anything else, so the same hour gets typed three times, and the invoice is assembled by hand at the end of the month, from memory.",
-          "ChronoWorks makes those one system. A task has a log-time button, time becomes invoice lines, and issuing an invoice locks the time behind it."
-        ]
-      },
-      {
-        "heading": "Constraints and requirements",
-        "bullets": [
-          "An issued invoice must never change afterwards: not its fields, its lines, or the time entries behind it.",
-          "Invoice numbers must be gapless per year.",
-          "Raising a rate or editing a client's details later must not rewrite invoices already sent.",
-          "Money in two currencies with different precision: TND with three decimals, EUR with two.",
-          "One user's data must be unreachable by any other user or by a signed-out visitor."
-        ]
-      },
-      {
-        "heading": "Architecture and engineering decisions",
-        "paragraphs": [
-          "The rule that shapes everything: the database is the referee, not the UI."
-        ],
-        "bullets": [
-          "Every table has row-level security scoped to the signed-in user. Child rows use composite foreign keys, so a row can't reference another account's data even by accident.",
-          "A trigger freezes an issued invoice, its lines and the time entries behind it.",
-          "issue_invoice() is the only way to issue an invoice. It assigns the gapless number, recomputes totals from the lines, and snapshots both parties' billing details.",
-          "A project's rate is copied onto each invoice line when the line is created, so a rate change next year can't alter last year's invoice.",
-          "Money is numeric in Postgres and a scaled bigint in code, never a float. Durations are whole minutes everywhere.",
-          "Leave is drawn on the week grid and excluded from working-day counts."
-        ]
-      },
-      {
-        "heading": "My contribution",
-        "paragraphs": [
-          "I designed and built it: the data model, the Postgres migration with its triggers and RLS policies, the Next.js app, the PDF invoices, and the verification and seed scripts. All commits in the public repository are mine."
-        ]
-      },
-      {
-        "heading": "Verified outcomes",
-        "bullets": [
-          "An RLS test script creates two throwaway users, has one build a full workload, then tries every way it can to reach that data as the other user and as a signed-out visitor. Result: 46 checks, 0 failed.",
-          "A verify script checks the live Supabase project: Google sign-in enabled, anonymous access refused on all 12 tables, and the functions and private storage buckets present.",
-          "The MVP scope is built: auth, clients, projects with status history, the week grid and timer, leave, boards, invoices with PDF and storage, settings, GDPR export, and account deletion."
-        ]
-      },
-      {
-        "heading": "Limitations",
-        "bullets": [
-          "It's an MVP, not a hosted service. You deploy it to your own Supabase project and Vercel account.",
-          "Sign-in is Google only.",
-          "Out of scope for v1: dashboards and revenue charts, quotes, expenses, recurring projects, invoice reminders, sending email, accountant export, Arabic and RTL, and teams."
-        ]
-      }
-    ],
-    "links": [
-      {
-        "label": "Source code on GitHub",
-        "url": "https://github.com/RideneFiras/ChronoWorks"
       }
     ]
   },
@@ -274,6 +380,412 @@
       {
         "label": "The setup document, v1 and v2, on GitHub",
         "url": "https://github.com/RideneFiras/ClaudeCodeTeam"
+      }
+    ]
+  },
+  {
+    "id": "hubspot-two-way-sync",
+    "title": "HubSpot Two-Way Sync",
+    "titleTag": "HubSpot two-way sync with FastAPI and webhooks",
+    "headline": "Keeping an app and HubSpot in agreement when both can change",
+    "description": "A two-way HubSpot integration in FastAPI: signed webhooks, conflict handling, loop protection and a review step before anything is pushed.",
+    "published": "2026-12-22",
+    "status": "Built in five days as a technical assessment",
+    "summary": "Copying contacts from HubSpot into an app is simple. It gets harder when people edit both sides, because you have to decide who wins and make sure an update doesn't bounce back and forth forever. This project handles both cases for contacts and companies.",
+    "facts": [
+      [
+        "Context",
+        "Technical assessment, February 2026, cleaned up later for GitHub"
+      ],
+      [
+        "Role",
+        "Sole developer"
+      ],
+      [
+        "Stack",
+        "FastAPI, Supabase (Postgres), HubSpot OAuth, webhooks and CRM v3 API, Server-Sent Events"
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "From HubSpot to the app",
+        "paragraphs": [
+          "Each customer connects their own HubSpot account. When a contact changes there, HubSpot calls a webhook. The app checks the signature, replies straight away and does the work in the background: fetch the full record, compare dates, save it, refresh the screen."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/hubspot-dashboard.webp",
+            "alt": "Dashboard with sync mode, record counts and a list of synced contacts",
+            "w": 1280,
+            "h": 1000,
+            "caption": "The dashboard in demo mode, with invented contacts"
+          }
+        ]
+      },
+      {
+        "heading": "When both sides changed",
+        "paragraphs": [
+          "By default the latest edit wins, and the decision is logged. Some teams won't accept that for customer data, so there is a second mode where nothing goes to HubSpot until someone has looked at it. It shows each field before and after, and warns if the record changed in HubSpot in the meantime."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/hubspot-review.webp",
+            "alt": "Review window listing field changes, one with a conflict warning",
+            "w": 1280,
+            "h": 1000,
+            "caption": "Reviewing changes before they are pushed"
+          }
+        ]
+      },
+      {
+        "heading": "Stopping the loop",
+        "paragraphs": [
+          "Every change the app sends to HubSpot triggers a webhook back to the app. Without protection, the app would treat it as news and send it again. The sync looks at where a change came from and when, and ignores its own."
+        ]
+      },
+      {
+        "heading": "What production would need",
+        "bullets": [
+          "A login on the dashboard. The demo uses one fixed user.",
+          "A real queue with retries. Background tasks are lost if the server restarts.",
+          "Rate limiting for each HubSpot account.",
+          "Automated tests for conflicts and loop protection, which I didn't get to in five days."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Source code on GitHub",
+        "url": "https://github.com/RideneFiras/hubspot-two-way-sync"
+      }
+    ]
+  },
+  {
+    "id": "chronoworks",
+    "title": "ChronoWorks",
+    "headline": "Time, tasks and invoices for freelancers, where the database is the referee",
+    "titleTag": "ChronoWorks: freelancer time and invoicing on Supabase RLS",
+    "description": "ChronoWorks links a freelancer's time, tasks, leave and invoices. Postgres triggers and RLS enforce gapless numbering and frozen invoices.",
+    "published": "2026-10-11",
+    "status": "Open-source MVP, self-hosted",
+    "summary": "ChronoWorks is one place where a freelancer runs the business side of their work: clients, projects, time, tasks, leave and invoices, all linked. It is built for Tunisia and France first (TND and EUR, matricule fiscal and SIRET, stamp duty, withholding tax, EU reverse charge). Row-level security, constraints and triggers in Postgres enforce the rules, so a bug in the UI can't produce a wrong invoice or leak another user's data.",
+    "facts": [
+      [
+        "Type",
+        "Open-source MVP, deployable to your own Supabase and Vercel"
+      ],
+      [
+        "Markets",
+        "Tunisia and France, French and English interface"
+      ],
+      [
+        "Stack",
+        "Next.js 16 (App Router), TypeScript, Tailwind v4, Supabase (Postgres, Auth, Storage), dnd-kit, @react-pdf/renderer, next-intl"
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "Problem and target user",
+        "paragraphs": [
+          "A freelancer working alone usually ends up with a spreadsheet for hours, a kanban tool for tasks, and a word processor for invoices. Nothing knows about anything else, so the same hour gets typed three times, and the invoice is assembled by hand at the end of the month, from memory.",
+          "ChronoWorks makes those one system. A task has a log-time button, time becomes invoice lines, and issuing an invoice locks the time behind it."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/chrono-week.webp",
+            "alt": "Week view with hours per project and a button to create an invoice",
+            "w": 1360,
+            "h": 600,
+            "caption": "The week view, with sample clients"
+          }
+        ]
+      },
+      {
+        "heading": "Constraints and requirements",
+        "bullets": [
+          "An issued invoice must never change afterwards: not its fields, its lines, or the time entries behind it.",
+          "Invoice numbers must be gapless per year.",
+          "Raising a rate or editing a client's details later must not rewrite invoices already sent.",
+          "Money in two currencies with different precision: TND with three decimals, EUR with two.",
+          "One user's data must be unreachable by any other user or by a signed-out visitor."
+        ]
+      },
+      {
+        "heading": "Architecture and engineering decisions",
+        "paragraphs": [
+          "The rule that shapes everything: the database is the referee, not the UI."
+        ],
+        "bullets": [
+          "Every table has row-level security scoped to the signed-in user. Child rows use composite foreign keys, so a row can't reference another account's data even by accident.",
+          "A trigger freezes an issued invoice, its lines and the time entries behind it.",
+          "issue_invoice() is the only way to issue an invoice. It assigns the gapless number, recomputes totals from the lines, and snapshots both parties' billing details.",
+          "A project's rate is copied onto each invoice line when the line is created, so a rate change next year can't alter last year's invoice.",
+          "Money is numeric in Postgres and a scaled bigint in code, never a float. Durations are whole minutes everywhere.",
+          "Leave is drawn on the week grid and excluded from working-day counts."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/chrono-invoice.webp",
+            "alt": "An issued invoice with its lines and a note that it can no longer be edited",
+            "w": 1360,
+            "h": 600,
+            "caption": "An issued invoice can't be edited any more"
+          }
+        ]
+      },
+      {
+        "heading": "My contribution",
+        "paragraphs": [
+          "I designed and built it: the data model, the Postgres migration with its triggers and RLS policies, the Next.js app, the PDF invoices, and the verification and seed scripts. All commits in the public repository are mine."
+        ]
+      },
+      {
+        "heading": "Verified outcomes",
+        "bullets": [
+          "An RLS test script creates two throwaway users, has one build a full workload, then tries every way it can to reach that data as the other user and as a signed-out visitor. Result: 46 checks, 0 failed.",
+          "A verify script checks the live Supabase project: Google sign-in enabled, anonymous access refused on all 12 tables, and the functions and private storage buckets present.",
+          "The MVP scope is built: auth, clients, projects with status history, the week grid and timer, leave, boards, invoices with PDF and storage, settings, GDPR export, and account deletion."
+        ]
+      },
+      {
+        "heading": "Limitations",
+        "bullets": [
+          "It's an MVP, not a hosted service. You deploy it to your own Supabase project and Vercel account.",
+          "Sign-in is Google only.",
+          "Out of scope for v1: dashboards and revenue charts, quotes, expenses, recurring projects, invoice reminders, sending email, accountant export, Arabic and RTL, and teams."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Source code on GitHub",
+        "url": "https://github.com/RideneFiras/ChronoWorks"
+      }
+    ]
+  },
+  {
+    "id": "explain-my-policy",
+    "title": "Explain My Policy",
+    "titleTag": "Explain My Policy: insurance PDFs in plain English",
+    "headline": "Upload an insurance policy, find out what it really covers",
+    "description": "A web app that turns an insurance policy PDF into a plain-English report, with the numbers checked in code and automatic refunds when a report fails.",
+    "published": "2026-12-22",
+    "status": "Built, not launched",
+    "summary": "Insurance policies are long, and the expensive details sit deep inside. A home policy can show a $1,000 deductible on the first page and a percentage for storm damage much later that works out to $7,700. Explain My Policy reads the PDF and puts that kind of detail first.",
+    "facts": [
+      [
+        "Type",
+        "Personal project, August 2026"
+      ],
+      [
+        "Stack",
+        "React, TypeScript, Tailwind CSS, visx, FastAPI, Supabase, Stripe, Claude"
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "The report",
+        "paragraphs": [
+          "Risks are sorted by what they could cost you, with a page reference for each. The charts only appear when the policy has something to show. An early version compared the number of coverages to the number of exclusions. It looked nice and told you nothing, so I removed it."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/policy-risk.webp",
+            "alt": "Report section listing three risks, each marked high impact with a page reference",
+            "w": 1360,
+            "h": 600,
+            "caption": "Risks sorted by cost. The insurer and the policy are invented."
+          },
+          {
+            "src": "/assets/work/cs/policy-charts.webp",
+            "alt": "Charts of the real deductible and of coverage limits drawn to scale",
+            "w": 1360,
+            "h": 600,
+            "caption": "The deductible you expect next to the one you'd pay"
+          }
+        ]
+      },
+      {
+        "heading": "Checking the model's work",
+        "paragraphs": [
+          "The model reads the PDF directly and has to fill in a fixed structure based on how policies are organised. Then ordinary Python checks the result: does 2% of the house's value match the amount given, is a sub-limit larger than the coverage it belongs to, do the dates run backwards. I preferred that to asking a second model, which costs more and can be wrong too.",
+          "Each problem lowers a confidence score. If it drops too low, the report runs again for free, and if it still fails the credit is refunded automatically."
+        ]
+      },
+      {
+        "heading": "No account, little data",
+        "paragraphs": [
+          "You pay per report and don't sign up. A private link opens your report, and the PDF is deleted once the report exists unless you ask to keep it. The downside is that if you lose the link and clear your browser, the report is gone. The checkout page says so."
+        ]
+      },
+      {
+        "heading": "Why it isn't live",
+        "paragraphs": [
+          "The app is finished, but the terms and privacy pages need a lawyer before I take money for something this close to legal advice. The sample report runs without a backend, so you can try it from the repository."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Source code on GitHub",
+        "url": "https://github.com/RideneFiras/ExplainMyPolicy"
+      }
+    ]
+  },
+  {
+    "id": "5g-throughput",
+    "title": "5G Throughput Prediction",
+    "titleTag": "5G throughput prediction with XGBoost and SHAP",
+    "headline": "Predicting 5G speed, and explaining the prediction",
+    "description": "A six-person Esprit project that predicts 5G throughput with XGBoost and explains each result with SHAP and a short written summary.",
+    "published": "2026-12-22",
+    "status": "Team project at Esprit, 2025",
+    "summary": "Given signal measurements from a phone, how fast will the connection be, and why? Six of us worked on this for our integrated project at Esprit. The team compared models, and I put together the pipeline and the app that serves the result.",
+    "facts": [
+      [
+        "Team",
+        "Six students"
+      ],
+      [
+        "My part",
+        "The neural network experiment, the MLOps pipeline, the API and the explanation feature"
+      ],
+      [
+        "Stack",
+        "Python, Azure ML, XGBoost, SHAP, FastAPI, MLflow, PostgreSQL, Elasticsearch, Kibana, Docker, GitHub Actions"
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "Choosing the model",
+        "paragraphs": [
+          "Over the project we compared more than 300 models on Azure ML. Each of us also took one type of model and trained it on the same data. Mine was the neural network, and it lost: its average error was well above the tree-based models. Louai's XGBoost came first, with an R² of 0.949 and a typical error of 9.5 Mbit/s, against 10.8 for the public Kaggle solution we started from. That's the one we used."
+        ]
+      },
+      {
+        "heading": "Explaining a prediction",
+        "paragraphs": [
+          "A number like 18.9 Mbit/s doesn't tell a network engineer what to fix. SHAP measures how much each input pushed the prediction up or down, and GPT-4o turns that into a short text with a rating, the main causes and a few suggestions. Explanations are cached, so opening the same one twice doesn't call the model again, and you can save them as a PDF."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/5g-insight.webp",
+            "alt": "Generated explanation of a prediction of 18.87 Mbit/s, rated fair",
+            "w": 585,
+            "h": 743,
+            "caption": "The explanation for a prediction of 18.87 Mbit/s"
+          }
+        ]
+      },
+      {
+        "heading": "Around the model",
+        "paragraphs": [
+          "Training and evaluation run from a Makefile and are logged in MLflow. Evaluation scores also go to Elasticsearch, so a Kibana dashboard shows whether a new version got worse. Everything starts with one Docker Compose command. We later added a cleaner front end called SpeedSense."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/5g-kibana.webp",
+            "alt": "Kibana dashboard showing RMSE, MAE and R2 for two evaluation runs",
+            "w": 991,
+            "h": 625,
+            "caption": "Evaluation scores in Kibana, from an earlier version of the model"
+          },
+          {
+            "src": "/assets/work/cs/5g-front.webp",
+            "alt": "SpeedSense page for uploading a CSV file of network data",
+            "w": 1360,
+            "h": 652,
+            "caption": "The SpeedSense front end"
+          }
+        ]
+      },
+      {
+        "heading": "Limits",
+        "paragraphs": [
+          "All of this was trained on one public dataset. A real operator would have to retrain it on its own network before trusting the numbers."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Pipeline and API on GitHub",
+        "url": "https://github.com/RideneFiras/QosMLOPS"
+      },
+      {
+        "label": "Front end on GitHub",
+        "url": "https://github.com/RideneFiras/SpeedSense_Front"
+      },
+      {
+        "label": "Model comparison",
+        "url": "https://github.com/RideneFiras/Model_Comparaison_PI"
+      }
+    ]
+  },
+  {
+    "id": "tt-assistant",
+    "title": "TT Assistant",
+    "titleTag": "TT Assistant: a chatbot that understands Tunisian",
+    "headline": "A telecom chatbot you can write to the way people in Tunisia write",
+    "description": "TT Assistant, a hackathon chatbot that answers telecom questions in Tunisian, Arabic, French and English, by text or voice. 3rd place, AI for CSR Hackathon.",
+    "published": "2026-12-22",
+    "status": "3rd place, AI for CSR Hackathon, 2025",
+    "summary": "People in Tunisia often type the dialect in Latin letters, mix in French and skip the spelling. Most support bots give up at that point. Four of us built one that copes, for a hackathon challenge about Tunisie Telecom's customer service.",
+    "facts": [
+      [
+        "Team",
+        "Louai Ouni, Nomo Philippe André, Wilfried Bone and me"
+      ],
+      [
+        "Where",
+        "Web page and Telegram"
+      ],
+      [
+        "Stack",
+        "n8n, OpenAI, Whisper, FastAPI, Google Sheets, Telegram"
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "Two steps instead of one",
+        "paragraphs": [
+          "The first agent doesn't answer anything. It takes the raw message, typos included, works out the language and rewrites it as a clear question. The second agent looks that question up in a sheet of real questions and answers, then replies in the customer's language. Splitting the job helped, because the lookup is much easier with a clean question."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/tt-workflow.webp",
+            "alt": "n8n workflow with web and Telegram inputs, two AI agents and a Google Sheets lookup",
+            "w": 1360,
+            "h": 540,
+            "caption": "The n8n workflow. Web and Telegram messages go through the same two agents."
+          }
+        ]
+      },
+      {
+        "heading": "Text or voice",
+        "paragraphs": [
+          "Voice messages are transcribed with Whisper and follow the same path as text. That mattered for the challenge, which was about including people who find a website or a form difficult."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/tt-web.webp",
+            "alt": "Web chat answering questions in Arabic and suggesting follow-up questions",
+            "w": 1360,
+            "h": 550,
+            "caption": "The web version, with suggested follow-up questions"
+          }
+        ]
+      },
+      {
+        "heading": "Limits",
+        "paragraphs": [
+          "It's a hackathon prototype. It only knows what's in the sheet, and it can't see a customer's account. When the answer isn't there, it says so and gives the support number."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Source code on GitHub",
+        "url": "https://github.com/RideneFiras/ChatbotTT"
       }
     ]
   }

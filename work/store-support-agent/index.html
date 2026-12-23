@@ -82,6 +82,7 @@
           <li>A fulfillment sync polls Notion every 30 seconds. When the team marks an order Fulfilled, stock and reservations update in the Sheet, and the same order is never applied twice.</li>
           <li>n8n mirrors every change to Supabase, and a Next.js dashboard on Vercel shows it live through Supabase Realtime. The dashboard only displays data. Every decision happens in n8n.</li>
         </ul>
+        <figure class="cs-fig"><a href="/assets/work/cs/store-system.webp"><img src="/assets/work/cs/store-system.webp" alt="Diagram of the support agent: chat, injection filter, orchestrator, three subagents and the connected apps" width="1360" height="1479" loading="lazy" decoding="async"></a><figcaption>How the pieces connect</figcaption></figure>
 
         <h2>Key engineering decisions</h2>
         <p>The model never decides availability. Stock numbers never reach it, so it can&#39;t leak them or round them in the customer&#39;s favour. When two customers want the last two hoodies, the second one is told availability can&#39;t be confirmed and is logged as a Follow-up in Notion, instead of being sold stock already promised to someone else.</p>
@@ -113,7 +114,7 @@
           <li>The adversarial test set is 10 prompts. That&#39;s evidence the layers work as designed, not a guarantee against every attack.</li>
         </ul>
 
-        <h2>Source and demo</h2>
+        <h2>Links</h2>
         <ul class="cs-links">
           <li><a href="https://youtu.be/t3_HilAUTEQ" target="_blank" rel="noopener">Watch the 2-minute demo ↗</a></li>
           <li><a href="https://github.com/RideneFiras/MultiAppHackathon" target="_blank" rel="noopener">Source code on GitHub ↗</a></li>

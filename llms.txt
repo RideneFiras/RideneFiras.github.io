@@ -18,7 +18,7 @@ I build AI products that do real work. I design, build and ship AI products for 
 - Availability: Currently freelancing
 - Languages: Arabic (native), English (fluent), French (fluent)
 - Education: Engineering Degree in Computer Science, Esprit: School of Engineering (graduated 2026); Mathematics & Physics, Integrated Preparatory Cycle, Esprit (2020 – 2023)
-- Shipped projects: 20 · Certifications: 22
+- Shipped projects: 21 · Certifications: 22
 - Last updated: 2026-12-22
 
 ## Contact
@@ -63,6 +63,23 @@ I build AI products that do real work. I design, build and ship AI products for 
 
 ## Case studies
 
+### [VocaFlow: A platform where a small business sets up its own AI phone agent](https://firasridene.tech/work/vocaflow/)
+
+Small businesses miss calls: they close at night, or everyone is busy with a customer. VocaFlow lets the owner create an agent that picks up, answers from the business's own documents and books appointments. I designed and built it during my end-of-studies internship.
+
+- Status: End-of-studies project at Agile4UX, 2026
+- Watch the demo: https://youtu.be/Lwy4TEMAQvE
+- Watch the teaser: https://youtu.be/RfaY07loIew
+
+### [Samewave: An app that finds the people who listen to what you listen to](https://firasridene.tech/work/samewave/)
+
+When Wrapped came out in December 2026, it told each person that someone out there had almost the same year in music, without saying who. Many sites tried to pair those exact two people. I thought it was more useful to show you everyone who is close, so I built that.
+
+- Status: Live and free to use
+- Open Samewave: https://getsamewave.pages.dev
+- Source code on GitHub: https://github.com/RideneFiras/SameWave
+- Promo video on Instagram: https://www.instagram.com/p/DgeNLMfMmSd/
+
 ### [Store Support Agent: A support agent that checks real stock and won't be talked into a discount](https://firasridene.tech/work/store-support-agent/)
 
 Loomhaus is an AI customer-support agent for a small online store. An orchestrator agent in n8n dispatches to three subagents (inventory, order capture, knowledge base) wired to Google Sheets, Notion and Supabase. The stock decision is made by workflow logic, not by the model, and four independent layers defend against prompt injection. Built in about five hours for the Multi-App AI Agent Hackathon, and tested against the live systems.
@@ -72,6 +89,20 @@ Loomhaus is an AI customer-support agent for a small online store. An orchestrat
 - Source code on GitHub: https://github.com/RideneFiras/MultiAppHackathon
 - Raw prompt-injection results: https://github.com/RideneFiras/MultiAppHackathon/blob/main/tests/results/02_adversarial_eval.md
 
+### [13-Agent Dev Team: One engineer and 13 AI agents, from first commit to client testing in 14 days](https://firasridene.tech/work/claude-code-team/)
+
+A multi-site food business ran its operations on a pilot built with spreadsheets and scripts. I rebuilt it as a multi-tenant SaaS, alone, with a team of 13 specialised agents, two AI coding tools and a written process that keeps them out of each other's way.
+
+- Status: Used on a client project, not named here
+- The setup document, v1 and v2, on GitHub: https://github.com/RideneFiras/ClaudeCodeTeam
+
+### [HubSpot Two-Way Sync: Keeping an app and HubSpot in agreement when both can change](https://firasridene.tech/work/hubspot-two-way-sync/)
+
+Copying contacts from HubSpot into an app is simple. It gets harder when people edit both sides, because you have to decide who wins and make sure an update doesn't bounce back and forth forever. This project handles both cases for contacts and companies.
+
+- Status: Built in five days as a technical assessment
+- Source code on GitHub: https://github.com/RideneFiras/hubspot-two-way-sync
+
 ### [ChronoWorks: Time, tasks and invoices for freelancers, where the database is the referee](https://firasridene.tech/work/chronoworks/)
 
 ChronoWorks is one place where a freelancer runs the business side of their work: clients, projects, time, tasks, leave and invoices, all linked. It is built for Tunisia and France first (TND and EUR, matricule fiscal and SIRET, stamp duty, withholding tax, EU reverse charge). Row-level security, constraints and triggers in Postgres enforce the rules, so a bug in the UI can't produce a wrong invoice or leak another user's data.
@@ -79,12 +110,28 @@ ChronoWorks is one place where a freelancer runs the business side of their work
 - Status: Open-source MVP, self-hosted
 - Source code on GitHub: https://github.com/RideneFiras/ChronoWorks
 
-### [13-Agent Dev Team: One engineer and 13 AI agents, from first commit to client testing in 14 days](https://firasridene.tech/work/claude-code-team/)
+### [Explain My Policy: Upload an insurance policy, find out what it really covers](https://firasridene.tech/work/explain-my-policy/)
 
-A multi-site food business ran its operations on a pilot built with spreadsheets and scripts. I rebuilt it as a multi-tenant SaaS, alone, with a team of 13 specialised agents, two AI coding tools and a written process that keeps them out of each other's way.
+Insurance policies are long, and the expensive details sit deep inside. A home policy can show a $1,000 deductible on the first page and a percentage for storm damage much later that works out to $7,700. Explain My Policy reads the PDF and puts that kind of detail first.
 
-- Status: Used on a client project, not named here
-- The setup document, v1 and v2, on GitHub: https://github.com/RideneFiras/ClaudeCodeTeam
+- Status: Built, not launched
+- Source code on GitHub: https://github.com/RideneFiras/ExplainMyPolicy
+
+### [5G Throughput Prediction: Predicting 5G speed, and explaining the prediction](https://firasridene.tech/work/5g-throughput/)
+
+Given signal measurements from a phone, how fast will the connection be, and why? Six of us worked on this for our integrated project at Esprit. The team compared models, and I put together the pipeline and the app that serves the result.
+
+- Status: Team project at Esprit, 2025
+- Pipeline and API on GitHub: https://github.com/RideneFiras/QosMLOPS
+- Front end on GitHub: https://github.com/RideneFiras/SpeedSense_Front
+- Model comparison: https://github.com/RideneFiras/Model_Comparaison_PI
+
+### [TT Assistant: A telecom chatbot you can write to the way people in Tunisia write](https://firasridene.tech/work/tt-assistant/)
+
+People in Tunisia often type the dialect in Latin letters, mix in French and skip the spelling. Most support bots give up at that point. Four of us built one that copes, for a hackathon challenge about Tunisie Telecom's customer service.
+
+- Status: 3rd place, AI for CSR Hackathon, 2025
+- Source code on GitHub: https://github.com/RideneFiras/ChatbotTT
 
 ## Projects
 
@@ -96,7 +143,7 @@ Multi-tenant platform for building and deploying AI voice agents across phone, c
 - Built real-time voice agents with knowledge retrieval, data collection, and human handoff at sub-second latency.
 - Enabled businesses to offer 24/7 customer engagement without added headcount, handling inquiries, bookings, and support.
 - Stack: React, FastAPI, Supabase, OpenAI Realtime API, Twilio, Stripe, Redis, Docker, Azure
-- Details: https://firasridene.tech/#vocaflow
+- Case study: https://firasridene.tech/work/vocaflow/
 - Demo: https://youtu.be/Lwy4TEMAQvE
 
 ### Samewave
@@ -107,7 +154,7 @@ Match with everyone who listens like you, from your Wrapped top 5. Identities st
 - Designed for privacy: screenshots are read on-device with self-hosted OCR, every table has row-level security, and identities are revealed only on mutual, revocable consent.
 - Implemented rank-weighted SQL matching, web push alerts, and shareable story cards, tested with unit, database, and Playwright suites on desktop and phone.
 - Stack: React, TypeScript, Vite, Supabase, PostgreSQL, Tesseract.js, Web Push, Cloudflare Pages, Playwright
-- Details: https://firasridene.tech/#samewave
+- Case study: https://firasridene.tech/work/samewave/
 - Live: https://getsamewave.pages.dev
 - Source: https://github.com/RideneFiras/SameWave
 - Demo: https://www.instagram.com/p/DgeNLMfMmSd/
@@ -164,7 +211,7 @@ Multi-tenant integration that keeps an app's contacts and companies in step with
 - Designed two-way sync with last-write-wins conflict resolution, an echo guard against sync loops, and duplicate detection by email and domain.
 - Added a review-before-push mode that shows a field-by-field diff against live HubSpot data, with conflict warnings, before anything is sent.
 - Stack: FastAPI, Python, Supabase, PostgreSQL, HubSpot API, OAuth 2.0, Webhooks, Server-Sent Events
-- Details: https://firasridene.tech/#hubspot-two-way-sync
+- Case study: https://firasridene.tech/work/hubspot-two-way-sync/
 - Source: https://github.com/RideneFiras/hubspot-two-way-sync
 
 ### ChronoWorks
@@ -177,6 +224,17 @@ Unified platform for freelancers to manage clients, projects, time, tasks, leave
 - Stack: Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS, dnd-kit, Vercel
 - Case study: https://firasridene.tech/work/chronoworks/
 - Source: https://github.com/RideneFiras/ChronoWorks
+
+### Explain My Policy
+
+Upload an insurance policy PDF and get a plain-English report of what's covered, what isn't, and what could cost you. (GenAI · insurance)
+
+- Built a pay-per-report app that reads a policy PDF and ranks its risks by how much they could cost, with page references.
+- Checked every report in plain Python after the model runs, with a free retry and an automatic refund if it still fails.
+- Kept data to a minimum: no accounts, private links, and the PDF deleted once the report exists.
+- Stack: React, TypeScript, Tailwind CSS, FastAPI, Supabase, Stripe, Claude
+- Case study: https://firasridene.tech/work/explain-my-policy/
+- Source: https://github.com/RideneFiras/ExplainMyPolicy
 
 ### Multi-Agent Prospecting System
 
@@ -223,11 +281,11 @@ Social platform for Tunisian teachers with AI generation of fiches, quizzes, and
 
 Multilingual voice and text chatbot built on a Tunisie Telecom challenge. 3rd place at the AI for CSR Hackathon. (conversational AI)
 
-- Built an inclusive multilingual chatbot for a Tunisie Telecom hackathon challenge, supporting Arabic, French, English, and Tunisian dialect.
-- Enabled both voice and text interaction using Whisper for speech and GPT-4o for responses.
+- Built a multilingual chatbot in a team of four for a Tunisie Telecom hackathon challenge, supporting Arabic, French, English, and Tunisian dialect.
+- Enabled both voice and text interaction using Whisper for speech and GPT-4o mini for responses.
 - Won 3rd place at the AI for CSR Hackathon.
-- Stack: GPT-4o, Whisper, LangChain, FastAPI, n8n, Telegram
-- Details: https://firasridene.tech/#tt-assistant
+- Stack: n8n, GPT-4o mini, Whisper, FastAPI, Google Sheets, Telegram
+- Case study: https://firasridene.tech/work/tt-assistant/
 - Source: https://github.com/RideneFiras/ChatbotTT
 
 ### Airline Customer Service Assistant
@@ -237,19 +295,19 @@ GenAI capstone (Kaggle × Google): structured-dialogue assistant with RAG over a
 - Designed a conversational assistant that collects customer information through structured dialogue.
 - Reduced repetitive customer support tasks by automating the handling of frequent inquiries.
 - Integrated an intelligent search engine to provide contextualized responses from a dedicated knowledge base.
-- Stack: Python, LangChain, ChromaDB, RAG, Gradio, Gemini
+- Stack: Python, Gemini, RAG, Gradio
 - Details: https://firasridene.tech/#airline-assistant
 - Source: https://github.com/RideneFiras/KagglexGoogle
 
 ### 5G Throughput Prediction
 
-Full MLOps pipeline comparing 300+ models on Azure ML, explainable and monitored in production. (MLOps)
+Team project at Esprit: a model that predicts 5G speed, explains each prediction, and tracks its own scores. (MLOps)
 
-- Built a full MLOps pipeline predicting 5G network throughput, comparing 300+ models via Azure ML.
+- Built the MLOps pipeline for a six-person project predicting 5G network throughput, comparing 300+ models via Azure ML.
 - Added explainability with SHAP and GPT-4o to make model decisions interpretable for non-technical stakeholders.
 - Deployed the pipeline in Docker with monitoring through Elasticsearch and Kibana.
 - Stack: Azure ML, FastAPI, Docker, Elasticsearch, Kibana, SHAP, MLflow, GitHub Actions
-- Details: https://firasridene.tech/#5g-throughput
+- Case study: https://firasridene.tech/work/5g-throughput/
 - Source: https://github.com/RideneFiras/QosMLOPS
 
 ### Industrial Anomaly Detection
