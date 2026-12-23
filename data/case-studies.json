@@ -633,6 +633,100 @@
     ]
   },
   {
+    "id": "pedagogia",
+    "title": "Pedagog'IA",
+    "titleTag": "Pedagog'IA: a social platform for Tunisian teachers",
+    "headline": "A place for Tunisian teachers to share lessons, with an AI that drafts them",
+    "description": "How I built Pedagog'IA, a social platform for Tunisian teachers with a feed, messages and an AI assistant that drafts lesson sheets, quizzes and exercises.",
+    "published": "2026-12-23",
+    "status": "Personal project, 2026. Built, not launched yet",
+    "summary": "Teachers in Tunisia already share their material on Facebook, where a good lesson sheet disappears down the feed in a day. Pedagog'IA keeps the familiar part and adds what a teacher needs: filters by subject, level and region, saved posts, and help writing the lesson.",
+    "facts": [
+      [
+        "Role",
+        "Design and development"
+      ],
+      [
+        "Users",
+        "Primary, middle and high school teachers"
+      ],
+      [
+        "Language",
+        "French"
+      ],
+      [
+        "Stack",
+        "Next.js, TypeScript, Tailwind CSS, FastAPI, Supabase, GitHub Models (GPT-4o mini)"
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "Keeping it close to Facebook",
+        "paragraphs": [
+          "Most teachers have no time to learn a new app, so I kept asking whether a screen would feel strange to someone who only uses Facebook. That gave me one feed in date order, big buttons and reactions they already know. Notifications are written as sentences, like \"Khadija a aimé ta fiche\"."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/pedagogia-feed.webp",
+            "alt": "Pedagog'IA feed with filters by subject and a shared lesson sheet",
+            "w": 920,
+            "h": 800,
+            "caption": "The feed, seen from a test account"
+          }
+        ]
+      },
+      {
+        "heading": "What teachers can do",
+        "paragraphs": [
+          "They can post a lesson with images, keep a draft for later, follow colleagues, send messages and save what they want to reuse. A shared lesson can be read without an account, so a link sent on WhatsApp works for everyone. Signing in is only needed to react or reply."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/pedagogia-post.webp",
+            "alt": "A lesson post about Pythagoras' theorem with reactions and a save button",
+            "w": 748,
+            "h": 480,
+            "caption": "A shared lesson"
+          },
+          {
+            "src": "/assets/work/cs/pedagogia-profile.webp",
+            "alt": "Profile form with photo, name, school and region",
+            "w": 920,
+            "h": 800,
+            "caption": "The profile form. Only the name is required on this part"
+          }
+        ]
+      },
+      {
+        "heading": "Drafting a lesson with AI",
+        "paragraphs": [
+          "The teacher picks a subject, a level and a chapter, then asks for a lesson sheet, a quiz or exercises. The draft lands in the normal post editor, so they read it and correct it before anyone else sees it.",
+          "Each teacher starts with five free credits. The credit is taken before the AI is called, in a single database update, so clicking twice on the last credit can't produce two lessons. If the AI fails, the credit comes back. From the admin page I can add more."
+        ]
+      },
+      {
+        "heading": "The bug that took one line",
+        "paragraphs": [
+          "At one point many screens looked wrong on some sizes, with menus showing where they should be hidden. The Tailwind configuration was missing one folder, so every style used only in that folder was dropped from the final CSS. The fix was one line. Since then I check the real pages in a browser after each round of changes, not only the code."
+        ]
+      },
+      {
+        "heading": "What's left",
+        "bullets": [
+          "The drafts come from the model's general knowledge. I want them based on the official textbooks, but I need a clear answer on copyright first.",
+          "Request limits are switched off and have to come back before real users arrive.",
+          "It hasn't been tried by a group of teachers yet, and that will probably change more than anything on this list."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Code on GitHub",
+        "url": "https://github.com/RideneFiras/PedagogIA"
+      }
+    ]
+  },
+  {
     "id": "5g-throughput",
     "title": "5G Throughput Prediction",
     "titleTag": "5G throughput prediction with XGBoost and SHAP",

@@ -19,7 +19,7 @@ I build AI products that do real work. I design, build and ship AI products for 
 - Languages: Arabic (native), English (fluent), French (fluent)
 - Education: Engineering Degree in Computer Science, Esprit: School of Engineering (graduated 2026); Mathematics & Physics, Integrated Preparatory Cycle, Esprit (2020 – 2023)
 - Shipped projects: 21 · Certifications: 22
-- Last updated: 2026-12-22
+- Last updated: 2026-12-23
 
 ## Contact
 
@@ -117,6 +117,13 @@ Insurance policies are long, and the expensive details sit deep inside. A home p
 - Status: Built, not launched
 - Source code on GitHub: https://github.com/RideneFiras/ExplainMyPolicy
 
+### [Pedagog'IA: A place for Tunisian teachers to share lessons, with an AI that drafts them](https://firasridene.tech/work/pedagogia/)
+
+Teachers in Tunisia already share their material on Facebook, where a good lesson sheet disappears down the feed in a day. Pedagog'IA keeps the familiar part and adds what a teacher needs: filters by subject, level and region, saved posts, and help writing the lesson.
+
+- Status: Personal project, 2026. Built, not launched yet
+- Code on GitHub: https://github.com/RideneFiras/PedagogIA
+
 ### [5G Throughput Prediction: Predicting 5G speed, and explaining the prediction](https://firasridene.tech/work/5g-throughput/)
 
 Given signal measurements from a phone, how fast will the connection be, and why? Six of us worked on this for our integrated project at Esprit. The team compared models, and I put together the pipeline and the app that serves the result.
@@ -159,6 +166,17 @@ Match with everyone who listens like you, from your Wrapped top 5. Identities st
 - Source: https://github.com/RideneFiras/SameWave
 - Demo: https://www.instagram.com/p/DgeNLMfMmSd/
 
+### Explain My Policy
+
+Upload an insurance policy PDF and get a plain-English report of what's covered, what isn't, and what could cost you. (GenAI · insurance)
+
+- Built a pay-per-report app that reads a policy PDF and ranks its risks by how much they could cost, with page references.
+- Checked every report in plain Python after the model runs, with a free retry and an automatic refund if it still fails.
+- Kept data to a minimum: no accounts, private links, and the PDF deleted once the report exists.
+- Stack: React, TypeScript, Tailwind CSS, FastAPI, Supabase, Stripe, Claude
+- Case study: https://firasridene.tech/work/explain-my-policy/
+- Source: https://github.com/RideneFiras/ExplainMyPolicy
+
 ### Store Support Agent
 
 AI customer support agent for e-commerce that checks real inventory before promising availability, and resists prompt-injection attempts to override its own rules. (AI Automation)
@@ -170,6 +188,93 @@ AI customer support agent for e-commerce that checks real inventory before promi
 - Case study: https://firasridene.tech/work/store-support-agent/
 - Source: https://github.com/RideneFiras/MultiAppHackathon
 - Demo: https://youtu.be/t3_HilAUTEQ
+
+### 5G Throughput Prediction
+
+Team project at Esprit: a model that predicts 5G speed, explains each prediction, and tracks its own scores. (MLOps)
+
+- Built the MLOps pipeline for a six-person project predicting 5G network throughput, comparing 300+ models via Azure ML.
+- Added explainability with SHAP and GPT-4o to make model decisions interpretable for non-technical stakeholders.
+- Deployed the pipeline in Docker with monitoring through Elasticsearch and Kibana.
+- Stack: Azure ML, FastAPI, Docker, Elasticsearch, Kibana, SHAP, MLflow, GitHub Actions
+- Case study: https://firasridene.tech/work/5g-throughput/
+- Source: https://github.com/RideneFiras/QosMLOPS
+
+### HubSpot Two-Way Sync
+
+Multi-tenant integration that keeps an app's contacts and companies in step with HubSpot, in both directions, in near real time. (CRM integration)
+
+- Built per-tenant HubSpot OAuth with encrypted, auto-refreshing tokens, and signature-verified webhooks that pull changes within seconds.
+- Designed two-way sync with last-write-wins conflict resolution, an echo guard against sync loops, and duplicate detection by email and domain.
+- Added a review-before-push mode that shows a field-by-field diff against live HubSpot data, with conflict warnings, before anything is sent.
+- Stack: FastAPI, Python, Supabase, PostgreSQL, HubSpot API, OAuth 2.0, Webhooks, Server-Sent Events
+- Case study: https://firasridene.tech/work/hubspot-two-way-sync/
+- Source: https://github.com/RideneFiras/hubspot-two-way-sync
+
+### ChronoWorks
+
+Unified platform for freelancers to manage clients, projects, time, tasks, leave, and invoices in one linked system. (SaaS · freelance ops)
+
+- Designed a linked data model where logging time on a task feeds project status, leave-adjusted totals, and client invoices automatically.
+- Built a locked invoicing system with gapless numbering and immutable issued invoices, enforced with Postgres triggers and row-level security.
+- Implemented tax-profile logic for Tunisia and France, covering VAT, matricule fiscal, stamp duty, and reverse charge.
+- Stack: Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS, dnd-kit, Vercel
+- Case study: https://firasridene.tech/work/chronoworks/
+- Source: https://github.com/RideneFiras/ChronoWorks
+
+### Pedagog'IA
+
+Social platform for Tunisian teachers with AI generation of fiches, quizzes, and exercises. (EdTech · GenAI)
+
+- Built a social platform for Tunisian teachers to share resources, combined with an AI feature generating fiches, quizzes, and exercises.
+- Implemented an AI credits system, admin panel, and full social feed feature set.
+- Designed the AI generation flow around subject, level, and chapter inputs for fast lesson prep.
+- Stack: Next.js, FastAPI, Supabase, GitHub Models (gpt-4o-mini)
+- Case study: https://firasridene.tech/work/pedagogia/
+- Source: https://github.com/RideneFiras/PedagogIA
+
+### LeadGenMAP
+
+Platform that generates qualified leads from Google Maps with filterable criteria and CSV export. (lead generation)
+
+- Built a platform that generates leads from Google Maps with filterable search criteria and CSV export.
+- Reduced research time and improved prospect quality through automated extraction and filtering.
+- Stack: Google Maps API, SerperAPI, FastAPI, Next.js, Docker
+- Details: https://firasridene.tech/#leadgenmap
+- Source: https://github.com/RideneFiras/LeadGenMAP
+
+### Airline Customer Service Assistant
+
+GenAI capstone (Kaggle × Google): structured-dialogue assistant with RAG over a dedicated knowledge base. (conversational AI)
+
+- Designed a conversational assistant that collects customer information through structured dialogue.
+- Reduced repetitive customer support tasks by automating the handling of frequent inquiries.
+- Integrated an intelligent search engine to provide contextualized responses from a dedicated knowledge base.
+- Stack: Python, Gemini, RAG, Gradio
+- Details: https://firasridene.tech/#airline-assistant
+- Source: https://github.com/RideneFiras/KagglexGoogle
+
+### TT Assistant
+
+Multilingual voice and text chatbot built on a Tunisie Telecom challenge. 3rd place at the AI for CSR Hackathon. (conversational AI)
+
+- Built a multilingual chatbot in a team of four for a Tunisie Telecom hackathon challenge, supporting Arabic, French, English, and Tunisian dialect.
+- Enabled both voice and text interaction using Whisper for speech and GPT-4o mini for responses.
+- Won 3rd place at the AI for CSR Hackathon.
+- Stack: n8n, GPT-4o mini, Whisper, FastAPI, Google Sheets, Telegram
+- Case study: https://firasridene.tech/work/tt-assistant/
+- Source: https://github.com/RideneFiras/ChatbotTT
+
+### Industrial Anomaly Detection
+
+CNN autoencoder trained only on defect-free screws flags visual defects by reconstruction error. (computer vision)
+
+- Built a CNN autoencoder trained only on defect-free images to flag visual defects through reconstruction error.
+- Delivered real-time inspection with confidence scoring for production line use.
+- Reached 99% accuracy on the screw images used for evaluation.
+- Stack: TensorFlow, FastAPI, OpenCV, TailwindCSS
+- Details: https://firasridene.tech/#anomaly-detection
+- Source: https://github.com/RideneFiras/Anomaly_detection
 
 ### Multi-Site Operations SaaS
 
@@ -203,39 +308,6 @@ A live design-thinking workshop for a room of about 200: people answer on their 
 - Stack: FastAPI, Python, React, TypeScript, WebSocket, three.js, GSAP, SQLite
 - Details: https://firasridene.tech/#live-ai-workshop
 
-### HubSpot Two-Way Sync
-
-Multi-tenant integration that keeps an app's contacts and companies in step with HubSpot, in both directions, in near real time. (CRM integration)
-
-- Built per-tenant HubSpot OAuth with encrypted, auto-refreshing tokens, and signature-verified webhooks that pull changes within seconds.
-- Designed two-way sync with last-write-wins conflict resolution, an echo guard against sync loops, and duplicate detection by email and domain.
-- Added a review-before-push mode that shows a field-by-field diff against live HubSpot data, with conflict warnings, before anything is sent.
-- Stack: FastAPI, Python, Supabase, PostgreSQL, HubSpot API, OAuth 2.0, Webhooks, Server-Sent Events
-- Case study: https://firasridene.tech/work/hubspot-two-way-sync/
-- Source: https://github.com/RideneFiras/hubspot-two-way-sync
-
-### ChronoWorks
-
-Unified platform for freelancers to manage clients, projects, time, tasks, leave, and invoices in one linked system. (SaaS · freelance ops)
-
-- Designed a linked data model where logging time on a task feeds project status, leave-adjusted totals, and client invoices automatically.
-- Built a locked invoicing system with gapless numbering and immutable issued invoices, enforced with Postgres triggers and row-level security.
-- Implemented tax-profile logic for Tunisia and France, covering VAT, matricule fiscal, stamp duty, and reverse charge.
-- Stack: Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS, dnd-kit, Vercel
-- Case study: https://firasridene.tech/work/chronoworks/
-- Source: https://github.com/RideneFiras/ChronoWorks
-
-### Explain My Policy
-
-Upload an insurance policy PDF and get a plain-English report of what's covered, what isn't, and what could cost you. (GenAI · insurance)
-
-- Built a pay-per-report app that reads a policy PDF and ranks its risks by how much they could cost, with page references.
-- Checked every report in plain Python after the model runs, with a free retry and an automatic refund if it still fails.
-- Kept data to a minimum: no accounts, private links, and the PDF deleted once the report exists.
-- Stack: React, TypeScript, Tailwind CSS, FastAPI, Supabase, Stripe, Claude
-- Case study: https://firasridene.tech/work/explain-my-policy/
-- Source: https://github.com/RideneFiras/ExplainMyPolicy
-
 ### Multi-Agent Prospecting System
 
 Agents that research, qualify, and analyze prospects, then write the outreach and the reports. (multi-agent automation)
@@ -266,61 +338,6 @@ Automated research, generation, and publication of Facebook content, with a huma
 - Stack: Python, n8n, MCP, Meta Developer, Tavily, ChromaDB
 - Details: https://firasridene.tech/#content-automation
 
-### Pedagog'IA
-
-Social platform for Tunisian teachers with AI generation of fiches, quizzes, and exercises. (EdTech · GenAI)
-
-- Built a social platform for Tunisian teachers to share resources, combined with an AI feature generating fiches, quizzes, and exercises.
-- Implemented an AI credits system, admin panel, and full social feed feature set.
-- Designed the AI generation flow around subject, level, and chapter inputs for fast lesson prep.
-- Stack: Next.js, FastAPI, Supabase, pgvector, GitHub Models (gpt-4o-mini)
-- Details: https://firasridene.tech/#pedagogia
-- Source: https://github.com/RideneFiras/PedagogIA
-
-### TT Assistant
-
-Multilingual voice and text chatbot built on a Tunisie Telecom challenge. 3rd place at the AI for CSR Hackathon. (conversational AI)
-
-- Built a multilingual chatbot in a team of four for a Tunisie Telecom hackathon challenge, supporting Arabic, French, English, and Tunisian dialect.
-- Enabled both voice and text interaction using Whisper for speech and GPT-4o mini for responses.
-- Won 3rd place at the AI for CSR Hackathon.
-- Stack: n8n, GPT-4o mini, Whisper, FastAPI, Google Sheets, Telegram
-- Case study: https://firasridene.tech/work/tt-assistant/
-- Source: https://github.com/RideneFiras/ChatbotTT
-
-### Airline Customer Service Assistant
-
-GenAI capstone (Kaggle × Google): structured-dialogue assistant with RAG over a dedicated knowledge base. (conversational AI)
-
-- Designed a conversational assistant that collects customer information through structured dialogue.
-- Reduced repetitive customer support tasks by automating the handling of frequent inquiries.
-- Integrated an intelligent search engine to provide contextualized responses from a dedicated knowledge base.
-- Stack: Python, Gemini, RAG, Gradio
-- Details: https://firasridene.tech/#airline-assistant
-- Source: https://github.com/RideneFiras/KagglexGoogle
-
-### 5G Throughput Prediction
-
-Team project at Esprit: a model that predicts 5G speed, explains each prediction, and tracks its own scores. (MLOps)
-
-- Built the MLOps pipeline for a six-person project predicting 5G network throughput, comparing 300+ models via Azure ML.
-- Added explainability with SHAP and GPT-4o to make model decisions interpretable for non-technical stakeholders.
-- Deployed the pipeline in Docker with monitoring through Elasticsearch and Kibana.
-- Stack: Azure ML, FastAPI, Docker, Elasticsearch, Kibana, SHAP, MLflow, GitHub Actions
-- Case study: https://firasridene.tech/work/5g-throughput/
-- Source: https://github.com/RideneFiras/QosMLOPS
-
-### Industrial Anomaly Detection
-
-CNN autoencoder trained only on defect-free screws flags visual defects by reconstruction error. (computer vision)
-
-- Built a CNN autoencoder trained only on defect-free images to flag visual defects through reconstruction error.
-- Delivered real-time inspection with confidence scoring for production line use.
-- Reached 99% accuracy on the screw images used for evaluation.
-- Stack: TensorFlow, FastAPI, OpenCV, TailwindCSS
-- Details: https://firasridene.tech/#anomaly-detection
-- Source: https://github.com/RideneFiras/Anomaly_detection
-
 ### Odoo Integrations
 
 Odoo CRM wired into a multi-agent prospecting system, plus a facial-recognition attendance module. (integrations)
@@ -329,16 +346,6 @@ Odoo CRM wired into a multi-agent prospecting system, plus a facial-recognition 
 - Built a facial recognition attendance system integrated with Odoo's attendance module.
 - Stack: Odoo, Python, OpenCV
 - Details: https://firasridene.tech/#odoo-integrations
-
-### LeadGenMAP
-
-Platform that generates qualified leads from Google Maps with filterable criteria and CSV export. (lead generation)
-
-- Built a platform that generates leads from Google Maps with filterable search criteria and CSV export.
-- Reduced research time and improved prospect quality through automated extraction and filtering.
-- Stack: Google Maps API, SerperAPI, FastAPI, Next.js, Docker
-- Details: https://firasridene.tech/#leadgenmap
-- Source: https://github.com/RideneFiras/LeadGenMAP
 
 ### n8n Workflow Library
 

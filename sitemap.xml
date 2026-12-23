@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://firasridene.tech/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
       <image:loc>https://firasridene.tech/assets/firas.jpg</image:loc>
     </image:image>
@@ -35,6 +35,10 @@
   <url>
     <loc>https://firasridene.tech/work/explain-my-policy/</loc>
     <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://firasridene.tech/work/pedagogia/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://firasridene.tech/work/5g-throughput/</loc>

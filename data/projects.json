@@ -50,6 +50,29 @@
     }
   },
   {
+    "id": "explain-my-policy",
+    "title": "Explain My Policy",
+    "domain": "GenAI · insurance",
+    "tags": [
+      "product"
+    ],
+    "oneliner": "Upload an insurance policy PDF and get a plain-English report of what's covered, what isn't, and what could cost you.",
+    "bullets": [
+      "Built a pay-per-report app that reads a policy PDF and ranks its risks by how much they could cost, with page references.",
+      "Checked every report in plain Python after the model runs, with a free retry and an automatic refund if it still fails.",
+      "Kept data to a minimum: no accounts, private links, and the PDF deleted once the report exists."
+    ],
+    "stack": "React, TypeScript, Tailwind CSS, FastAPI, Supabase, Stripe, Claude",
+    "github": "https://github.com/RideneFiras/ExplainMyPolicy",
+    "demo": "",
+    "image": {
+      "src": "/assets/work/explain-my-policy.webp",
+      "alt": "Explain My Policy landing page: your insurance policy, in plain English",
+      "w": 1107,
+      "h": 692
+    }
+  },
+  {
     "title": "Store Support Agent",
     "domain": "AI Automation",
     "tags": [
@@ -72,6 +95,192 @@
       "alt": "The n8n workflow behind the support agent",
       "w": 1200,
       "h": 750
+    }
+  },
+  {
+    "id": "5g-throughput",
+    "title": "5G Throughput Prediction",
+    "domain": "MLOps",
+    "tags": [
+      "ml"
+    ],
+    "oneliner": "Team project at Esprit: a model that predicts 5G speed, explains each prediction, and tracks its own scores.",
+    "bullets": [
+      "Built the MLOps pipeline for a six-person project predicting 5G network throughput, comparing 300+ models via Azure ML.",
+      "Added explainability with SHAP and GPT-4o to make model decisions interpretable for non-technical stakeholders.",
+      "Deployed the pipeline in Docker with monitoring through Elasticsearch and Kibana."
+    ],
+    "stack": "Azure ML, FastAPI, Docker, Elasticsearch, Kibana, SHAP, MLflow, GitHub Actions",
+    "github": "https://github.com/RideneFiras/QosMLOPS",
+    "demo": "",
+    "image": {
+      "src": "/assets/work/5g.webp",
+      "alt": "SpeedSense home page about 5G network performance",
+      "w": 1200,
+      "h": 750
+    }
+  },
+  {
+    "title": "HubSpot Two-Way Sync",
+    "domain": "CRM integration",
+    "tags": [
+      "automation",
+      "product"
+    ],
+    "oneliner": "Multi-tenant integration that keeps an app's contacts and companies in step with HubSpot, in both directions, in near real time.",
+    "bullets": [
+      "Built per-tenant HubSpot OAuth with encrypted, auto-refreshing tokens, and signature-verified webhooks that pull changes within seconds.",
+      "Designed two-way sync with last-write-wins conflict resolution, an echo guard against sync loops, and duplicate detection by email and domain.",
+      "Added a review-before-push mode that shows a field-by-field diff against live HubSpot data, with conflict warnings, before anything is sent."
+    ],
+    "stack": "FastAPI, Python, Supabase, PostgreSQL, HubSpot API, OAuth 2.0, Webhooks, Server-Sent Events",
+    "github": "https://github.com/RideneFiras/hubspot-two-way-sync",
+    "demo": "",
+    "id": "hubspot-two-way-sync",
+    "image": {
+      "src": "/assets/work/hubspot.webp",
+      "alt": "HubSpot Sync dashboard with contact counts and sync status",
+      "w": 1200,
+      "h": 750
+    }
+  },
+  {
+    "title": "ChronoWorks",
+    "domain": "SaaS · freelance ops",
+    "tags": [
+      "product",
+      "automation"
+    ],
+    "oneliner": "Unified platform for freelancers to manage clients, projects, time, tasks, leave, and invoices in one linked system.",
+    "bullets": [
+      "Designed a linked data model where logging time on a task feeds project status, leave-adjusted totals, and client invoices automatically.",
+      "Built a locked invoicing system with gapless numbering and immutable issued invoices, enforced with Postgres triggers and row-level security.",
+      "Implemented tax-profile logic for Tunisia and France, covering VAT, matricule fiscal, stamp duty, and reverse charge."
+    ],
+    "stack": "Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS, dnd-kit, Vercel",
+    "github": "https://github.com/RideneFiras/ChronoWorks",
+    "demo": "",
+    "id": "chronoworks",
+    "image": {
+      "src": "/assets/work/chronoworks.webp",
+      "alt": "ChronoWorks week view with hours logged per project",
+      "w": 960,
+      "h": 600
+    }
+  },
+  {
+    "id": "pedagogia",
+    "title": "Pedagog'IA",
+    "domain": "EdTech · GenAI",
+    "tags": [
+      "product"
+    ],
+    "oneliner": "Social platform for Tunisian teachers with AI generation of fiches, quizzes, and exercises.",
+    "bullets": [
+      "Built a social platform for Tunisian teachers to share resources, combined with an AI feature generating fiches, quizzes, and exercises.",
+      "Implemented an AI credits system, admin panel, and full social feed feature set.",
+      "Designed the AI generation flow around subject, level, and chapter inputs for fast lesson prep."
+    ],
+    "stack": "Next.js, FastAPI, Supabase, GitHub Models (gpt-4o-mini)",
+    "github": "https://github.com/RideneFiras/PedagogIA",
+    "demo": "",
+    "image": {
+      "src": "/assets/work/pedagogia.webp",
+      "alt": "Pedagog'IA feed with a shared lesson sheet on Pythagoras' theorem",
+      "w": 1200,
+      "h": 750
+    }
+  },
+  {
+    "id": "leadgenmap",
+    "title": "LeadGenMAP",
+    "domain": "lead generation",
+    "tags": [
+      "automation",
+      "product"
+    ],
+    "oneliner": "Platform that generates qualified leads from Google Maps with filterable criteria and CSV export.",
+    "bullets": [
+      "Built a platform that generates leads from Google Maps with filterable search criteria and CSV export.",
+      "Reduced research time and improved prospect quality through automated extraction and filtering."
+    ],
+    "stack": "Google Maps API, SerperAPI, FastAPI, Next.js, Docker",
+    "github": "https://github.com/RideneFiras/LeadGenMAP",
+    "demo": "",
+    "image": {
+      "src": "/assets/work/leadgenmap.webp",
+      "alt": "Lead search form with a map for choosing the area",
+      "w": 900,
+      "h": 562
+    }
+  },
+  {
+    "id": "airline-assistant",
+    "title": "Airline Customer Service Assistant",
+    "domain": "conversational AI",
+    "tags": [
+      "voice"
+    ],
+    "oneliner": "GenAI capstone (Kaggle × Google): structured-dialogue assistant with RAG over a dedicated knowledge base.",
+    "bullets": [
+      "Designed a conversational assistant that collects customer information through structured dialogue.",
+      "Reduced repetitive customer support tasks by automating the handling of frequent inquiries.",
+      "Integrated an intelligent search engine to provide contextualized responses from a dedicated knowledge base."
+    ],
+    "stack": "Python, Gemini, RAG, Gradio",
+    "github": "https://github.com/RideneFiras/KagglexGoogle",
+    "demo": "",
+    "image": {
+      "src": "/assets/work/airline.webp",
+      "alt": "Airline Assistant chat asking for a name and flight number",
+      "w": 1200,
+      "h": 750
+    }
+  },
+  {
+    "id": "tt-assistant",
+    "title": "TT Assistant",
+    "domain": "conversational AI",
+    "tags": [
+      "voice"
+    ],
+    "oneliner": "Multilingual voice and text chatbot built on a Tunisie Telecom challenge. 3rd place at the AI for CSR Hackathon.",
+    "bullets": [
+      "Built a multilingual chatbot in a team of four for a Tunisie Telecom hackathon challenge, supporting Arabic, French, English, and Tunisian dialect.",
+      "Enabled both voice and text interaction using Whisper for speech and GPT-4o mini for responses.",
+      "Won 3rd place at the AI for CSR Hackathon."
+    ],
+    "stack": "n8n, GPT-4o mini, Whisper, FastAPI, Google Sheets, Telegram",
+    "github": "https://github.com/RideneFiras/ChatbotTT",
+    "demo": "",
+    "image": {
+      "src": "/assets/work/tt-assistant.webp",
+      "alt": "TT Assistant chat answering questions in Tunisian and English",
+      "w": 1200,
+      "h": 749
+    }
+  },
+  {
+    "id": "anomaly-detection",
+    "title": "Industrial Anomaly Detection",
+    "domain": "computer vision",
+    "tags": [
+      "ml"
+    ],
+    "oneliner": "CNN autoencoder trained only on defect-free screws flags visual defects by reconstruction error.",
+    "bullets": [
+      "Built a CNN autoencoder trained only on defect-free images to flag visual defects through reconstruction error.",
+      "Delivered real-time inspection with confidence scoring for production line use.",
+      "Reached 99% accuracy on the screw images used for evaluation."
+    ],
+    "stack": "TensorFlow, FastAPI, OpenCV, TailwindCSS",
+    "github": "https://github.com/RideneFiras/Anomaly_detection",
+    "demo": "",
+    "image": {
+      "src": "/assets/work/anomaly.webp",
+      "alt": "Screw inspection page with a result of Good",
+      "w": 618,
+      "h": 386
     }
   },
   {
@@ -132,77 +341,6 @@
     "demo": ""
   },
   {
-    "title": "HubSpot Two-Way Sync",
-    "domain": "CRM integration",
-    "tags": [
-      "automation",
-      "product"
-    ],
-    "oneliner": "Multi-tenant integration that keeps an app's contacts and companies in step with HubSpot, in both directions, in near real time.",
-    "bullets": [
-      "Built per-tenant HubSpot OAuth with encrypted, auto-refreshing tokens, and signature-verified webhooks that pull changes within seconds.",
-      "Designed two-way sync with last-write-wins conflict resolution, an echo guard against sync loops, and duplicate detection by email and domain.",
-      "Added a review-before-push mode that shows a field-by-field diff against live HubSpot data, with conflict warnings, before anything is sent."
-    ],
-    "stack": "FastAPI, Python, Supabase, PostgreSQL, HubSpot API, OAuth 2.0, Webhooks, Server-Sent Events",
-    "github": "https://github.com/RideneFiras/hubspot-two-way-sync",
-    "demo": "",
-    "id": "hubspot-two-way-sync",
-    "image": {
-      "src": "/assets/work/hubspot.webp",
-      "alt": "HubSpot Sync dashboard with contact counts and sync status",
-      "w": 1200,
-      "h": 750
-    }
-  },
-  {
-    "title": "ChronoWorks",
-    "domain": "SaaS · freelance ops",
-    "tags": [
-      "product",
-      "automation"
-    ],
-    "oneliner": "Unified platform for freelancers to manage clients, projects, time, tasks, leave, and invoices in one linked system.",
-    "bullets": [
-      "Designed a linked data model where logging time on a task feeds project status, leave-adjusted totals, and client invoices automatically.",
-      "Built a locked invoicing system with gapless numbering and immutable issued invoices, enforced with Postgres triggers and row-level security.",
-      "Implemented tax-profile logic for Tunisia and France, covering VAT, matricule fiscal, stamp duty, and reverse charge."
-    ],
-    "stack": "Next.js, TypeScript, Supabase, PostgreSQL, Tailwind CSS, dnd-kit, Vercel",
-    "github": "https://github.com/RideneFiras/ChronoWorks",
-    "demo": "",
-    "id": "chronoworks",
-    "image": {
-      "src": "/assets/work/chronoworks.webp",
-      "alt": "ChronoWorks week view with hours logged per project",
-      "w": 960,
-      "h": 600
-    }
-  },
-  {
-    "id": "explain-my-policy",
-    "title": "Explain My Policy",
-    "domain": "GenAI · insurance",
-    "tags": [
-      "product"
-    ],
-    "oneliner": "Upload an insurance policy PDF and get a plain-English report of what's covered, what isn't, and what could cost you.",
-    "bullets": [
-      "Built a pay-per-report app that reads a policy PDF and ranks its risks by how much they could cost, with page references.",
-      "Checked every report in plain Python after the model runs, with a free retry and an automatic refund if it still fails.",
-      "Kept data to a minimum: no accounts, private links, and the PDF deleted once the report exists."
-    ],
-    "stack": "React, TypeScript, Tailwind CSS, FastAPI, Supabase, Stripe, Claude",
-    "github": "https://github.com/RideneFiras/ExplainMyPolicy",
-    "demo": "",
-    "image": {
-      "src": "/assets/work/explain-my-policy.webp",
-      "alt": "Explain My Policy landing page: your insurance policy, in plain English",
-      "w": 1107,
-      "h": 692
-    }
-  },
-  {
     "id": "prospecting-system",
     "title": "Multi-Agent Prospecting System",
     "domain": "multi-agent automation",
@@ -256,121 +394,6 @@
     "demo": ""
   },
   {
-    "id": "pedagogia",
-    "title": "Pedagog'IA",
-    "domain": "EdTech · GenAI",
-    "tags": [
-      "product"
-    ],
-    "oneliner": "Social platform for Tunisian teachers with AI generation of fiches, quizzes, and exercises.",
-    "bullets": [
-      "Built a social platform for Tunisian teachers to share resources, combined with an AI feature generating fiches, quizzes, and exercises.",
-      "Implemented an AI credits system, admin panel, and full social feed feature set.",
-      "Designed the AI generation flow around subject, level, and chapter inputs for fast lesson prep."
-    ],
-    "stack": "Next.js, FastAPI, Supabase, pgvector, GitHub Models (gpt-4o-mini)",
-    "github": "https://github.com/RideneFiras/PedagogIA",
-    "demo": "",
-    "image": {
-      "src": "/assets/work/pedagogia.webp",
-      "alt": "Pedagog'IA feed with a shared lesson sheet on Pythagoras' theorem",
-      "w": 1200,
-      "h": 750
-    }
-  },
-  {
-    "id": "tt-assistant",
-    "title": "TT Assistant",
-    "domain": "conversational AI",
-    "tags": [
-      "voice"
-    ],
-    "oneliner": "Multilingual voice and text chatbot built on a Tunisie Telecom challenge. 3rd place at the AI for CSR Hackathon.",
-    "bullets": [
-      "Built a multilingual chatbot in a team of four for a Tunisie Telecom hackathon challenge, supporting Arabic, French, English, and Tunisian dialect.",
-      "Enabled both voice and text interaction using Whisper for speech and GPT-4o mini for responses.",
-      "Won 3rd place at the AI for CSR Hackathon."
-    ],
-    "stack": "n8n, GPT-4o mini, Whisper, FastAPI, Google Sheets, Telegram",
-    "github": "https://github.com/RideneFiras/ChatbotTT",
-    "demo": "",
-    "image": {
-      "src": "/assets/work/tt-assistant.webp",
-      "alt": "TT Assistant chat answering questions in Tunisian and English",
-      "w": 1200,
-      "h": 749
-    }
-  },
-  {
-    "id": "airline-assistant",
-    "title": "Airline Customer Service Assistant",
-    "domain": "conversational AI",
-    "tags": [
-      "voice"
-    ],
-    "oneliner": "GenAI capstone (Kaggle × Google): structured-dialogue assistant with RAG over a dedicated knowledge base.",
-    "bullets": [
-      "Designed a conversational assistant that collects customer information through structured dialogue.",
-      "Reduced repetitive customer support tasks by automating the handling of frequent inquiries.",
-      "Integrated an intelligent search engine to provide contextualized responses from a dedicated knowledge base."
-    ],
-    "stack": "Python, Gemini, RAG, Gradio",
-    "github": "https://github.com/RideneFiras/KagglexGoogle",
-    "demo": "",
-    "image": {
-      "src": "/assets/work/airline.webp",
-      "alt": "Airline Assistant chat asking for a name and flight number",
-      "w": 1200,
-      "h": 750
-    }
-  },
-  {
-    "id": "5g-throughput",
-    "title": "5G Throughput Prediction",
-    "domain": "MLOps",
-    "tags": [
-      "ml"
-    ],
-    "oneliner": "Team project at Esprit: a model that predicts 5G speed, explains each prediction, and tracks its own scores.",
-    "bullets": [
-      "Built the MLOps pipeline for a six-person project predicting 5G network throughput, comparing 300+ models via Azure ML.",
-      "Added explainability with SHAP and GPT-4o to make model decisions interpretable for non-technical stakeholders.",
-      "Deployed the pipeline in Docker with monitoring through Elasticsearch and Kibana."
-    ],
-    "stack": "Azure ML, FastAPI, Docker, Elasticsearch, Kibana, SHAP, MLflow, GitHub Actions",
-    "github": "https://github.com/RideneFiras/QosMLOPS",
-    "demo": "",
-    "image": {
-      "src": "/assets/work/5g.webp",
-      "alt": "SpeedSense home page about 5G network performance",
-      "w": 1200,
-      "h": 750
-    }
-  },
-  {
-    "id": "anomaly-detection",
-    "title": "Industrial Anomaly Detection",
-    "domain": "computer vision",
-    "tags": [
-      "ml"
-    ],
-    "oneliner": "CNN autoencoder trained only on defect-free screws flags visual defects by reconstruction error.",
-    "bullets": [
-      "Built a CNN autoencoder trained only on defect-free images to flag visual defects through reconstruction error.",
-      "Delivered real-time inspection with confidence scoring for production line use.",
-      "Reached 99% accuracy on the screw images used for evaluation."
-    ],
-    "stack": "TensorFlow, FastAPI, OpenCV, TailwindCSS",
-    "github": "https://github.com/RideneFiras/Anomaly_detection",
-    "demo": "",
-    "image": {
-      "src": "/assets/work/anomaly.webp",
-      "alt": "Screw inspection page with a result of Good",
-      "w": 618,
-      "h": 386
-    }
-  },
-  {
     "id": "odoo-integrations",
     "title": "Odoo Integrations",
     "domain": "integrations",
@@ -385,29 +408,6 @@
     "stack": "Odoo, Python, OpenCV",
     "github": "",
     "demo": ""
-  },
-  {
-    "id": "leadgenmap",
-    "title": "LeadGenMAP",
-    "domain": "lead generation",
-    "tags": [
-      "automation",
-      "product"
-    ],
-    "oneliner": "Platform that generates qualified leads from Google Maps with filterable criteria and CSV export.",
-    "bullets": [
-      "Built a platform that generates leads from Google Maps with filterable search criteria and CSV export.",
-      "Reduced research time and improved prospect quality through automated extraction and filtering."
-    ],
-    "stack": "Google Maps API, SerperAPI, FastAPI, Next.js, Docker",
-    "github": "https://github.com/RideneFiras/LeadGenMAP",
-    "demo": "",
-    "image": {
-      "src": "/assets/work/leadgenmap.webp",
-      "alt": "Lead search form with a map for choosing the area",
-      "w": 900,
-      "h": 562
-    }
   },
   {
     "id": "n8n-workflows",
