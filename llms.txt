@@ -15,11 +15,11 @@ I build AI products that do real work. I design, build and ship AI products for 
 - Name: Firas Ridene
 - Role: AI Engineer (Generative AI & Multi-Agent Systems)
 - Location: Tunis, Tunisia
-- Availability: Currently freelancing
+- Availability: Open to opportunities
 - Languages: Arabic (native), English (fluent), French (fluent)
 - Education: Engineering Degree in Computer Science, Esprit: School of Engineering (graduated 2026); Mathematics & Physics, Integrated Preparatory Cycle, Esprit (2020 – 2023)
 - Shipped projects: 21 · Certifications: 22
-- Last updated: 2026-12-23
+- Last updated: 2026-12-24
 
 ## Contact
 
