@@ -19,12 +19,12 @@ I build AI products that do real work. I design, build and ship AI products for 
 - Languages: Arabic (native), English (fluent), French (fluent)
 - Education: Engineering Degree in Computer Science, Esprit: School of Engineering (graduated 2026); Mathematics & Physics, Integrated Preparatory Cycle, Esprit (2020 – 2023)
 - Shipped projects: 21 · Certifications: 22
-- Last updated: 2026-12-24
+- Last updated: 2026-12-26
 
 ## Contact
 
 - Website: https://firasridene.tech/
-- Email: firas.ridene@outlook.com
+- Email: firas@firasridene.tech
 - GitHub: https://github.com/RideneFiras
 - LinkedIn: https://www.linkedin.com/in/firas-ridene
 - YouTube channel: https://www.youtube.com/@FirasRidene
