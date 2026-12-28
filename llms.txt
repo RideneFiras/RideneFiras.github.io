@@ -401,6 +401,5 @@ A predictive analytics project uncovering key churn drivers and revenue patterns
 
 ## Optional
 
-- [Book a call (15-min introduction or 30-min AI & automation discussion)](https://firasridene.tech/book/)
 - [Legal notice, terms of service & privacy policy (French)](https://firasridene.tech/legal/)
 - [Website source code](https://github.com/RideneFiras/RideneFiras.github.io)
