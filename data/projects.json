@@ -97,6 +97,53 @@
     }
   },
   {
+    "id": "job-hunt",
+    "title": "Job Search System",
+    "domain": "AI automation · self-hosted",
+    "tags": [
+      "agents",
+      "automation"
+    ],
+    "oneliner": "My own job search, run as an automated system on a home server: it finds companies, writes and sends emails, sorts replies, and answers my questions on Telegram.",
+    "bullets": [
+      "Built an n8n pipeline that finds recently funded companies, scores the fit, verifies a contact address, then drafts and sends emails under a daily cap.",
+      "Wrote a mail sorter that labels every job email and only archives one when four separate checks agree, because a missed interview costs more than a cluttered inbox.",
+      "Added a dashboard for the whole search and a read-only Telegram assistant that answers from the database when I'm away from my laptop."
+    ],
+    "stack": "n8n, NocoDB, Python, Claude, OpenRouter, Docker, Tailscale, Claude Code",
+    "github": "https://github.com/RideneFiras/job-hunt",
+    "demo": "",
+    "image": {
+      "src": "/assets/work/job-hunt.webp",
+      "alt": "Job search dashboard with listings handled per day and reasons for skipping, company names blurred",
+      "w": 1200,
+      "h": 750
+    }
+  },
+  {
+    "id": "homelab",
+    "title": "Homelab",
+    "domain": "self-hosting · infrastructure",
+    "tags": [
+      "automation"
+    ],
+    "oneliner": "A 2013 laptop from a drawer, turned into the always-on server that runs my automations, for about €1 of electricity a month.",
+    "bullets": [
+      "Set up Debian 13 and Docker on a 4 GB RAM laptop, running n8n, NocoDB, a private dashboard and a VPN around the clock.",
+      "Kept it closed to the internet: public traffic comes through a Cloudflare Tunnel, admin through Tailscale, and the VPN is the only open port.",
+      "Made it recover and report on its own: network and hardware watchdogs, plus a Cloudflare Worker that checks it every 5 minutes and emails me if it goes down."
+    ],
+    "stack": "Debian, Docker, n8n, NocoDB, Cloudflare Tunnel, Cloudflare Workers, Tailscale, AmneziaWG, Claude Code",
+    "github": "https://github.com/RideneFiras/homelab",
+    "demo": "",
+    "image": {
+      "src": "/assets/work/homelab.webp",
+      "alt": "The parts of the home server: an old Lenovo laptop and a fiber router",
+      "w": 1200,
+      "h": 750
+    }
+  },
+  {
     "title": "Store Support Agent",
     "domain": "AI Automation",
     "tags": [

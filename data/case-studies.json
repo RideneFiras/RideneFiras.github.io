@@ -978,5 +978,196 @@
         "url": "https://github.com/RideneFiras/ChatbotTT"
       }
     ]
+  },
+  {
+    "id": "job-hunt",
+    "title": "Job Search System",
+    "titleTag": "Self-hosted AI job search system case study",
+    "headline": "Automating my own job search, on my own server",
+    "description": "How Firas Ridene automated his job search with n8n, Claude and NocoDB on a self-hosted home server: outreach, mail sorting, a dashboard and a Telegram assistant.",
+    "published": "2026-12-29",
+    "status": "In use every day, self-hosted on my homelab",
+    "summary": "Applying by hand took me a full day for about 16 applications. So I did what I do with any repetitive process: mapped it, then automated the parts that don't need me.",
+    "facts": [
+      [
+        "Context",
+        "Personal project, December 2026"
+      ],
+      [
+        "Role",
+        "Sole developer, and the only user"
+      ],
+      [
+        "Hosting",
+        "My own home server, a 2013 laptop running Debian and Docker"
+      ],
+      [
+        "Stack",
+        "n8n, NocoDB, Python, Claude (Sonnet and Haiku) and GPT-4.1 mini through OpenRouter, Claude Code"
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "What runs by itself",
+        "bullets": [
+          "A lead finder looks for recently funded small companies every morning, scores the fit and finds a verified contact address.",
+          "A drafter writes one email per company, checks the style and picks one of five resume versions.",
+          "A sender spaces the emails out, with a daily cap that grows each week and one contact per domain.",
+          "A watcher matches replies and bounces to the right company.",
+          "A checker reads new fellowship and program posts three times a day and sends me only the ones that may fit."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/jobhunt-n8n.webp",
+            "alt": "n8n canvas with the drafter lane above the sender lane",
+            "w": 765,
+            "h": 393,
+            "caption": "Two lanes of the n8n pipeline: the drafter and the sender"
+          }
+        ]
+      },
+      {
+        "heading": "What runs when I ask",
+        "paragraphs": [
+          "Applying to posted jobs happens in my browser, with Claude Code. It reads each listing first, skips the ones I can't take, such as a required language I don't speak, fills in the form from a fixed answer sheet and logs the result. In the first two days it read 167 listings and applied to 58.",
+          "Messages to people always wait for my OK."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/jobhunt-listings.webp",
+            "alt": "Dashboard page with listings handled per day, skip reasons and a table of listings",
+            "w": 1425,
+            "h": 1105,
+            "caption": "Every listing is logged, with the reason when it was skipped. Names are blurred"
+          }
+        ]
+      },
+      {
+        "heading": "Being wrong is expensive in one direction",
+        "paragraphs": [
+          "Filing away an interview invitation by mistake costs far more than a messy inbox. So the mail sorter archives an email only when four things are true: it is a confirmation or a rejection, the model is at least 90% sure, there is no interview wording left in it, and it came from an automated sender. Anything else stays in the inbox."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/jobhunt-inbox.webp",
+            "alt": "Dashboard page with job emails per day and a table of sorted emails",
+            "w": 1425,
+            "h": 1105,
+            "caption": "What the sorter did with each email. Names and subjects are blurred"
+          }
+        ]
+      },
+      {
+        "heading": "Key engineering decisions",
+        "bullets": [
+          "The system never invents an answer. If something isn't on the answer sheet, the application waits for me.",
+          "The Telegram assistant can only read. It has no tool that sends, edits or deletes.",
+          "The dashboard and database are reachable only over my private network.",
+          "The dashboard is a single HTML file with no build step, because the server has 4 GB of RAM."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Source code on GitHub",
+        "url": "https://github.com/RideneFiras/job-hunt"
+      },
+      {
+        "label": "The server it runs on",
+        "url": "https://firasridene.tech/work/homelab/"
+      }
+    ]
+  },
+  {
+    "id": "homelab",
+    "title": "Homelab",
+    "titleTag": "Homelab: old laptop to home server case study",
+    "headline": "Turning a 2013 laptop into a server I can rely on",
+    "description": "How Firas Ridene turned a 2013 Lenovo laptop into an always-on home server with Debian, Docker, n8n, Cloudflare Tunnel, Tailscale and a VPN.",
+    "published": "2026-12-29",
+    "status": "Running 24/7",
+    "summary": "I could have rented a €5 server and been done in ten minutes. I used an old laptop instead, to learn what a server needs: booting, networking, security, remote access, and staying alive with the lid closed.",
+    "facts": [
+      [
+        "Context",
+        "Personal project, December 2026"
+      ],
+      [
+        "Hardware",
+        "Lenovo IdeaPad Flex 14: Intel i3-4010U, 4 GB RAM, 500 GB disk"
+      ],
+      [
+        "Cost",
+        "€0 for the machine, about €1 of electricity a month"
+      ],
+      [
+        "Stack",
+        "Debian 13, Docker, n8n, NocoDB, Cloudflare Tunnel and Workers, Tailscale, AmneziaWG"
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "What it runs",
+        "paragraphs": [
+          "n8n for my automations, a NocoDB database, a private dashboard and a VPN back into my home network. My job search system runs on it every day."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/homelab-ingredients.webp",
+            "alt": "An old Lenovo laptop, a fiber router, a power strip, a charger and an Ethernet cable",
+            "w": 1312,
+            "h": 1199,
+            "caption": "Everything it took"
+          }
+        ]
+      },
+      {
+        "heading": "Three ways in, one open port",
+        "bullets": [
+          "The public reaches n8n through a Cloudflare Tunnel that the laptop opens itself, so no port is open for it.",
+          "I manage it over Tailscale, a private network only my devices are in.",
+          "The VPN is the only open port, and it only accepts devices that have a key I created."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/homelab-access.webp",
+            "alt": "Diagram: anyone comes in through Cloudflare, I come in through Tailscale, and the VPN is the only open door",
+            "w": 1080,
+            "h": 1350,
+            "caption": "How each kind of visitor reaches the server"
+          }
+        ]
+      },
+      {
+        "heading": "Staying up without me",
+        "bullets": [
+          "A network watchdog resets the Ethernet connection when it drops, and a hardware watchdog reboots the laptop if it freezes.",
+          "A Cloudflare Worker checks the server from outside every 5 minutes, emails me when it's down, and keeps a status page with 90 days of history.",
+          "Security updates install themselves, SSH accepts keys only, and the firewall blocks everything by default."
+        ]
+      },
+      {
+        "heading": "Built with Claude Code",
+        "paragraphs": [
+          "Claude Code wrote the installer USB, guided me through the Debian setup from photos of the screen, then configured the server over SSH. I pressed the keys and made the decisions. The build log on GitHub includes what went wrong."
+        ]
+      },
+      {
+        "heading": "What I would still improve",
+        "paragraphs": [
+          "It depends on my home's power and internet, so for anything critical I would pay for a real server. Next on the list is updating the VPN address automatically when my home IP changes."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Setup, scripts and build log on GitHub",
+        "url": "https://github.com/RideneFiras/homelab"
+      },
+      {
+        "label": "The job search system that runs on it",
+        "url": "https://firasridene.tech/work/job-hunt/"
+      }
+    ]
   }
 ]

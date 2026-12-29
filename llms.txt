@@ -18,7 +18,7 @@ I build AI products that do real work. I design, build and ship AI products for 
 - Availability: Open to opportunities
 - Languages: Arabic (native), English (fluent), French (fluent)
 - Education: Engineering Degree in Computer Science, Esprit: School of Engineering (graduated 2026); Mathematics & Physics, Integrated Preparatory Cycle, Esprit (2020 – 2023)
-- Shipped projects: 22 · Certifications: 22
+- Shipped projects: 24 · Certifications: 22
 - Last updated: 2026-12-29
 
 ## Contact
@@ -148,6 +148,22 @@ People in Tunisia often type the dialect in Latin letters, mix in French and ski
 - Status: 3rd place, AI for CSR Hackathon, 2025
 - Source code on GitHub: https://github.com/RideneFiras/ChatbotTT
 
+### [Job Search System: Automating my own job search, on my own server](https://firasridene.tech/work/job-hunt/)
+
+Applying by hand took me a full day for about 16 applications. So I did what I do with any repetitive process: mapped it, then automated the parts that don't need me.
+
+- Status: In use every day, self-hosted on my homelab
+- Source code on GitHub: https://github.com/RideneFiras/job-hunt
+- The server it runs on: https://firasridene.tech/work/homelab/
+
+### [Homelab: Turning a 2013 laptop into a server I can rely on](https://firasridene.tech/work/homelab/)
+
+I could have rented a €5 server and been done in ten minutes. I used an old laptop instead, to learn what a server needs: booting, networking, security, remote access, and staying alive with the lid closed.
+
+- Status: Running 24/7
+- Setup, scripts and build log on GitHub: https://github.com/RideneFiras/homelab
+- The job search system that runs on it: https://firasridene.tech/work/job-hunt/
+
 ## Projects
 
 ### VocaFlow
@@ -196,6 +212,28 @@ Upload an insurance policy PDF and get a plain-English report of what's covered,
 - Stack: React, TypeScript, Tailwind CSS, FastAPI, Supabase, Stripe, Claude
 - Case study: https://firasridene.tech/work/explain-my-policy/
 - Source: https://github.com/RideneFiras/ExplainMyPolicy
+
+### Job Search System
+
+My own job search, run as an automated system on a home server: it finds companies, writes and sends emails, sorts replies, and answers my questions on Telegram. (AI automation · self-hosted)
+
+- Built an n8n pipeline that finds recently funded companies, scores the fit, verifies a contact address, then drafts and sends emails under a daily cap.
+- Wrote a mail sorter that labels every job email and only archives one when four separate checks agree, because a missed interview costs more than a cluttered inbox.
+- Added a dashboard for the whole search and a read-only Telegram assistant that answers from the database when I'm away from my laptop.
+- Stack: n8n, NocoDB, Python, Claude, OpenRouter, Docker, Tailscale, Claude Code
+- Case study: https://firasridene.tech/work/job-hunt/
+- Source: https://github.com/RideneFiras/job-hunt
+
+### Homelab
+
+A 2013 laptop from a drawer, turned into the always-on server that runs my automations, for about €1 of electricity a month. (self-hosting · infrastructure)
+
+- Set up Debian 13 and Docker on a 4 GB RAM laptop, running n8n, NocoDB, a private dashboard and a VPN around the clock.
+- Kept it closed to the internet: public traffic comes through a Cloudflare Tunnel, admin through Tailscale, and the VPN is the only open port.
+- Made it recover and report on its own: network and hardware watchdogs, plus a Cloudflare Worker that checks it every 5 minutes and emails me if it goes down.
+- Stack: Debian, Docker, n8n, NocoDB, Cloudflare Tunnel, Cloudflare Workers, Tailscale, AmneziaWG, Claude Code
+- Case study: https://firasridene.tech/work/homelab/
+- Source: https://github.com/RideneFiras/homelab
 
 ### Store Support Agent
 
