@@ -18,8 +18,8 @@ I build AI products that do real work. I design, build and ship AI products for 
 - Availability: Open to opportunities
 - Languages: Arabic (native), English (fluent), French (fluent)
 - Education: Engineering Degree in Computer Science, Esprit: School of Engineering (graduated 2026); Mathematics & Physics, Integrated Preparatory Cycle, Esprit (2020 – 2023)
-- Shipped projects: 21 · Certifications: 22
-- Last updated: 2026-12-26
+- Shipped projects: 22 · Certifications: 22
+- Last updated: 2026-12-29
 
 ## Contact
 
@@ -79,6 +79,14 @@ When Wrapped came out in December 2026, it told each person that someone out the
 - Open Samewave: https://getsamewave.pages.dev
 - Source code on GitHub: https://github.com/RideneFiras/SameWave
 - Promo video on Instagram: https://www.instagram.com/p/DgeNLMfMmSd/
+
+### [again: A guitar app that listens, and waits for you](https://firasridene.tech/work/again/)
+
+I used to play guitar and wanted to pick it up again without pausing videos or paying for an app. So this one shows the next note, listens, and waits until I've played it.
+
+- Status: Early version, live. Not yet tested with a real guitar
+- Open the app: https://guitarapp-preview.vercel.app
+- Source code on GitHub: https://github.com/RideneFiras/GuitarAPP
 
 ### [Store Support Agent: A support agent that checks real stock and won't be talked into a discount](https://firasridene.tech/work/store-support-agent/)
 
@@ -165,6 +173,18 @@ Match with everyone who listens like you, from your Wrapped top 5. Identities st
 - Live: https://getsamewave.pages.dev
 - Source: https://github.com/RideneFiras/SameWave
 - Demo: https://www.instagram.com/p/DgeNLMfMmSd/
+
+### again
+
+A guitar app for people who used to play. It listens through the phone's microphone and waits until you play the right note. (music · audio)
+
+- Built a phone-first guitar app where notes fall down the strings and the song only moves on when you play the right one, with a tuner, chords and riffs.
+- Moved the audio math to Rust and WebAssembly, which finds the ringing notes about 7 times faster than the same code in JavaScript.
+- Finds the chords of songs from your Spotify playlists by itself, from a chart collection of 430,000 songs or by listening to a 30-second preview on the device.
+- Stack: Rust, WebAssembly, JavaScript, WebGL2, Web Audio, Vite, Supabase, Spotify API, Playwright, Vercel
+- Case study: https://firasridene.tech/work/again/
+- Live: https://guitarapp-preview.vercel.app
+- Source: https://github.com/RideneFiras/GuitarAPP
 
 ### Explain My Policy
 

@@ -50,6 +50,30 @@
     }
   },
   {
+    "id": "again",
+    "title": "again",
+    "domain": "music · audio",
+    "tags": [
+      "product"
+    ],
+    "oneliner": "A guitar app for people who used to play. It listens through the phone's microphone and waits until you play the right note.",
+    "bullets": [
+      "Built a phone-first guitar app where notes fall down the strings and the song only moves on when you play the right one, with a tuner, chords and riffs.",
+      "Moved the audio math to Rust and WebAssembly, which finds the ringing notes about 7 times faster than the same code in JavaScript.",
+      "Finds the chords of songs from your Spotify playlists by itself, from a chart collection of 430,000 songs or by listening to a 30-second preview on the device."
+    ],
+    "stack": "Rust, WebAssembly, JavaScript, WebGL2, Web Audio, Vite, Supabase, Spotify API, Playwright, Vercel",
+    "live": "https://guitarapp-preview.vercel.app",
+    "github": "https://github.com/RideneFiras/GuitarAPP",
+    "demo": "",
+    "image": {
+      "src": "/assets/work/again.webp",
+      "alt": "Three phone screens of again: a song page, a riff being played and a list of Spotify playlists",
+      "w": 1200,
+      "h": 750
+    }
+  },
+  {
     "id": "explain-my-policy",
     "title": "Explain My Policy",
     "domain": "GenAI · insurance",

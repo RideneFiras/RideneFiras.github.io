@@ -182,6 +182,87 @@
     ]
   },
   {
+    "id": "again",
+    "title": "again",
+    "titleTag": "again: a guitar app that listens",
+    "headline": "A guitar app that listens, and waits for you",
+    "description": "How I built again, a guitar app that hears what you play through the phone's microphone, with the audio math in Rust and chords found for your Spotify songs.",
+    "published": "2026-12-29",
+    "status": "Early version, live. Not yet tested with a real guitar",
+    "summary": "I used to play guitar and wanted to pick it up again without pausing videos or paying for an app. So this one shows the next note, listens, and waits until I've played it.",
+    "facts": [
+      [
+        "Type",
+        "Personal project, December 2026"
+      ],
+      [
+        "Role",
+        "Idea, product decisions and feedback, built with Claude Code"
+      ],
+      [
+        "Stack",
+        "Rust and WebAssembly, JavaScript, WebGL2, Web Audio, Vite, Supabase, Spotify API, Vercel"
+      ]
+    ],
+    "sections": [
+      {
+        "heading": "How it works",
+        "paragraphs": [
+          "Notes fall down the strings and stop at a line. Play the right one and the song moves on. Play a wrong one and it waits. There's no tempo to chase. Without a guitar nearby, you can tap the notes instead.",
+          "Songs come from Spotify playlists. Each one starts with easy chords and goes up to the way it was written. Some also have their main riff."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/again-play.webp",
+            "alt": "Three phone screens: a song page with its riff written as tab, a chord waiting to be strummed, and the tuner",
+            "w": 1360,
+            "h": 850,
+            "caption": "A riff, a chord waiting to be strummed, and the tuner"
+          }
+        ]
+      },
+      {
+        "heading": "Hearing a guitar through a phone",
+        "paragraphs": [
+          "Phone microphones lose most of the low strings, and earlier notes keep ringing over the new one. So the app checks the pitch, and also what each new pluck added to the sound. For chords, it compares what it hears with the shape it asked for and with the shapes that are easy to confuse with it.",
+          "The sound is analysed on the phone. It's only recorded if you turn on test mode."
+        ]
+      },
+      {
+        "heading": "Moving the listening to Rust",
+        "paragraphs": [
+          "The app listens about 40 times a second while it's also drawing. I moved the heavy math from JavaScript to Rust, compiled to WebAssembly. On a laptop, finding the ringing notes went from 2.4 to 0.35 milliseconds. The JavaScript version stays for older browsers, and a test checks that both give the same answers."
+        ]
+      },
+      {
+        "heading": "Finding the chords",
+        "paragraphs": [
+          "My first version sent people to look up chords and paste them in. Nobody wants to do that, including me. Now the app looks in Chordonomicon, an open collection of chord charts. If the song isn't there, it listens to the public 30-second preview and works out the chords itself.",
+          "For a while it depended on someone else's server for the charts, and one morning that server stopped answering. I packed the collection from 264 MB down to 35 and put it in the app's own database."
+        ]
+      },
+      {
+        "heading": "Limits",
+        "bullets": [
+          "The listening was tested with a simulated guitar through a simulated phone microphone. About 9 in 10 riff notes counted on the first try. A real guitar will change that number.",
+          "Low power chords are the hardest to hear.",
+          "Chords worked out from a preview can be wrong, and they only cover those 30 seconds.",
+          "The riffs and the packed charts are private, and Spotify only allows five people while the app is in development. Everyone else gets the tuner and six traditional songs."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Open the app",
+        "url": "https://guitarapp-preview.vercel.app"
+      },
+      {
+        "label": "Source code on GitHub",
+        "url": "https://github.com/RideneFiras/GuitarAPP"
+      }
+    ]
+  },
+  {
     "id": "store-support-agent",
     "title": "Store Support Agent",
     "headline": "A support agent that checks real stock and won't be talked into a discount",
