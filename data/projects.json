@@ -52,15 +52,15 @@
   {
     "id": "again",
     "title": "again",
-    "domain": "music · audio",
+    "domain": "music · Spotify",
     "tags": [
       "product"
     ],
-    "oneliner": "A guitar app for people who used to play. It listens through the phone's microphone and waits until you play the right note.",
+    "oneliner": "Connect your Spotify and learn your own songs on guitar. The app finds the chords, listens through the phone's microphone and waits until you play the right one.",
     "bullets": [
+      "Connected Spotify, so you pick from your own playlists and liked songs. The app finds the chords by itself, from a collection covering 430,000 songs or by listening to a 30-second preview.",
       "Built a phone-first guitar app where notes fall down the strings and the song only moves on when you play the right one, with a tuner, chords and riffs.",
-      "Moved the audio math to Rust and WebAssembly, which finds the ringing notes about 7 times faster than the same code in JavaScript.",
-      "Finds the chords of songs from your Spotify playlists by itself, from a chart collection of 430,000 songs or by listening to a 30-second preview on the device."
+      "Moved the audio math to Rust and WebAssembly, which finds the ringing notes about 7 times faster than the same code in JavaScript."
     ],
     "stack": "Rust, WebAssembly, JavaScript, WebGL2, Web Audio, Vite, Supabase, Spotify API, Playwright, Vercel",
     "live": "https://guitarapp-preview.vercel.app",

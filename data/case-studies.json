@@ -184,12 +184,12 @@
   {
     "id": "again",
     "title": "again",
-    "titleTag": "again: a guitar app that listens",
-    "headline": "A guitar app that listens, and waits for you",
-    "description": "How I built again, a guitar app that hears what you play through the phone's microphone, with the audio math in Rust and chords found for your Spotify songs.",
+    "titleTag": "again: learn your Spotify songs on guitar",
+    "headline": "Your Spotify songs, on guitar, with an app that listens",
+    "description": "How I built again, an app that pulls songs from your Spotify, finds their chords and listens while you play them on guitar, with the audio math in Rust.",
     "published": "2026-12-29",
     "status": "Early version, live. Not yet tested with a real guitar",
-    "summary": "I used to play guitar and wanted to pick it up again without pausing videos or paying for an app. So this one shows the next note, listens, and waits until I've played it.",
+    "summary": "I used to play guitar and wanted to pick it up again without pausing videos or paying for an app. And I wanted to play the songs I already listen to. So this one takes them from my Spotify, shows the next note, listens, and waits until I've played it.",
     "facts": [
       [
         "Type",
@@ -206,10 +206,25 @@
     ],
     "sections": [
       {
+        "heading": "Starting from your Spotify",
+        "paragraphs": [
+          "You connect your Spotify account and see your own playlists and liked songs, with their covers. Pick one and the app finds how to play it. You can also search for any song or paste a Spotify link. It only asks to read your playlists and saved songs, and it can't change anything in your account."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/again.webp",
+            "alt": "Three phone screens: the page of a song from Spotify, a riff being played, and a list of Spotify playlists",
+            "w": 1200,
+            "h": 750,
+            "caption": "Right: my own playlists in the app. Left: a song picked from Spotify"
+          }
+        ]
+      },
+      {
         "heading": "How it works",
         "paragraphs": [
           "Notes fall down the strings and stop at a line. Play the right one and the song moves on. Play a wrong one and it waits. There's no tempo to chase. Without a guitar nearby, you can tap the notes instead.",
-          "Songs come from Spotify playlists. Each one starts with easy chords and goes up to the way it was written. Some also have their main riff."
+          "Each song starts with easy chords and goes up to the way it was written. Some also have their main riff."
         ],
         "images": [
           {
