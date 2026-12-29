@@ -216,6 +216,34 @@ function initCopyEmail() {
   });
 }
 
+/* "Ask AI about me": a prompt to paste, and the MCP server address */
+function initAskAI() {
+  const dialog = $("#askDialog");
+  if (!dialog) return;
+  const prompt = $("#askPrompt").textContent.trim();
+  $("#askClaude").href = `https://claude.ai/new?q=${encodeURIComponent(prompt)}`;
+  $("#askChatGPT").href = `https://chatgpt.com/?q=${encodeURIComponent(prompt)}`;
+
+  document.querySelectorAll(".ask-open").forEach((b) => b.addEventListener("click", () => dialog.showModal()));
+  dialog.querySelector(".ask-close").addEventListener("click", () => dialog.close());
+  dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); }); /* click outside */
+
+  dialog.querySelectorAll("[data-copy]").forEach((btn) => {
+    const label = btn.textContent;
+    btn.addEventListener("click", async () => {
+      const source = $(`#${btn.dataset.copy}`);
+      try {
+        await navigator.clipboard.writeText(source.textContent.trim());
+        btn.textContent = "Copied";
+      } catch (err) {
+        getSelection().selectAllChildren(source); /* no clipboard access: select it instead */
+        btn.textContent = "Press Ctrl+C";
+      }
+      setTimeout(() => { btn.textContent = label; }, 1800);
+    });
+  });
+}
+
 function initContactForm() {
   const form = $("#contactForm");
   if (!form) return;
@@ -292,6 +320,7 @@ function initNav() {
     initReveals();
     initNav();
     initCopyEmail();
+    initAskAI();
     initContactForm();
 
     $("#year").textContent = new Date().getFullYear();

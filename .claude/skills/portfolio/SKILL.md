@@ -85,6 +85,8 @@ Look at the homepage and the new page, at desktop and phone width (390 px). Noth
 
 Show Firas the result and wait for a yes. Then commit only your own files by name (never `git add -A` or `git add .`), push to `main`, and open the live page to confirm. It takes a minute or two. A GitHub Action may add a commit, so pull before the next change.
 
+The public MCP server (`mcp/`, at https://mcp.firasridene.tech/mcp) reads the same data and updates by itself.
+
 ## Don't, unless Firas asks
 
 - Change the design, layout or homepage text

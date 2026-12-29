@@ -1,0 +1,5 @@
+name = "firasridene-mcp"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+routes = [{ pattern = "mcp.firasridene.tech", custom_domain = true }]

@@ -581,6 +581,37 @@ h2 .sec-label { display: block; margin-bottom: 0.7rem; }
   mask: var(--i) no-repeat center / contain;
 }
 
+/* ---- ask AI popup ---- */
+.ask-open { display: inline-flex; align-items: center; gap: 0.45rem; cursor: pointer; }
+.btn.ask-open:not(.ghost) { color: #fff; }
+.about-side { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
+.about-side .ask-open { padding: 0.7rem 0.9rem; white-space: nowrap; }
+.ask-open .tico, .ask .btn .tico { width: 15px; height: 15px; background: currentColor; }
+.ask {
+  width: min(560px, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: 1.8rem;
+  overflow: auto;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+.ask::backdrop { background: rgba(10, 14, 24, 0.55); }
+.ask h2 { font-family: var(--display); font-size: 1.4rem; margin: 0 2.5rem 0.5rem 0; }
+.ask h3 { font-family: var(--display); font-size: 1.05rem; margin: 1.6rem 0 0.35rem; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.ask p { color: var(--muted); font-size: 0.95rem; }
+.ask-close { position: absolute; top: 1.3rem; right: 1.3rem; }
+.ask-box, .ask-url code { font-family: var(--mono); font-size: 0.8rem; line-height: 1.6; background: var(--bg-elev); border-radius: 10px; }
+.ask-box { margin: 1rem 0; padding: 1rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ask-row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.ask .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; padding: 0.7rem 1rem; cursor: pointer; }
+.ask .btn:not(.ghost) { color: #fff; }
+.ask-row .btn { flex: 1 1 auto; }
+.ask-url { display: flex; gap: 0.6rem; margin-top: 0.8rem; }
+.ask-url code { flex: 1; min-width: 0; padding: 0.7rem 0.9rem; overflow-wrap: anywhere; }
+
 /* ================================================================
    About
    ================================================================ */
