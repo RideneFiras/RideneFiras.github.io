@@ -310,14 +310,16 @@ h2 .sec-label { display: block; margin-bottom: 0.7rem; }
   flex-direction: column;
   justify-content: center;
   position: relative;
-  padding-top: 6rem;
+  /* shrinks on short windows so the buttons stay visible without scrolling */
+  padding-top: clamp(1.75rem, 22vh - 6rem, 6rem);
+  padding-bottom: clamp(1.75rem, 22vh - 6rem, 7rem);
 }
 
 .hero-title {
   font-family: var(--display);
   font-stretch: 122%;
   font-weight: 840;
-  font-size: clamp(2.6rem, 8.2vw, 7.2rem);
+  font-size: clamp(2.6rem, min(8.2vw, 15.5vh), 7.2rem);
   line-height: 0.99;
   letter-spacing: 0.005em;
   text-transform: uppercase;
@@ -388,6 +390,7 @@ h2 .sec-label { display: block; margin-bottom: 0.7rem; }
   margin-left: 0.7rem;
   vertical-align: 4px;
 }
+@media (max-height: 700px) { .hero-hint { display: none; } }
 
 /* ================================================================
    Marquee
@@ -855,6 +858,7 @@ footer {
   .rail { display: none; }
   .bar { display: flex; }
   main, footer { margin-left: 0; }
+  .hero { padding-top: max(5rem, 22vh - 6rem); } /* clear the top bar */
 }
 
 @media (max-width: 760px) {
@@ -867,6 +871,6 @@ footer {
   .about-grid { grid-template-columns: 1fr; }
   .certs ul { columns: 1; }
 
-  .hero { padding-top: 5rem; }
+  .hero { padding-top: 5rem; padding-bottom: 4rem; }
   .outline { -webkit-text-stroke-width: 1.4px; }
 }
