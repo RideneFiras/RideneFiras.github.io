@@ -84,7 +84,7 @@ When Wrapped came out in December 2026, it told each person that someone out the
 
 I used to play guitar and wanted to pick it up again without pausing videos or paying for an app. And I wanted to play the songs I already listen to. So this one takes them from my Spotify, shows the next note, listens, and waits until I've played it.
 
-- Status: Early version, live. Not yet tested with a real guitar
+- Status: Early version, live
 - Open the app: https://guitarapp-preview.vercel.app
 - Source code on GitHub: https://github.com/RideneFiras/GuitarAPP
 
