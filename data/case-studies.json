@@ -5,7 +5,7 @@
     "titleTag": "VocaFlow: AI voice agents that speak Tunisian",
     "headline": "A platform where a small business sets up its own AI phone agent",
     "description": "How I built VocaFlow, a multi-tenant platform for AI voice agents on phone, web and WhatsApp, with a pipeline that understands and speaks Tunisian.",
-    "published": "2026-12-22",
+    "published": "2026-12-23",
     "status": "End-of-studies project at Agile4UX, 2026",
     "summary": "Small businesses miss calls: they close at night, or everyone is busy with a customer. VocaFlow lets the owner create an agent that picks up, answers from the business's own documents and books appointments. I designed and built it during my end-of-studies internship.",
     "facts": [
@@ -105,7 +105,7 @@
     "titleTag": "Samewave: matching people by music taste",
     "headline": "An app that finds the people who listen to what you listen to",
     "description": "How I built Samewave: ranked matching in SQL, Wrapped screenshots read on the phone, and identities hidden until both people say yes.",
-    "published": "2026-12-22",
+    "published": "2026-12-23",
     "status": "Live and free to use",
     "summary": "When Wrapped came out in December 2026, it told each person that someone out there had almost the same year in music, without saying who. Many sites tried to pair those exact two people. I thought it was more useful to show you everyone who is close, so I built that.",
     "facts": [
@@ -485,7 +485,7 @@
     "titleTag": "HubSpot two-way sync with FastAPI and webhooks",
     "headline": "Keeping an app and HubSpot in agreement when both can change",
     "description": "A two-way HubSpot integration in FastAPI: signed webhooks, conflict handling, loop protection and a review step before anything is pushed.",
-    "published": "2026-12-22",
+    "published": "2026-12-23",
     "status": "Built in five days as a technical assessment",
     "summary": "Copying contacts from HubSpot into an app is simple. It gets harder when people edit both sides, because you have to decide who wins and make sure an update doesn't bounce back and forth forever. This project handles both cases for contacts and companies.",
     "facts": [
@@ -665,7 +665,7 @@
     "titleTag": "Explain My Policy: insurance PDFs in plain English",
     "headline": "Upload an insurance policy, find out what it really covers",
     "description": "A web app that turns an insurance policy PDF into a plain-English report, with the numbers checked in code and automatic refunds when a report fails.",
-    "published": "2026-12-22",
+    "published": "2026-12-23",
     "status": "Built, not launched",
     "summary": "Insurance policies are long, and the expensive details sit deep inside. A home policy can show a $1,000 deductible on the first page and a percentage for storm damage much later that works out to $7,700. Explain My Policy reads the PDF and puts that kind of detail first.",
     "facts": [
@@ -828,7 +828,7 @@
     "titleTag": "5G throughput prediction with XGBoost and SHAP",
     "headline": "Predicting 5G speed, and explaining the prediction",
     "description": "A six-person Esprit project that predicts 5G throughput with XGBoost and explains each result with SHAP and a short written summary.",
-    "published": "2026-12-22",
+    "published": "2026-12-23",
     "status": "Team project at Esprit, 2025",
     "summary": "Given signal measurements from a phone, how fast will the connection be, and why? Six of us worked on this for our integrated project at Esprit. The team compared models, and I put together the pipeline and the app that serves the result.",
     "facts": [
@@ -917,7 +917,7 @@
     "titleTag": "TT Assistant: a chatbot that understands Tunisian",
     "headline": "A telecom chatbot you can write to the way people in Tunisia write",
     "description": "TT Assistant, a hackathon chatbot that answers telecom questions in Tunisian, Arabic, French and English, by text or voice. 3rd place, AI for CSR Hackathon.",
-    "published": "2026-12-22",
+    "published": "2026-12-23",
     "status": "3rd place, AI for CSR Hackathon, 2025",
     "summary": "People in Tunisia often type the dialect in Latin letters, mix in French and skip the spelling. Most support bots give up at that point. Four of us built one that copes, for a hackathon challenge about Tunisie Telecom's customer service.",
     "facts": [

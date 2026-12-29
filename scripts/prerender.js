@@ -283,6 +283,8 @@ function caseLd(c, lastmod) {
   return JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c");
 }
 
+const longDate = (d) => new Date(`${d}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
 function casePage(c, lastmod) {
   const e = Render.esc;
   const url = caseUrl(c.id);
@@ -346,7 +348,7 @@ ${caseLd(c, lastmod)}
 
       <h1 class="cs-title"><span class="sec-label">case study</span>${e(c.title)}</h1>
       <p class="cs-headline">${e(c.headline)}.</p>
-      <p class="cs-status">${e(c.status)} · by <a href="/">${e(site.name)}</a></p>
+      <p class="cs-status">${e(c.status)} · by <a href="/">${e(site.name)}</a> · Published <time datetime="${c.published}">${longDate(c.published)}</time></p>
 
       <div class="cs-body">
         <p class="cs-summary">${e(c.summary)}</p>
