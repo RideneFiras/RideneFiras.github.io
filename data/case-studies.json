@@ -1002,19 +1002,30 @@
         "My own home server, a 2013 laptop running Debian and Docker"
       ],
       [
+        "Size",
+        "One 45-node pipeline, four smaller workflows, a Python mail sorter, a dashboard and a Telegram assistant"
+      ],
+      [
         "Stack",
         "n8n, NocoDB, Python, Claude (Sonnet and Haiku) and GPT-4.1 mini through OpenRouter, Claude Code"
       ]
     ],
     "sections": [
       {
+        "heading": "Problem",
+        "paragraphs": [
+          "A day of applying by hand gave me about 16 applications and no energy left for anything else. Most of that day went on repeated work: finding companies, reading listings I couldn't take, typing the same answers, checking the inbox, and remembering who I had already written to.",
+          "The parts that need me are small: deciding what I say about myself, talking to people, and doing the interviews. So the goal was to automate everything around those."
+        ]
+      },
+      {
         "heading": "What runs by itself",
         "bullets": [
-          "A lead finder looks for recently funded small companies every morning, scores the fit and finds a verified contact address.",
-          "A drafter writes one email per company, checks the style and picks one of five resume versions.",
-          "A sender spaces the emails out, with a daily cap that grows each week and one contact per domain.",
-          "A watcher matches replies and bounces to the right company.",
-          "A checker reads new fellowship and program posts three times a day and sends me only the ones that may fit."
+          "Lead finder, every morning: reads funding news, picks small companies that fit, scores them from 1 to 10 and looks for a contact address published on their own site. No address found means no email.",
+          "Drafter, on weekdays: writes one email per company, runs a style check that rejects buzzwords and anything it shouldn't say, and attaches the best of five resume versions. Writing an email costs less than half a cent.",
+          "Sender: at most one email every ten minutes, with a daily cap that grows from 5 to 15 over four weeks and one contact per company, so the address keeps a good reputation.",
+          "Reply watcher: matches replies and bounces to the right company, and cancels the follow-up when someone answers.",
+          "Opportunities checker, three times a day: reads new fellowship and program posts and sends me only the ones that may fit."
         ],
         "images": [
           {
@@ -1029,8 +1040,8 @@
       {
         "heading": "What runs when I ask",
         "paragraphs": [
-          "Applying to posted jobs happens in my browser, with Claude Code. It reads each listing first, skips the ones I can't take, such as a required language I don't speak, fills in the form from a fixed answer sheet and logs the result. In the first two days it read 167 listings and applied to 58.",
-          "Messages to people always wait for my OK."
+          "Applying to posted jobs happens in my browser, with Claude Code. It takes one listing at a time, reads the description first, and skips the ones I can't take, such as a required language I don't speak. Then it fills in the form from a fixed answer sheet and logs the result with the link and the reason.",
+          "In the first two days it read about 170 listings and applied to about 60. CAPTCHAs, passwords and anything it doesn't know come back to me, and messages to people always wait for my OK."
         ],
         "images": [
           {
@@ -1045,7 +1056,13 @@
       {
         "heading": "Being wrong is expensive in one direction",
         "paragraphs": [
-          "Filing away an interview invitation by mistake costs far more than a messy inbox. So the mail sorter archives an email only when four things are true: it is a confirmation or a rejection, the model is at least 90% sure, there is no interview wording left in it, and it came from an automated sender. Anything else stays in the inbox."
+          "Filing away an interview invitation by mistake costs far more than a messy inbox. So the mail sorter never deletes anything, and it archives an email only when every check passes:"
+        ],
+        "bullets": [
+          "It is a confirmation, a rejection or another routine job email.",
+          "The model is at least 90% sure.",
+          "No interview wording is left once conditional sentences are removed, like \"we will contact you if your profile matches\".",
+          "It was sent by an automated system. Rejections are the one exception."
         ],
         "images": [
           {
@@ -1053,17 +1070,49 @@
             "alt": "Dashboard page with job emails per day and a table of sorted emails",
             "w": 1425,
             "h": 1105,
-            "caption": "What the sorter did with each email. Names and subjects are blurred"
+            "caption": "What the sorter did with each email, and why it kept it. Names and subjects are blurred"
+          }
+        ]
+      },
+      {
+        "heading": "One place to look",
+        "paragraphs": [
+          "Everything lands in one database, and a dashboard reads from it: what went out, what came back and what is waiting for me. Clicking a day shows exactly what happened on it.",
+          "Away from my laptop, I ask the Telegram assistant instead: who is this person who just accepted my request, did we apply to this company, what is waiting for me? It looks the answer up in the database and the mail log."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/cs/jobhunt-day.webp",
+            "alt": "Day view with counts, applications sent and connection requests",
+            "w": 1425,
+            "h": 1000,
+            "caption": "One day in the dashboard. Names are blurred"
           }
         ]
       },
       {
         "heading": "Key engineering decisions",
         "bullets": [
-          "The system never invents an answer. If something isn't on the answer sheet, the application waits for me.",
-          "The Telegram assistant can only read. It has no tool that sends, edits or deletes.",
-          "The dashboard and database are reachable only over my private network.",
-          "The dashboard is a single HTML file with no build step, because the server has 4 GB of RAM."
+          "Nothing is invented. If an answer isn't on the sheet, the application waits for me.",
+          "The Telegram assistant can only read. It has no tool that sends, edits or deletes, so a wrong answer can't do damage.",
+          "The lead finder checks my applications first, so a company I applied to doesn't also get a cold email.",
+          "The dashboard and database are reachable only over my private network, and the workflow itself refuses requests that arrive through the public address.",
+          "The dashboard is a single HTML file with no build step, because the server has 4 GB of RAM.",
+          "Any failed run is logged and emailed to me."
+        ]
+      },
+      {
+        "heading": "What broke, and what I changed",
+        "bullets": [
+          "The lead finder silently found nothing at first: a function it used doesn't exist in n8n's code sandbox, so every lead was dropped without an error. I replaced the function and ran it again on real news.",
+          "The opportunities checker sent no alerts from its scheduled runs. It compared the run type with a word n8n never uses, so it treated every scheduled run as a manual test. It now checks for the right word.",
+          "The dashboard counted each rejection twice, once from the email and once from the application. I now compare its numbers with the raw data."
+        ]
+      },
+      {
+        "heading": "What I would still improve",
+        "paragraphs": [
+          "It is too early to say how well the outreach works, because the first automatic emails go out in January. One of the news sources also blocks my server, so the lead finder needs better sources. After that, the useful question is which resume version and which kind of email get answers."
         ]
       }
     ],
@@ -1101,6 +1150,10 @@
         "€0 for the machine, about €1 of electricity a month"
       ],
       [
+        "Built in",
+        "One afternoon and evening for the first version, then improved as things broke"
+      ],
+      [
         "Stack",
         "Debian 13, Docker, n8n, NocoDB, Cloudflare Tunnel and Workers, Tailscale, AmneziaWG"
       ]
@@ -1109,7 +1162,7 @@
       {
         "heading": "What it runs",
         "paragraphs": [
-          "n8n for my automations, a NocoDB database, a private dashboard and a VPN back into my home network. My job search system runs on it every day."
+          "n8n for my automations, a NocoDB database, a private dashboard and a VPN back into my home network, each in its own Docker container. My job search system runs on it every day."
         ],
         "images": [
           {
@@ -1122,6 +1175,14 @@
         ]
       },
       {
+        "heading": "A laptop has habits a server can't have",
+        "bullets": [
+          "It sleeps when the lid closes, so the lid switch and every sleep mode are turned off.",
+          "Its battery wears out at 100% all day, so it is held at around 60%. It still covers short power cuts.",
+          "Its firmware forgot which disk to boot from after a restart, so the bootloader is also installed where the firmware looks by default."
+        ]
+      },
+      {
         "heading": "Three ways in, one open port",
         "bullets": [
           "The public reaches n8n through a Cloudflare Tunnel that the laptop opens itself, so no port is open for it.",
@@ -1130,32 +1191,55 @@
         ],
         "images": [
           {
-            "src": "/assets/work/cs/homelab-access.webp",
-            "alt": "Diagram: anyone comes in through Cloudflare, I come in through Tailscale, and the VPN is the only open door",
-            "w": 1080,
-            "h": 1350,
+            "src": "/assets/work/cs/homelab-architecture.webp",
+            "alt": "Diagram of the three ways into the server: Cloudflare, Tailscale and the VPN",
+            "w": 1440,
+            "h": 840,
             "caption": "How each kind of visitor reaches the server"
           }
         ]
       },
       {
-        "heading": "Staying up without me",
+        "heading": "Security",
         "bullets": [
-          "A network watchdog resets the Ethernet connection when it drops, and a hardware watchdog reboots the laptop if it freezes.",
-          "A Cloudflare Worker checks the server from outside every 5 minutes, emails me when it's down, and keeps a status page with 90 days of history.",
-          "Security updates install themselves, SSH accepts keys only, and the firewall blocks everything by default."
+          "SSH accepts keys only. Passwords and root login are off, and repeated attempts get blocked.",
+          "The firewall refuses everything by default, and security updates install themselves.",
+          "Admin pages listen only on the laptop itself. Docker can bypass the firewall when it opens ports, so this matters.",
+          "The dashboard reads Docker through a read-only proxy, so it can't start or stop anything."
+        ]
+      },
+      {
+        "heading": "What broke on the first night",
+        "bullets": [
+          "Closing the lid killed the network. The laptop stayed on, but the Ethernet chip dropped the link and never recovered. I turned off its power saving and added a watchdog that checks the router every minute and resets the port.",
+          "The tunnel started before the network was ready and got stuck. It now waits for the network and keeps retrying.",
+          "The old processor needed about 14 seconds to open the tunnel, and the service was allowed 15. It now has more time."
+        ],
+        "paragraphs": [
+          "Three things failed. With the fixes below, a full restart brings everything back online in about 3 minutes, with nobody touching it."
+        ]
+      },
+      {
+        "heading": "Knowing when it's down",
+        "paragraphs": [
+          "A server at home can't tell you it's offline, so the check runs outside the house. A Cloudflare Worker tests n8n every 5 minutes, emails me after two failures in a row and again when it's back, and publishes a status page with 90 days of history.",
+          "My first test of it failed in a useful way. I pointed it at a page that doesn't exist and got no alert, because n8n answers \"200 OK\" for any address. It now checks for the health message itself."
         ]
       },
       {
         "heading": "Built with Claude Code",
         "paragraphs": [
-          "Claude Code wrote the installer USB, guided me through the Debian setup from photos of the screen, then configured the server over SSH. I pressed the keys and made the decisions. The build log on GitHub includes what went wrong."
+          "Claude Code wrote the installer USB, guided me through the Debian setup from photos of the screen, then configured the server over SSH. To give it access without sharing a password, I typed one command on the server that installed its key. I pressed the keys and made the decisions. The build log on GitHub includes what went wrong."
         ]
       },
       {
-        "heading": "What I would still improve",
+        "heading": "Was it worth it?",
         "paragraphs": [
-          "It depends on my home's power and internet, so for anything critical I would pay for a real server. Next on the list is updating the VPN address automatically when my home IP changes."
+          "For anything critical, a rented server for about €5 a month wins: it has better uptime and doesn't depend on my home's power and internet. For learning and for my own automations, the laptop has been enough, with 500 GB of disk that a cheap rental wouldn't include."
+        ],
+        "bullets": [
+          "Done since the first version: nightly backups of n8n and the databases, kept for 14 days.",
+          "Next: a copy of those backups outside the laptop, and updating the VPN address automatically when my home IP changes."
         ]
       }
     ],

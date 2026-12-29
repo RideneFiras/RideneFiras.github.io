@@ -57,12 +57,20 @@
           <dt>Context</dt><dd>Personal project, December 2026</dd>
           <dt>Hardware</dt><dd>Lenovo IdeaPad Flex 14: Intel i3-4010U, 4 GB RAM, 500 GB disk</dd>
           <dt>Cost</dt><dd>€0 for the machine, about €1 of electricity a month</dd>
+          <dt>Built in</dt><dd>One afternoon and evening for the first version, then improved as things broke</dd>
           <dt>Stack</dt><dd>Debian 13, Docker, n8n, NocoDB, Cloudflare Tunnel and Workers, Tailscale, AmneziaWG</dd>
         </dl>
 
         <h2>What it runs</h2>
-        <p>n8n for my automations, a NocoDB database, a private dashboard and a VPN back into my home network. My job search system runs on it every day.</p>
+        <p>n8n for my automations, a NocoDB database, a private dashboard and a VPN back into my home network, each in its own Docker container. My job search system runs on it every day.</p>
         <figure class="cs-fig"><a href="/assets/work/cs/homelab-ingredients.webp"><img src="/assets/work/cs/homelab-ingredients.webp" alt="An old Lenovo laptop, a fiber router, a power strip, a charger and an Ethernet cable" width="1312" height="1199" loading="lazy" decoding="async"></a><figcaption>Everything it took</figcaption></figure>
+
+        <h2>A laptop has habits a server can&#39;t have</h2>
+        <ul>
+          <li>It sleeps when the lid closes, so the lid switch and every sleep mode are turned off.</li>
+          <li>Its battery wears out at 100% all day, so it is held at around 60%. It still covers short power cuts.</li>
+          <li>Its firmware forgot which disk to boot from after a restart, so the bootloader is also installed where the firmware looks by default.</li>
+        </ul>
 
         <h2>Three ways in, one open port</h2>
         <ul>
@@ -70,20 +78,37 @@
           <li>I manage it over Tailscale, a private network only my devices are in.</li>
           <li>The VPN is the only open port, and it only accepts devices that have a key I created.</li>
         </ul>
-        <figure class="cs-fig"><a href="/assets/work/cs/homelab-access.webp"><img src="/assets/work/cs/homelab-access.webp" alt="Diagram: anyone comes in through Cloudflare, I come in through Tailscale, and the VPN is the only open door" width="1080" height="1350" loading="lazy" decoding="async"></a><figcaption>How each kind of visitor reaches the server</figcaption></figure>
+        <figure class="cs-fig"><a href="/assets/work/cs/homelab-architecture.webp"><img src="/assets/work/cs/homelab-architecture.webp" alt="Diagram of the three ways into the server: Cloudflare, Tailscale and the VPN" width="1440" height="840" loading="lazy" decoding="async"></a><figcaption>How each kind of visitor reaches the server</figcaption></figure>
 
-        <h2>Staying up without me</h2>
+        <h2>Security</h2>
         <ul>
-          <li>A network watchdog resets the Ethernet connection when it drops, and a hardware watchdog reboots the laptop if it freezes.</li>
-          <li>A Cloudflare Worker checks the server from outside every 5 minutes, emails me when it&#39;s down, and keeps a status page with 90 days of history.</li>
-          <li>Security updates install themselves, SSH accepts keys only, and the firewall blocks everything by default.</li>
+          <li>SSH accepts keys only. Passwords and root login are off, and repeated attempts get blocked.</li>
+          <li>The firewall refuses everything by default, and security updates install themselves.</li>
+          <li>Admin pages listen only on the laptop itself. Docker can bypass the firewall when it opens ports, so this matters.</li>
+          <li>The dashboard reads Docker through a read-only proxy, so it can&#39;t start or stop anything.</li>
         </ul>
 
-        <h2>Built with Claude Code</h2>
-        <p>Claude Code wrote the installer USB, guided me through the Debian setup from photos of the screen, then configured the server over SSH. I pressed the keys and made the decisions. The build log on GitHub includes what went wrong.</p>
+        <h2>What broke on the first night</h2>
+        <p>Three things failed. With the fixes below, a full restart brings everything back online in about 3 minutes, with nobody touching it.</p>
+        <ul>
+          <li>Closing the lid killed the network. The laptop stayed on, but the Ethernet chip dropped the link and never recovered. I turned off its power saving and added a watchdog that checks the router every minute and resets the port.</li>
+          <li>The tunnel started before the network was ready and got stuck. It now waits for the network and keeps retrying.</li>
+          <li>The old processor needed about 14 seconds to open the tunnel, and the service was allowed 15. It now has more time.</li>
+        </ul>
 
-        <h2>What I would still improve</h2>
-        <p>It depends on my home&#39;s power and internet, so for anything critical I would pay for a real server. Next on the list is updating the VPN address automatically when my home IP changes.</p>
+        <h2>Knowing when it&#39;s down</h2>
+        <p>A server at home can&#39;t tell you it&#39;s offline, so the check runs outside the house. A Cloudflare Worker tests n8n every 5 minutes, emails me after two failures in a row and again when it&#39;s back, and publishes a status page with 90 days of history.</p>
+        <p>My first test of it failed in a useful way. I pointed it at a page that doesn&#39;t exist and got no alert, because n8n answers &quot;200 OK&quot; for any address. It now checks for the health message itself.</p>
+
+        <h2>Built with Claude Code</h2>
+        <p>Claude Code wrote the installer USB, guided me through the Debian setup from photos of the screen, then configured the server over SSH. To give it access without sharing a password, I typed one command on the server that installed its key. I pressed the keys and made the decisions. The build log on GitHub includes what went wrong.</p>
+
+        <h2>Was it worth it?</h2>
+        <p>For anything critical, a rented server for about €5 a month wins: it has better uptime and doesn&#39;t depend on my home&#39;s power and internet. For learning and for my own automations, the laptop has been enough, with 500 GB of disk that a cheap rental wouldn&#39;t include.</p>
+        <ul>
+          <li>Done since the first version: nightly backups of n8n and the databases, kept for 14 days.</li>
+          <li>Next: a copy of those backups outside the laptop, and updating the VPN address automatically when my home IP changes.</li>
+        </ul>
 
         <h2>Links</h2>
         <ul class="cs-links">
