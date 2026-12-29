@@ -18,7 +18,7 @@ I build AI products that do real work. I design, build and ship AI products for 
 - Availability: Open to opportunities
 - Languages: Arabic (native), English (fluent), French (fluent)
 - Education: Engineering Degree in Computer Science, Esprit: School of Engineering (graduated 2026); Mathematics & Physics, Integrated Preparatory Cycle, Esprit (2020 – 2023)
-- Shipped projects: 24 · Certifications: 22
+- Projects: 24 · Certifications: 22
 - Last updated: 2026-12-29
 
 ## Contact

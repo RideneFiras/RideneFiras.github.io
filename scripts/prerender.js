@@ -156,7 +156,7 @@ function llmsTxt(lastmod) {
   L.push(`- Availability: ${site.status.availability}`);
   L.push(`- Languages: ${site.languages.join(", ")}`);
   L.push(`- Education: ${education.map((e) => `${e.degree}, ${e.institution} (${e.dateRange})`).join("; ")}`);
-  L.push(`- Shipped projects: ${projects.length} · Certifications: ${certs.total}`);
+  L.push(`- Projects: ${projects.length} · Certifications: ${certs.total}`);
   L.push(`- Last updated: ${lastmod}`, "");
 
   L.push("## Contact", "");
